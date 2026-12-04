@@ -28,6 +28,8 @@ npm run dev
 4. Globus-migrationen tilføjer `public.party_games` og `public.party_players` til `supabase_realtime`, når publikationen findes. Kontrollér tabellerne under **Database → Publications**. Hvis de mangler, skal du åbne `supabase_realtime` og slå begge tabeller til. [Supabase Realtime](https://supabase.com/docs/guides/realtime/postgres-changes)
 5. Hvis du har ændret miljøvariablerne, så genstart `npm run dev`. Opret et party i én browser, deltag i et inkognitovindue eller med en anden browserprofil, og vælg **Start geografiquiz** som vært. Spil videre, til overskriften **Rare Answer** vises.
 
+Hvis migrationen med hovedstæder og lande i Asien fejler, fordi `LIE` mangler i `rare_countries`, så kør hele [20261204220000_expand_rare_answer.sql](supabase/migrations/20261204220000_expand_rare_answer.sql) og derefter hele [20261204230000_rare_capitals_and_asia.sql](supabase/migrations/20261204230000_rare_capitals_and_asia.sql). Begge kan køres igen i den rækkefølge uden at nulstille svarhistorikken.
+
 Browseren husker den anonyme session. Åbn samme rum i samme browserprofil for at genoptage din plads. Nye spillere kan deltage frem til spilstart. Supabase bruger fælles deadlines, afviser sene pins og beregner resultatet i databasen. Synlige faner beder databasen om at gå videre ved deadline. Hvis alle lukker spillet, afregnes den udløbne fase, næste gang en spiller åbner rummet.
 
 ## Produktion

@@ -66,7 +66,8 @@ insert into private.rare_questions (id, category, prompt) values
   ('caribiske-ostater', 'geografi', 'Nævn en selvstændig østat i FN’s region Caribien.'),
   ('eurolande-2026', 'geografi', 'Nævn et EU-land, der brugte euro den 1. januar 2026.'),
   ('arktisk-raad', 'geografi', 'Nævn et medlemsland i Arktisk Råd.'),
-  ('amazonas-samarbejde', 'geografi', 'Nævn et medlemsland i Amazonas-samarbejdet ACTO.');
+  ('amazonas-samarbejde', 'geografi', 'Nævn et medlemsland i Amazonas-samarbejdet ACTO.')
+on conflict (id) do nothing;
 
 -- Each ordered list runs from least frequent to most frequent in the initial estimate.
 insert into private.rare_options (question_id, country_code, start_weight)
@@ -81,7 +82,8 @@ from (values
   ('arktisk-raad', 'ISL FIN DNK SWE NOR RUS USA CAN'),
   ('amazonas-samarbejde', 'SUR GUY BOL ECU VEN PER COL BRA')
 ) seed(id, codes)
-cross join lateral unnest(string_to_array(seed.codes, ' ')) with ordinality as answer(code, weight);
+cross join lateral unnest(string_to_array(seed.codes, ' ')) with ordinality as answer(code, weight)
+on conflict (question_id, country_code) do nothing;
 
 create or replace function private.settle_rare_round(p_room_id uuid, p_round integer)
 returns void

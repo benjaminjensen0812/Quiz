@@ -1,10 +1,20 @@
 begin;
 
+do $$
+begin
+  if not exists (
+    select 1 from private.rare_options where question_id = 'alpekonventionen' and country_code = 'LIE'
+  ) then
+    raise exception 'Kør først hele migrationen 20261204220000_expand_rare_answer.sql.';
+  end if;
+end;
+$$;
+
 alter table private.rare_questions
-  add column answer_kind text not null default 'country' check (answer_kind in ('country', 'capital'));
+  add column if not exists answer_kind text not null default 'country' check (answer_kind in ('country', 'capital'));
 alter table private.rare_countries
-  add column capital_name_da text,
-  add column capital_aliases text[] not null default '{}';
+  add column if not exists capital_name_da text,
+  add column if not exists capital_aliases text[] not null default '{}';
 
 insert into private.rare_countries (code, name_da, aliases) values
   ('ALB', 'Albanien', array['Albania']::text[]),
@@ -96,7 +106,8 @@ where country.code = seed.code;
 
 insert into private.rare_questions (id, category, prompt, answer_kind) values
   ('europaeiske-hovedstaeder', 'geografi', 'Nævn hovedstaden i et land i FN’s region Europa.', 'capital'),
-  ('lande-i-asien', 'geografi', 'Nævn et land i Asien ifølge FN’s inddeling.', 'country');
+  ('lande-i-asien', 'geografi', 'Nævn et land i Asien ifølge FN’s inddeling.', 'country')
+on conflict (id) do nothing;
 
 -- The weight follows the initial estimate of how often each answer will be picked.
 insert into private.rare_options (question_id, country_code, start_weight)
@@ -105,9 +116,10 @@ from (values
   ('europaeiske-hovedstaeder', 'VAT SMR LIE AND MCO MLT MNE MDA MKD BIH ALB SVN BLR LTU LVA EST LUX SVK HRV SRB ISL ROU BGR CHE UKR NOR FIN CZE HUN POL GRC PRT IRL BEL AUT NLD DNK SWE RUS ESP ITA DEU FRA GBR'),
   ('lande-i-asien', 'TLS BTN BRN TJK KGZ TKM BHR PSE ARM AZE LAO GEO OMN YEM SYR LBN MDV LKA MMR KHM MNG PRK UZB KAZ JOR KWT QAT AFG NPL BGD IRQ IRN CYP SGP MYS VNM PHL ISR PAK ARE SAU IDN THA TUR KOR IND CHN JPN')
 ) seed(id, codes)
-cross join lateral unnest(string_to_array(seed.codes, ' ')) with ordinality as answer(code, weight);
+cross join lateral unnest(string_to_array(seed.codes, ' ')) with ordinality as answer(code, weight)
+on conflict (question_id, country_code) do nothing;
 
-create function private.rare_answer_name(p_kind text, p_country private.rare_countries)
+create or replace function private.rare_answer_name(p_kind text, p_country private.rare_countries)
 returns text
 language sql immutable strict
 set search_path = ''
