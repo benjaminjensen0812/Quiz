@@ -28,6 +28,11 @@ export function createGlobeMap(container, countries, onGuess) {
     .polygonStrokeColor(() => '#143b36')
     .polygonsTransitionDuration(0)
     .polygonCapColor(countryColor)
+    .arcsData([])
+    .arcStartLat('startLat').arcStartLng('startLng')
+    .arcEndLat('endLat').arcEndLng('endLng')
+    .arcColor('color').arcStroke(0.7).arcAltitude(0.04)
+    .arcsTransitionDuration(0)
     .htmlElementsData([])
     .htmlElement(markerElement)
     .htmlAltitude(0.022)
@@ -109,6 +114,17 @@ export function createGlobeMap(container, countries, onGuess) {
 
   return {
     placeAtCenter,
+    showRoute(steps, destination) {
+      const colors = new Map(steps.map((step) => [step.code, step.color]));
+      colors.set(destination.code, '#f2ca74');
+      colors.set(steps[0].code, '#83cf9d');
+      if (colors.has('DNK')) colors.set('GRL', colors.get('DNK'));
+      globe.polygonCapColor((country) => colors.get(country.id) ?? countryColor(country));
+      globe.arcsData(steps.slice(1).map((step, index) => ({
+        startLat: steps[index].lat, startLng: steps[index].lng,
+        endLat: step.lat, endLng: step.lng, color: step.color,
+      })));
+    },
     setVisible(visible) {
       if (visible) globe.resumeAnimation();
       else globe.pauseAnimation();

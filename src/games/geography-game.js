@@ -1,9 +1,10 @@
 import { partyError, partyRpc } from '../supabase.js';
 import { globeRound } from './globe-game.js';
 import { rareRound } from './rare-answer.js';
+import { routeRound } from './shortest-route.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, solo = false }) {
   const isHost = playerId === hostId;
@@ -11,7 +12,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     <section class="card globe-lobby" aria-labelledby="geography-lobby-title">
       <div>
         <h2 id="geography-lobby-title">Geografiquiz</h2>
-        <p>Spil Find landet og Rare Answer. Alle gætter samtidig og starter med fem liv.</p>
+        <p>Spil Find landet, Rare Answer og Korteste rute. Alle starter med fem liv.</p>
         <p id="geography-lobby-status" role="status">Indlæser spillet …</p>
         <p id="geography-setup" role="status" hidden>Kør migrationen til Rare Answer for at spille med begge typer.</p>
       </div>
@@ -135,7 +136,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         views.set(next.type, active);
       }
       active.el.hidden = false;
-      if (next.type === 'rare-answer') active.el.querySelector('.rare-heading').append(gameHeader);
+      if (next.type !== 'globe') active.el.querySelector('.rare-heading').append(gameHeader);
     }
 
     returnLobby.hidden = next.phase !== 'finished' && viewer()?.lives > 0;
@@ -143,6 +144,9 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     if (changed) {
       const guessing = next.phase === 'guessing';
       setText(roundText, `Runde ${next.round} · ${format.title}`);
+      clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route';
+      clockValue.hidden = next.type === 'shortest-route';
+      clockProgress.hidden = next.type === 'shortest-route';
       setText(question, format.prompt(next, guessing));
       nextRound.hidden = next.phase !== 'results' || !isHost;
       waitHost.hidden = next.phase !== 'results' || isHost;
@@ -346,6 +350,6 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
 function resultText(state, format) {
   const loser = state.players.find((player) => player.lost_life);
   const win = state.players.find((player) => player.id === state.winner_id);
-  const penalty = loser ? format.penalty(loser) : 'Delt sidsteplads. Ingen mistede et liv.';
+  const penalty = loser ? format.penalty(loser) : state.type === 'shortest-route' ? 'Runden er slut.' : 'Delt sidsteplads. Ingen mistede et liv.';
   return win ? `${win.name} vinder! ${penalty}` : penalty;
 }

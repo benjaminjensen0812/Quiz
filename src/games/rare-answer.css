@@ -92,3 +92,7 @@
   .rare-globe-stage { height: clamp(16rem, 65vw, 24rem); }
   .rare-panel { grid-row: 1; }
 }
+.route-turn { margin: 1rem 0; color: var(--accent); font-weight: 700; }
+.route-list { padding-left: 1.5rem; }
+.route-list li { padding: .3rem .5rem; }
+.route-result { margin-top: 1rem; line-height: 1.5; }

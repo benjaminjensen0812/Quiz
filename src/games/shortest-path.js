@@ -32,3 +32,12 @@ export function shortestPath(start, destination) {
 export function bordersCountry(first, second) {
   return neighbours.get(first)?.includes(second) ?? false;
 }
+
+export function isShortestRouteStep(route, candidate, destination) {
+  if (!route.length || route.includes(candidate)) return false;
+  if (!bordersCountry(route[route.length - 1], candidate)) return false;
+
+  const optimal = shortestPath(route[0], destination);
+  const remaining = shortestPath(candidate, destination);
+  return Boolean(optimal && remaining && route.length + remaining.length === optimal.length);
+}
