@@ -48,7 +48,8 @@
   background: #132735;
   border: 1px solid #375164;
 }
-.globe-clock-label, .globe-next-round { color: #bfd0db; font-size: .8rem; }
+.globe-clock-label { color: #bfd0db; font-size: .8rem; }
+.globe-clock .globe-next-round { color: var(--ink); font-size: .8rem; }
 .globe-next-round { grid-column: 1 / -1; }
 .globe-clock-value {
   color: #edf9ff;

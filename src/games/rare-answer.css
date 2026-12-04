@@ -82,13 +82,13 @@
   gap: 1.25rem;
   align-items: start;
 }
-.rare-globe-stage { height: clamp(26rem, 45vw, 39rem); }
+.rare-globe-stage { height: clamp(22rem, 37vw, 32rem); }
 .rare-panel { padding: clamp(1.1rem, 2.5vw, 2rem); }
 .rare-heading .globe-game-header { display: grid; grid-template-columns: 1fr; gap: 1rem; }
 .rare-heading #geography-question { font-size: clamp(1.8rem, 3.3vw, 3.15rem); }
 .rare-heading .globe-clock { margin: .25rem 0 .5rem; }
 @media (max-width: 48rem) {
   .rare-layout { grid-template-columns: 1fr; }
-  .rare-globe-stage { height: clamp(17rem, 72vw, 28rem); }
+  .rare-globe-stage { height: clamp(16rem, 65vw, 24rem); }
   .rare-panel { grid-row: 1; }
 }
