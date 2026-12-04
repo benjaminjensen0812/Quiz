@@ -15,6 +15,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
         <h2 id="invite-title">Invitér deltagere</h2>
         <div class="invite-code"></div>
         <div class="invite-actions">
+          <button type="button" class="button button-outline" id="copy-code">Kopiér kode</button>
           <button type="button" class="button button-outline" id="copy-invite">Kopiér invitationslink</button>
         </div>
         <label class="invite-link" hidden>Invitationslink<input id="invite-link" readonly></label>
@@ -112,6 +113,15 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
   let readPending;
   let writePending = false;
   let connectionLost = false;
+
+  content.querySelector('#copy-code').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(room.invite_code);
+      copyStatus.textContent = 'Invitationskode kopieret.';
+    } catch {
+      copyStatus.textContent = `Kopiér koden ${room.invite_code} fra skærmen.`;
+    }
+  });
 
   content.querySelector('#copy-invite').addEventListener('click', async () => {
     try {

@@ -17,6 +17,7 @@ const messages = {
   party_invalid_code: 'Koden passer ikke til et geografiparty. Kontrollér koden, og prøv igen.',
   party_room_unavailable: 'Du har ikke adgang til dette rum. Deltag med invitationskoden.',
   party_turn_changed: 'Turen er allerede skiftet.',
+  party_full: 'Dette party er fyldt. Vælg et andet party.',
   party_waiting_for_players: 'Vent på, at mindst én anden deltager.',
   globe_map_unavailable: 'Kortet kunne ikke indlæses. Prøv igen.',
   globe_host_required: 'Det er værten, der kan starte globusquizzen.',

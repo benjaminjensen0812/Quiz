@@ -57,3 +57,5 @@ De ekstra Rare Answer-spørgsmål om grænser og placering tilføjes med `202612
 [Spørgsmål under kildekontrol](docs/rare-answer-kladder.md) er ikke spilbare. Spørgsmål om befolkningstal, areal, flag og hovedstæders indbyggertal kræver et fast datasæt med dato, før de kan aktiveres.
 
 Spørgsmålet om Det Kaspiske Hav bruger de fem kystlande i FN’s miljøprograms Teherankonvention. Det eksisterende spørgsmål om selvstændige østater i FN’s region Caribien dækker de 13 lande i den ønskede kategori. Kør `20261205030000_caspian_rare_answer.sql` efter de tidligere migrationer. [UNEP om Det Kaspiske Hav](https://www.unep.org/en/tehran-convention) · [FN om Caribiens lande](https://www.un.org/depts/los/LEGISLATIONANDTREATIES/caribbean_states.htm)
+
+Åbne partier kræver `20261205040000_open_parties.sql` i Supabase SQL Editor. Vælg **Opret party** under Geografi, skriv et navn og vælg, om rummet skal være åbent eller privat. Værten kan kopiere kode eller invitationslink fra lobbyen. Åbne rum med en ledig plads vises på partysiden og opdateres automatisk.

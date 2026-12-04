@@ -20,6 +20,8 @@ if (soloId) {
   crumb.removeAttribute('aria-current');
   document.title = `Party · ${category.title} · Quiz`;
   showRoom({ content, category, roomId, setupMessage });
+} else if (params.has('party') || params.has('kode') || location.hash === '#deltag' || location.hash === '#opret') {
+  showPartyPage();
 } else {
   showCategory();
 }
@@ -42,7 +44,7 @@ function showCategory() {
           <p>Spil Find landet og Rare Answer i dit eget tempo.</p>
           <span class="card-action">Start spil <span aria-hidden="true">→</span></span>
         </a>
-        <a class="card card-active mode-card" href="#opret">
+        <a class="card card-active mode-card" href="?party=1">
           <h3>Opret party</h3>
           <p>Invitér venner til Find landet og Rare Answer.</p>
           <span class="card-action">Opret et rum <span aria-hidden="true">→</span></span>
@@ -50,121 +52,101 @@ function showCategory() {
       </div>
       <p id="solo-start-status" role="status"></p>
     </section>
-    <section class="card party-section" id="opret" aria-labelledby="create-title" hidden>
-      <h2 id="create-title">Opret et party</h2>
-      <form class="party-form" id="create-form">
-        <label>Dit navn<input name="display-name" required maxlength="32" autocomplete="nickname" placeholder="Fx Emma"></label>
-        <button class="button button-primary" type="submit">Opret rum</button>
-      </form>
-      <p class="form-status" role="status"></p>
-    </section>
-    <section class="card party-section" id="deltag" aria-labelledby="join-title">
-      <h2 id="join-title">Deltag i et party</h2>
-      <form class="party-form" id="join-form">
-        <label>Invitationskode<input name="invite-code" required maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB12-CD34-EF56"></label>
-        <label>Dit navn<input name="display-name" required maxlength="32" autocomplete="nickname" placeholder="Fx Emma"></label>
-        <button class="button button-primary" type="submit">Deltag</button>
-      </form>
-      <p class="form-status" role="status"></p>
-    </section>
   `;
 
   const soloLink = document.querySelector('#start-solo');
-  const createPanel = document.querySelector('#opret');
-  const createLink = document.querySelector('a[href="#opret"]');
-  const createForm = document.querySelector('#create-form');
-  const joinForm = document.querySelector('#join-form');
-  const codeInput = joinForm.elements['invite-code'];
-  const hasInvite = params.has('kode');
-  let pending = false;
-  let createRequestId;
-
-  function openCreatePanel() {
-    createPanel.hidden = false;
-    createForm.querySelector('input:not(:disabled)')?.focus({ preventScroll: true });
-    createPanel.scrollIntoView();
-  }
-
-  createLink.addEventListener('click', () => { createPanel.hidden = false; });
-  window.addEventListener('hashchange', () => {
-    if (location.hash === '#opret') openCreatePanel();
-  });
-
-  if (code) codeInput.value = code;
-  if (!supabase) {
-    content.querySelectorAll('.form-status').forEach((status) => {
-      status.textContent = setupMessage;
-    });
-    content.querySelectorAll('input, button').forEach((control) => {
-      control.disabled = true;
-    });
-  }
-
-  if (hasInvite && location.hash !== '#opret') {
-    requestAnimationFrame(() => {
-      joinForm.closest('section').scrollIntoView();
-      if (supabase) {
-        const target = /^[0-9A-F]{12}$/.test(code) ? joinForm.elements['display-name'] : codeInput;
-        target.focus({ preventScroll: true });
-      }
-    });
-  }
-  if (location.hash === '#opret') requestAnimationFrame(openCreatePanel);
   soloLink.addEventListener('click', startSolo);
-  if (!supabase) return;
+}
 
-  const submitButtons = content.querySelectorAll('button[type="submit"]');
-  createForm.addEventListener('submit', (event) => submit(event, createForm, false));
-  joinForm.addEventListener('submit', (event) => submit(event, joinForm, true));
-
-  async function submit(event, form, join) {
-    event.preventDefault();
-    if (pending) return;
-
-    const name = form.elements['display-name'].value.trim();
-    const invitation = normalizeCode(codeInput.value);
-    const status = form.nextElementSibling;
-    if (!name) {
-      status.dataset.error = 'true';
-      status.textContent = 'Indtast et navn på 1–32 tegn.';
-      form.elements['display-name'].focus();
-      return;
-    }
-    if (join && !/^[0-9A-F]{12}$/.test(invitation)) {
-      status.dataset.error = 'true';
-      status.textContent = 'Indtast de 12 tegn fra invitationskoden.';
-      codeInput.focus();
-      return;
-    }
-
-    pending = true;
-    submitButtons.forEach((button) => { button.disabled = true; });
-    status.dataset.error = 'false';
-    status.textContent = join ? 'Deltager i rummet …' : 'Opretter rum …';
-
+async function showPartyPage() {
+  content.innerHTML = `
+    <section class="party-entry">
+      <a class="party-back" href="${category.path}">← Tilbage til geografi</a>
+      <h1>Spil sammen</h1>
+      <section class="card party-entry-card">
+        <label class="party-name-label" for="party-name">Dit navn</label>
+        <div class="party-name-row"><input id="party-name" maxlength="32" autocomplete="nickname" required><button type="button" class="button button-outline" id="random-name" aria-label="Generér et nyt navn" title="Generér et nyt navn">⚄</button></div>
+        <fieldset class="party-visibility"><legend>Hvem kan deltage?</legend>
+          <label><input type="radio" name="visibility" value="private" checked> Privat med invitation</label>
+          <label><input type="radio" name="visibility" value="public"> Åbent for alle</label>
+        </fieldset>
+        <button type="button" class="button party-create" id="party-create">Opret party</button>
+        <p>Del invitationskoden eller linket med en ven.</p>
+      </section>
+      <form class="card party-join" id="party-join"><label for="party-code">Har du en invitationskode?</label><input id="party-code" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB12-CD34-EF56" required><button class="button button-outline" type="submit">Deltag</button></form>
+      <p class="party-entry-status" role="status"></p>
+      <section class="open-parties"><h2>Åbne partier</h2><p class="open-parties-status" role="status">Indlæser åbne partier …</p><ul class="open-parties-list"></ul></section>
+    </section>`;
+  const name = content.querySelector('#party-name');
+  const status = content.querySelector('.party-entry-status');
+  const list = content.querySelector('.open-parties-list');
+  const listStatus = content.querySelector('.open-parties-status');
+  const codeInput = content.querySelector('#party-code');
+  const create = content.querySelector('#party-create');
+  const join = content.querySelector('#party-join');
+  const adjectives = ['Glad', 'Nysgerrig', 'Modig', 'Kvik', 'Lun', 'Rolig', 'Lystig', 'Venlig'];
+  const animals = ['Panda', 'Odder', 'Ræv', 'Koala', 'Delfin', 'Ugle', 'Pingvin', 'Gepard'];
+  function randomName() {
+    const values = crypto.getRandomValues(new Uint32Array(2));
+    name.value = `${adjectives[values[0] % adjectives.length]} ${animals[values[1] % animals.length]}`;
+  }
+  randomName();
+  content.querySelector('#random-name').addEventListener('click', randomName);
+  codeInput.value = code;
+  let busy = false;
+  let requestId;
+  content.querySelectorAll('[name="visibility"]').forEach((input) => input.addEventListener('change', () => { requestId = undefined; }));
+  async function act(kind, room) {
+    if (busy) return;
+    const displayName = name.value.trim();
+    if (!displayName) { status.textContent = 'Skriv dit navn først.'; name.focus(); return; }
+    const invite = normalizeCode(codeInput.value);
+    if (kind === 'code' && !/^[0-9A-F]{12}$/.test(invite)) { status.textContent = 'Indtast de 12 tegn fra invitationskoden.'; codeInput.focus(); return; }
+    busy = true;
+    create.disabled = true;
+    status.textContent = kind === 'create' ? 'Opretter party …' : 'Deltager i party …';
     try {
       await partySession({ create: true });
-      const args = { p_category: category.id, p_display_name: name };
-      if (join) {
-        args.p_invite_code = invitation;
+      let id;
+      if (kind === 'create') {
+        requestId ??= crypto.randomUUID();
+        id = await partyRpc('create_geography_party', { p_room_id: requestId, p_display_name: displayName, p_public: content.querySelector('[name="visibility"]:checked').value === 'public' });
+      } else if (kind === 'code') {
+        id = await partyRpc('join_party', { p_category: category.id, p_invite_code: invite, p_display_name: displayName });
       } else {
-        createRequestId ??= crypto.randomUUID();
-        args.p_room_id = createRequestId;
+        id = await partyRpc('join_open_geography_party', { p_room_id: room, p_display_name: displayName });
       }
-
-      const id = await partyRpc(join ? 'join_party' : 'create_party', args);
-      if (!join) createRequestId = undefined;
-      pending = false;
-      status.textContent = '';
-      submitButtons.forEach((button) => { button.disabled = false; });
       location.assign(`${category.path}?rum=${id}`);
     } catch (error) {
-      status.dataset.error = 'true';
       status.textContent = partyError(error);
-      pending = false;
-      submitButtons.forEach((button) => { button.disabled = false; });
+      busy = false;
+      create.disabled = false;
+      loadOpen();
     }
   }
+  create.addEventListener('click', () => act('create'));
+  join.addEventListener('submit', (event) => { event.preventDefault(); act('code'); });
+  async function loadOpen() {
+    if (!supabase) { listStatus.textContent = setupMessage; return; }
+    try {
+      await partySession({ create: true });
+      const rooms = await partyRpc('list_open_geography_parties', {});
+      list.replaceChildren(...rooms.map((room) => {
+        const item = document.createElement('li');
+        const host = document.createElement('span');
+        host.textContent = `${room.host_name}s party`;
+        const button = document.createElement('button');
+        button.type = 'button'; button.className = 'button button-outline'; button.textContent = 'Deltag';
+        button.addEventListener('click', () => act('open', room.room_id));
+        item.append(host, button); return item;
+      }));
+      listStatus.textContent = rooms.length ? '' : 'Der er ingen åbne partier lige nu.';
+    } catch (error) { listStatus.textContent = partyError(error); }
+  }
+  loadOpen();
+  const interval = window.setInterval(() => { if (!document.hidden) loadOpen(); }, 5000);
+  window.addEventListener('pagehide', () => clearInterval(interval), { once: true });
+  window.addEventListener('online', loadOpen);
 }
 
 async function startSolo(event) {
