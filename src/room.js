@@ -1,4 +1,7 @@
 import { partyError, partyRpc, partySession, readParty, supabase } from './supabase.js';
+import { mountGlobeGame } from './games/globe-game.js';
+
+const quizFormats = { globe: mountGlobeGame };
 
 export async function showRoom({ content, category, roomId, setupMessage }) {
   content.innerHTML = `
@@ -6,6 +9,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
       <div><h1>${category.title}party</h1><p id="room-summary" role="status">Indlæser rum …</p></div>
       <a class="button button-outline" href="${category.path}">Tilbage til ${category.title.toLowerCase()}</a>
     </div>
+    <div id="room-game"></div>
     <div class="mode-grid room-grid" hidden>
       <section class="card" aria-labelledby="invite-title">
         <h2 id="invite-title">Invitér deltagere</h2>
@@ -20,7 +24,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
         <h2 id="players-title">Deltagere</h2>
         <ul class="player-list"></ul>
       </section>
-      <section class="card" aria-labelledby="turn-title">
+      <section class="card" id="room-turn" aria-labelledby="turn-title">
         <h2 id="turn-title">Hvem har turen?</h2>
         <p class="turn-text" role="status"></p>
         <button type="button" class="button button-primary turn-button" disabled>Giv turen videre</button>
@@ -71,6 +75,21 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
 
   const playerId = session.user.id;
   const roomGrid = content.querySelector('.room-grid');
+  const game = quizFormats[category.quizType]?.({
+    slot: content.querySelector('#room-game'),
+    roomId,
+    playerId,
+    hostId: room.host_id,
+    onAvailable() {
+      content.querySelector('#room-turn').hidden = true;
+      summary.textContent = 'Invitér venner, og start globusquizzen, når I er klar.';
+    },
+    onPlaying() {
+      roomGrid.hidden = true;
+      summary.hidden = true;
+      summary.closest('.room-header').classList.add('is-playing');
+    },
+  });
   const playersList = content.querySelector('.player-list');
   const turnText = content.querySelector('.turn-text');
   const turnButton = content.querySelector('.turn-button');
@@ -101,6 +120,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
 
   function render(nextRoom) {
     const players = nextRoom.players.toSorted((a, b) => a.position - b.position);
+    game?.setPlayerCount(players.length);
     const changed = room !== nextRoom && (
       room.turn_number !== nextRoom.turn_number || room.players.length !== players.length
     );
@@ -159,13 +179,32 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
   });
 
   const poll = () => {
-    if (!document.hidden && !writePending) refresh();
+    if (document.hidden) return;
+    if (!writePending && !game?.started) refresh();
+    game?.refresh();
   };
 
   render(room);
   summary.textContent = 'Spillerne får tur efter rækkefølgen, de deltager i.';
   roomGrid.hidden = false;
-  // ponytail: short polling keeps online state in sync without a realtime service setup.
+  if (game) {
+    const filter = `room_id=eq.${roomId}`;
+    const channel = supabase.channel(`party:${roomId}`)
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'party_games', filter }, () => game.refresh())
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'party_players', filter }, () => {
+        if (!game.started) refresh();
+      })
+      .subscribe((status) => {
+        if (status === 'SUBSCRIBED') poll();
+      });
+
+    window.addEventListener('pagehide', (event) => {
+      if (!event.persisted) supabase.removeChannel(channel);
+    });
+    game.refresh();
+  }
+
+  // Refetch on reconnect and during any gaps in Realtime delivery.
   window.setInterval(poll, 3000);
   document.addEventListener('visibilitychange', poll);
   window.addEventListener('online', poll);

@@ -4,6 +4,7 @@ export const categories = [
     title: 'Geografi',
     description: 'Lande, hovedstæder og steder rundt om i verden.',
     path: '/geografi/',
+    quizType: 'globe',
   },
   {
     id: 'generel-viden',
