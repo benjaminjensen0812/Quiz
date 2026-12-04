@@ -15,7 +15,7 @@ declare
   rare_seed double precision;
   frequency bigint;
 begin
-  if (select count(*) from private.rare_questions where category = 'geografi') <> 8
+  if (select count(*) from private.rare_questions where category = 'geografi') < 18
     or exists (
       select 1 from private.rare_questions q where
         (select count(*) from private.rare_options where question_id = q.id) < 8
@@ -71,7 +71,8 @@ begin
   perform set_config('request.jwt.claim.sub', guest::text, true);
   snapshot := public.get_geography_game(room);
   if snapshot->>'type' <> 'rare-answer' or snapshot->'players'->0->'locked' <> 'true'::jsonb
-    or snapshot->'players'->0->'answer' <> 'null'::jsonb or snapshot->'players'->0->'points' <> 'null'::jsonb then
+    or snapshot->'players'->0->'answer' <> 'null'::jsonb or snapshot->'players'->0->'points' <> 'null'::jsonb
+    or snapshot->'answer_options' is distinct from 'null'::jsonb then
     raise exception 'Open snapshots leaked an answer or points';
   end if;
   reply := public.submit_rare_answer(room, 1, 'Mónaco');
@@ -94,6 +95,11 @@ begin
     or snapshot->'players'->2->>'answer' <> 'Månen' or snapshot->'players'->2->>'lives' <> '4' then
     raise exception 'Reveal, frozen scores or the lowest score penalty was incorrect';
   end if;
+  if jsonb_array_length(snapshot->'answer_options') is distinct from 8
+    or not (snapshot->'answer_options' @> '[{"name":"Monaco","points":100},{"name":"Andorra","points":70}]'::jsonb)
+    or date_part('epoch', (snapshot->>'deadline')::timestamptz - clock_timestamp()) not between 19 and 20 then
+    raise exception 'The reveal should include all answer tiers and leave time to browse them';
+  end if;
 
   reset role;
   select answer_count into frequency from private.rare_options
@@ -107,6 +113,12 @@ begin
   if (private.rare_points('frankrig-graense')->>'AND')::int <> 100 then
     raise exception 'Accumulating answers did not change the gold tier';
   end if;
+
+  set local role authenticated;
+  if not (public.get_geography_game(room)->'answer_options' @> '[{"name":"Monaco","points":100}]'::jsonb) then
+    raise exception 'Answer options should retain the tiers frozen at the start of the round';
+  end if;
+  reset role;
 
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
   set local role authenticated;
@@ -151,6 +163,52 @@ begin
   if exists (
     select 1 from jsonb_array_elements(snapshot->'players') p where p->>'points' <> '100' or (p->>'lost_life')::boolean
   ) then raise exception 'Players tied on the gold answer should all receive 100 and keep their lives'; end if;
+
+  reset role;
+  update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
+  set local role authenticated;
+  perform setseed(rare_seed);
+  perform public.advance_geography_game(room, 3, 'results');
+  reset role;
+  update private.rare_rounds set question_id = 'europaeiske-hovedstaeder', points = private.rare_points('europaeiske-hovedstaeder')
+  where room_id = room and round_number = 4;
+  set local role authenticated;
+  snapshot := public.get_geography_game(room);
+  if snapshot->>'answer_kind' <> 'capital' or snapshot->'answer_options' is distinct from 'null'::jsonb
+    or public.submit_rare_answer(room, 4, 'Danmark')->'valid' <> 'false'::jsonb
+    or public.submit_rare_answer(room, 4, 'Copenhagen')->>'answer' <> 'København' then
+    raise exception 'Capital rounds need to recognize city aliases and reject country names';
+  end if;
+  perform set_config('request.jwt.claim.sub', guest::text, true);
+  if public.submit_rare_answer(room, 4, 'Vatican City')->>'answer' <> 'Vatikanbyen' then
+    raise exception 'The Vatican capital alias was not recognized';
+  end if;
+  perform set_config('request.jwt.claim.sub', third::text, true);
+  perform public.submit_rare_answer(room, 4, 'Bern');
+  snapshot := public.get_geography_game(room);
+  if jsonb_array_length(snapshot->'answer_options') is distinct from 44
+    or not (snapshot->'answer_options' @> '[{"name":"Vatikanbyen","points":100},{"name":"København","points":10}]'::jsonb)
+    or snapshot->'players'->0->>'answer' <> 'København' then
+    raise exception 'The capital reveal used country names or scored the wrong answer';
+  end if;
+
+  reset role;
+  update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
+  set local role authenticated;
+  perform setseed(rare_seed);
+  perform public.advance_geography_game(room, 4, 'results');
+  reset role;
+  update private.rare_rounds set question_id = 'lande-i-asien', points = private.rare_points('lande-i-asien')
+  where room_id = room and round_number = 5;
+  if (select count(*) from private.rare_options where question_id = 'lande-i-asien') <> 48 then
+    raise exception 'Expected 48 eligible answers in the Asian countries question';
+  end if;
+  set local role authenticated;
+  if public.get_geography_game(room)->>'answer_kind' <> 'country'
+    or public.submit_rare_answer(room, 5, 'Tokyo')->'valid' <> 'false'::jsonb
+    or public.submit_rare_answer(room, 5, 'Japan')->>'answer' <> 'Japan' then
+    raise exception 'The Asian countries round must recognize countries instead of capitals';
+  end if;
 end;
 $$;
 

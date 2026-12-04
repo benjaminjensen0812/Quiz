@@ -32,7 +32,7 @@ const messages = {
   globe_country_changed: 'Dit gemte land har ændret sig. Tjek det, og prøv igen.',
   geography_host_required: 'Det er værten, der kan starte geografiquizzen.',
   geography_unknown_format: 'Denne spiltype kræver en nyere version af Quiz.',
-  rare_answer_length: 'Skriv et landenavn på 1–64 tegn.',
+  rare_answer_length: 'Skriv et svar på 1–64 tegn.',
   rare_round_closed: 'Runden er slut. Du kan svare igen i næste runde.',
   PGRST202: 'Party-databasen er ikke sat op. Kør SQL-migrationen i Supabase.',
   PGRST205: 'Party-databasen er ikke sat op. Kør SQL-migrationen i Supabase.',

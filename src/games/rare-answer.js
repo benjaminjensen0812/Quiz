@@ -32,11 +32,11 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
   slot.innerHTML = `
     <div class="card rare-panel">
       <form class="rare-form">
-        <p>Et sjældent, korrekt land giver flest point.</p>
+        <p>Et sjældent, korrekt svar giver flest point.</p>
         <label for="rare-country">Skriv et land</label>
         <div class="rare-input-row">
-          <input id="rare-country" name="country" type="text" maxlength="64" required
-            spellcheck="false" autocomplete="off" placeholder="Fx Spanien" aria-describedby="rare-status">
+          <input id="rare-country" name="answer" type="text" maxlength="64" required
+            spellcheck="false" autocomplete="off" aria-describedby="rare-status">
           <button class="button button-primary" type="submit">Indsend svar</button>
         </div>
         <p id="rare-status" role="status"></p>
@@ -44,22 +44,35 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
       <section class="rare-reveal" aria-labelledby="rare-reveal-title" hidden>
         <h3 id="rare-reveal-title">Svarfordeling</h3>
         <ul class="rare-distribution"></ul>
+        <section class="rare-tier-guide" aria-labelledby="rare-tier-title" hidden>
+          <h3 id="rare-tier-title">Bedste svar</h3>
+          <div class="rare-tier-list"></div>
+        </section>
       </section>
     </div>
   `;
 
   const form = slot.querySelector('form');
   const input = slot.querySelector('input');
+  const label = slot.querySelector('label');
   const button = form.querySelector('button');
   const status = slot.querySelector('#rare-status');
   const reveal = slot.querySelector('.rare-reveal');
   const distribution = slot.querySelector('.rare-distribution');
+  const tierGuide = slot.querySelector('.rare-tier-guide');
+  const tierList = slot.querySelector('.rare-tier-list');
   let state;
   let pending;
 
   function feedback(message = '', error = false) {
     status.dataset.error = String(error);
     status.textContent = message;
+  }
+
+  function wrongAnswer() {
+    feedback(state?.answer_kind === 'capital'
+      ? 'Forkert svar. Prøv en anden hovedstad.'
+      : 'Forkert svar. Prøv et andet land.', true);
   }
 
   function tick() {
@@ -93,7 +106,7 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
         feedback('Gyldigt svar. Dit svar er låst.');
       } else {
         pending = undefined;
-        feedback('Forkert svar. Prøv et andet land.', true);
+        wrongAnswer();
         tick();
         input.focus();
         input.select();
@@ -110,15 +123,16 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
   });
 
   return {
-    render(next, { changed, changedRound }) {
+    render(next, { changed, changedRound, changedPhase }) {
       const entering = !state;
       state = next;
       if (!changed && !entering) return;
       const player = viewer();
       if (changedRound || entering) {
         pending = undefined;
+        label.textContent = next.answer_kind === 'capital' ? 'Skriv en hovedstad' : 'Skriv et land';
         input.value = player?.answer ?? '';
-        if (player?.valid === false) feedback('Forkert svar. Prøv et andet land.', true);
+        if (player?.valid === false) wrongAnswer();
         else feedback();
       }
       const guessing = next.phase === 'guessing';
@@ -127,6 +141,10 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
       if (!guessing) {
         pending = undefined;
         distribution.replaceChildren(...distributionRows(next.players));
+        if (entering || changedRound || changedPhase) {
+          tierGuide.hidden = !next.answer_options?.length;
+          tierList.replaceChildren(...answerTiers(next.answer_options ?? [], next.answer_kind));
+        }
       } else if (player?.locked) {
         pending = undefined;
         input.value = player.answer ?? '';
@@ -138,6 +156,37 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
     tick,
     hide() { state = undefined; pending = undefined; },
   };
+}
+
+function answerTiers(options, kind) {
+  const groups = new Map();
+  for (const option of options) {
+    if (!groups.has(option.points)) groups.set(option.points, []);
+    groups.get(option.points).push(option);
+  }
+  const [singular, plural] = kind === 'capital' ? ['hovedstad', 'hovedstæder'] : ['land', 'lande'];
+  return [...groups].sort(([a], [b]) => b - a).map(([points, answers]) => {
+    const category = document.createElement('details');
+    category.className = 'rare-tier';
+    category.name = 'rare-answer-tiers';
+    category.open = points === 100;
+
+    const label = document.createElement('summary');
+    const count = document.createElement('span');
+    count.className = 'rare-count';
+    count.textContent = `${answers.length} ${answers.length === 1 ? singular : plural}`;
+    label.append(pointsBadge(points), count);
+
+    const list = document.createElement('ul');
+    for (const { name } of answers.toSorted((a, b) => a.name.localeCompare(b.name, 'da'))) {
+      const item = document.createElement('li');
+      item.textContent = name;
+      list.append(item);
+    }
+
+    category.append(label, list);
+    return category;
+  });
 }
 
 function pointsBadge(points) {
