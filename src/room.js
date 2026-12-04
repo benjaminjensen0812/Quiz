@@ -1,0 +1,198 @@
+import { partyError, partyRpc, partySession, readParty, supabase } from './supabase.js';
+
+export async function showRoom({ content, category, roomId, setupMessage }) {
+  content.innerHTML = `
+    <div class="room-header">
+      <div><h1>${category.title}party</h1><p id="room-summary" role="status">Indlæser rum …</p></div>
+      <a class="button button-outline" href="${category.path}">Tilbage til ${category.title.toLowerCase()}</a>
+    </div>
+    <div class="mode-grid room-grid" hidden>
+      <section class="card" aria-labelledby="invite-title">
+        <h2 id="invite-title">Invitér deltagere</h2>
+        <div class="invite-code"></div>
+        <div class="invite-actions">
+          <button type="button" class="button button-outline" id="copy-invite">Kopiér invitationslink</button>
+        </div>
+        <label class="invite-link" hidden>Invitationslink<input id="invite-link" readonly></label>
+        <p id="copy-status" class="room-status" role="status"></p>
+      </section>
+      <section class="card" aria-labelledby="players-title">
+        <h2 id="players-title">Deltagere</h2>
+        <ul class="player-list"></ul>
+      </section>
+      <section class="card" aria-labelledby="turn-title">
+        <h2 id="turn-title">Hvem har turen?</h2>
+        <p class="turn-text" role="status"></p>
+        <button type="button" class="button button-primary turn-button" disabled>Giv turen videre</button>
+        <p id="turn-result" class="room-status" role="status"></p>
+      </section>
+    </div>
+    <p id="room-connection" class="room-status" role="status" data-error="true"></p>
+    <div class="invite-actions" id="room-recovery" hidden>
+      <a class="button button-primary" href="${category.path}#deltag">Deltag med kode</a>
+      <button type="button" class="button button-outline">Prøv igen</button>
+    </div>
+  `;
+
+  const summary = content.querySelector('#room-summary');
+  const recovery = content.querySelector('#room-recovery');
+  recovery.querySelector('button').addEventListener('click', () => location.reload());
+
+  function unavailable(message) {
+    summary.textContent = message;
+    recovery.hidden = false;
+  }
+
+  if (!supabase) {
+    unavailable(setupMessage);
+    return;
+  }
+
+  const missingRoom = 'Du har ikke adgang til dette rum. Deltag med invitationskoden.';
+  if (!/^[\da-f]{8}(-[\da-f]{4}){3}-[\da-f]{12}$/i.test(roomId)) {
+    unavailable(missingRoom);
+    return;
+  }
+
+  let session;
+  let room;
+  try {
+    session = await partySession();
+    if (session) room = await readParty(roomId, category.id);
+  } catch (error) {
+    unavailable(partyError(error));
+    return;
+  }
+
+  if (!room) {
+    unavailable(missingRoom);
+    return;
+  }
+
+  const playerId = session.user.id;
+  const roomGrid = content.querySelector('.room-grid');
+  const playersList = content.querySelector('.player-list');
+  const turnText = content.querySelector('.turn-text');
+  const turnButton = content.querySelector('.turn-button');
+  const turnResult = content.querySelector('#turn-result');
+  const connectionStatus = content.querySelector('#room-connection');
+  const inviteDisplay = content.querySelector('.invite-code');
+  const inviteLinkInput = content.querySelector('#invite-link');
+  const copyStatus = content.querySelector('#copy-status');
+  const invite = new URL(category.path, location.origin);
+  invite.searchParams.set('kode', room.invite_code);
+  invite.hash = 'deltag';
+  inviteDisplay.textContent = room.invite_code.match(/.{4}/g).join('-');
+  inviteLinkInput.value = invite.href;
+  let readPending;
+  let writePending = false;
+  let connectionLost = false;
+
+  content.querySelector('#copy-invite').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(invite.href);
+      copyStatus.textContent = 'Invitationslink kopieret.';
+    } catch {
+      inviteLinkInput.closest('label').hidden = false;
+      inviteLinkInput.select();
+      copyStatus.textContent = 'Du kan kopiere det markerede link.';
+    }
+  });
+
+  function render(nextRoom) {
+    const players = nextRoom.players.toSorted((a, b) => a.position - b.position);
+    const changed = room !== nextRoom && (
+      room.turn_number !== nextRoom.turn_number || room.players.length !== players.length
+    );
+
+    if (playersList.childElementCount === 0 || changed) {
+      playersList.replaceChildren(...players.map((player) => playerRow(player, nextRoom, playerId)));
+    }
+
+    const active = players.find(({ player_id: id }) => id === nextRoom.active_player_id);
+    const myTurn = active?.player_id === playerId;
+    const message = players.length < 2
+      ? 'Venter på mindst én anden deltager.'
+      : myTurn ? 'Det er din tur.' : `${active.display_name} har turen.`;
+
+    if (turnText.textContent !== message) turnText.textContent = message;
+    turnButton.disabled = writePending || connectionLost || !myTurn || players.length < 2;
+    room = nextRoom;
+  }
+
+  function refresh() {
+    readPending ??= (async () => {
+      try {
+        const updated = await readParty(roomId, category.id);
+        if (!updated) throw new Error('party_room_unavailable');
+
+        connectionLost = false;
+        connectionStatus.textContent = '';
+        render(updated);
+      } catch (error) {
+        connectionLost = true;
+        turnButton.disabled = true;
+        const message = partyError(error);
+        if (connectionStatus.textContent !== message) connectionStatus.textContent = message;
+      }
+    })().finally(() => { readPending = undefined; });
+    return readPending;
+  }
+
+  turnButton.addEventListener('click', async () => {
+    if (turnButton.disabled) return;
+    const turn = room.turn_number;
+    writePending = true;
+    turnButton.disabled = true;
+    turnResult.textContent = '';
+
+    try {
+      await partyRpc('pass_party_turn', { p_room_id: roomId, p_expected_turn: turn });
+    } catch (error) {
+      turnResult.dataset.error = 'true';
+      turnResult.textContent = partyError(error);
+    } finally {
+      await readPending;
+      writePending = false;
+      await refresh();
+    }
+  });
+
+  const poll = () => {
+    if (!document.hidden && !writePending) refresh();
+  };
+
+  render(room);
+  summary.textContent = 'Spillerne får tur efter rækkefølgen, de deltager i.';
+  roomGrid.hidden = false;
+  // ponytail: short polling keeps online state in sync without a realtime service setup.
+  window.setInterval(poll, 3000);
+  document.addEventListener('visibilitychange', poll);
+  window.addEventListener('online', poll);
+}
+
+function playerRow(player, room, currentPlayerId) {
+  const item = document.createElement('li');
+  const name = document.createElement('span');
+  name.textContent = player.display_name;
+  name.className = 'player-name';
+  item.append(name);
+
+  const badges = document.createElement('span');
+  badges.className = 'player-roles';
+  const labels = [
+    [player.player_id === currentPlayerId, 'Dig'],
+    [player.player_id === room.host_id, 'Vært'],
+    [player.player_id === room.active_player_id, 'Har tur', 'turn-badge'],
+  ];
+
+  for (const [visible, label, style] of labels) {
+    if (!visible) continue;
+    const badge = document.createElement('span');
+    badge.className = style ? `badge ${style}` : 'badge';
+    badge.textContent = label;
+    badges.append(badge);
+  }
+  item.append(badges);
+  return item;
+}
