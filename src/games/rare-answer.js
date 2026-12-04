@@ -28,9 +28,15 @@ export const rareRound = {
   penalty: (player) => `${player.name} havde færrest point og mistede ét liv.`,
 };
 
-function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
+function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }) {
   slot.innerHTML = `
-    <div class="card rare-panel">
+    <div class="rare-layout">
+      <div class="globe-stage rare-globe-stage">
+        <div class="globe-surface rare-globe" tabindex="0" role="region" aria-label="Interaktiv globus. Træk eller brug piletasterne for at dreje."></div>
+        <p class="globe-loading" role="status">Indlæser globussen …</p>
+      </div>
+      <div class="card rare-panel">
+      <div class="rare-heading"></div>
       <form class="rare-form">
         <p>Et sjældent, korrekt svar giver flest point.</p>
         <label for="rare-country">Skriv et land</label>
@@ -49,9 +55,13 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
           <div class="rare-tier-list"></div>
         </section>
       </section>
+      </div>
     </div>
   `;
 
+  slot.querySelector('.rare-heading').append(gameHeader);
+  const globeSurface = slot.querySelector('.rare-globe');
+  const globeLoading = slot.querySelector('.globe-loading');
   const form = slot.querySelector('form');
   const input = slot.querySelector('input');
   const label = slot.querySelector('label');
@@ -63,6 +73,24 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
   const tierList = slot.querySelector('.rare-tier-list');
   let state;
   let pending;
+  let globe;
+  let globeLoadingPromise;
+
+  function showGlobe() {
+    if (globe) {
+      globe.setVisible(true);
+      return;
+    }
+    globeLoadingPromise ??= import('./globe-map.js').then(async (module) => {
+      const countries = await module.loadCountries();
+      globe = module.createGlobeMap(globeSurface, countries, () => {});
+      globeLoading.hidden = true;
+      if (!state) globe.setVisible(false);
+    }).catch(() => {
+      globeLoading.textContent = 'Globussen kunne ikke indlæses.';
+      globeLoadingPromise = undefined;
+    });
+  }
 
   function feedback(message = '', error = false) {
     status.dataset.error = String(error);
@@ -126,6 +154,7 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
     render(next, { changed, changedRound, changedPhase }) {
       const entering = !state;
       state = next;
+      if (entering) showGlobe();
       if (!changed && !entering) return;
       const player = viewer();
       if (changedRound || entering) {
@@ -154,7 +183,7 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
       }
     },
     tick,
-    hide() { state = undefined; pending = undefined; },
+    hide() { state = undefined; pending = undefined; globe?.setVisible(false); },
   };
 }
 

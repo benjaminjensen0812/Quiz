@@ -45,6 +45,8 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   `;
 
   const lobby = slot.querySelector('.globe-lobby');
+  const gameHeader = slot.querySelector('.globe-game-header');
+  const scoreboard = slot.querySelector('.globe-scoreboard');
   const returnLobby = slot.querySelector('#geography-return-lobby');
   const returnGame = slot.querySelector('#geography-return-game');
   let viewingLobby = false;
@@ -122,15 +124,17 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         active.view.hide?.();
         active.el.hidden = true;
       }
+      if (next.type === 'globe') board.insertBefore(gameHeader, scoreboard);
       active = views.get(next.type);
       if (!active) {
         const el = document.createElement('div');
         roundContent.append(el);
-        const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh });
+        const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh, gameHeader });
         active = { el, view, type: next.type };
         views.set(next.type, active);
       }
       active.el.hidden = false;
+      if (next.type === 'rare-answer') active.el.querySelector('.rare-heading').append(gameHeader);
     }
 
     returnLobby.hidden = next.phase !== 'finished' && viewer()?.lives > 0;
