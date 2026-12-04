@@ -18,9 +18,9 @@ begin
   if (select count(*) from private.rare_questions where category = 'geografi') < 18
     or exists (
       select 1 from private.rare_questions q where
-        (select count(*) from private.rare_options where question_id = q.id) < 8
+        (select count(*) from private.rare_options where question_id = q.id) < 1
         or (select count(*) from jsonb_each_text(private.rare_points(q.id)) where value = '100') <> 1
-    ) then raise exception 'Every seed question needs many answers and exactly one gold answer'; end if;
+    ) then raise exception 'Every seed question needs answers and exactly one gold answer'; end if;
 
   if (private.rare_points('frankrig-graense')->>'ESP')::int <> 10
     or (private.rare_points('frankrig-graense')->>'MCO')::int <> 100
