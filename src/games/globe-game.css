@@ -25,6 +25,8 @@
   margin-bottom: .9rem;
 }
 
+#geography-return-lobby { margin-top: .75rem; }
+
 .globe-round {
   color: #a7bdcc;
   font-size: .85rem;
@@ -60,7 +62,7 @@
 
 .globe-game-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(15rem, 19rem);
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
   gap: .9rem;
 }
@@ -172,10 +174,12 @@
   font-weight: 800;
 }
 
+.globe-scoreboard { margin-bottom: .9rem; }
 .globe-scoreboard h3 { margin: 0 0 .6rem; }
-.globe-players { margin: 0; padding: 0; list-style: none; }
+.globe-players { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0; padding: 0; list-style: none; }
 .globe-player {
   min-height: 3.5rem;
+  flex: 1 1 15rem;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
@@ -198,8 +202,9 @@
 .globe-player-details { display: grid; gap: .15rem; overflow-wrap: anywhere; }
 .globe-player-name { font-size: .9rem; font-weight: 670; }
 .globe-player-status { font-size: .8rem; color: var(--muted); }
-.globe-player-lives { color: var(--accent); font-size: .8rem; font-variant-numeric: tabular-nums; }
-.globe-player-lives.lost-life { color: var(--error); }
+.globe-player-lives { display: flex; gap: .08rem; white-space: nowrap; font-size: 1.15rem; line-height: 1; }
+.heart { color: #ef4b55; }
+.heart-lost { color: #101316; -webkit-text-stroke: .7px #a5afb5; }
 .globe-result:not(:empty) {
   padding: .7rem;
   margin-top: .5rem;

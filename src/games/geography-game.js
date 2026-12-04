@@ -23,6 +23,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         <div>
           <p class="globe-round"></p>
           <h2 id="geography-question"></h2>
+          <button class="button button-primary" type="button" id="geography-return-lobby" hidden>Tilbage til party</button>
         </div>
         <div class="globe-clock">
           <span class="globe-clock-label">Tid tilbage</span>
@@ -31,16 +32,15 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
           <button type="button" class="button button-primary globe-next-round" hidden>Næste runde</button><span class="globe-wait-host" hidden>Venter på, at værten starter næste runde.</span>
         </div>
       </div>
+      <section class="card globe-scoreboard" aria-labelledby="geography-players-title">
+        <h3 id="geography-players-title">Spillere</h3>
+        <ol class="globe-players"></ol>
+        <p class="globe-result" role="status"></p>
+      </section>
       <div class="globe-game-grid">
         <div id="geography-round-content"></div>
-        <section class="card globe-scoreboard" aria-labelledby="geography-players-title">
-          <h3 id="geography-players-title">Spillere</h3>
-          <ol class="globe-players"></ol>
-          <p class="globe-result" role="status"></p>
-        </section>
       </div>
       <p class="globe-connection" role="status"></p>
-      <button class="button button-outline" type="button" id="geography-return-lobby" hidden>Tilbage til lobbyen</button>
     </section>
   `;
 
@@ -325,8 +325,14 @@ function playerRow(player, index, guessing, viewerId, format, state) {
 
   const lives = document.createElement('span');
   lives.className = 'globe-player-lives';
-  lives.textContent = player.lost_life ? `${player.lives} liv (−1)` : `${player.lives} liv`;
-  lives.classList.toggle('lost-life', player.lost_life);
+  lives.setAttribute('aria-label', `${player.lives} af 5 liv${player.lost_life ? ', mistede ét liv' : ''}`);
+  for (let position = 0; position < 5; position += 1) {
+    const heart = document.createElement('span');
+    heart.className = position < player.lives ? 'heart' : 'heart heart-lost';
+    heart.setAttribute('aria-hidden', 'true');
+    heart.textContent = '♥';
+    lives.append(heart);
+  }
   row.append(number, details, lives);
   return row;
 }
