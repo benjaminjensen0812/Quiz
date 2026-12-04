@@ -10,7 +10,8 @@
 }
 
 .globe-lobby p { margin-top: .35rem; }
-#globe-lobby-status { color: var(--accent); }
+#geography-lobby-status { color: var(--accent); }
+#geography-setup { color: var(--muted); }
 
 .room-header.is-playing { align-items: center; }
 .room-header.is-playing h1 { font-size: 1.3rem; letter-spacing: -.025em; }
@@ -30,7 +31,7 @@
   margin-bottom: .2rem;
 }
 
-#globe-question {
+#geography-question {
   font-size: clamp(1.7rem, 5vw, 2.8rem);
   line-height: 1.1;
 }
@@ -64,6 +65,7 @@
   gap: .9rem;
 }
 .globe-view { min-width: 0; }
+#geography-round-content { min-width: 0; }
 .globe-stage {
   position: relative;
   height: clamp(26rem, 48vw, 40rem);
@@ -205,4 +207,10 @@
   .globe-stage { height: max(17rem, 91vw); }
   .globe-scoreboard { padding: .9rem; }
   .globe-tools { font-size: .8rem; }
+}
+@media (min-width: 43rem) {
+  .globe-game-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
 }

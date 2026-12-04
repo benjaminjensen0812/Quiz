@@ -96,6 +96,10 @@ export function createGlobeMap(container, countries, onGuess) {
 
   return {
     placeAtCenter,
+    setVisible(visible) {
+      if (visible) globe.resumeAnimation();
+      else globe.pauseAnimation();
+    },
     show({ pins, reference, countryCode, reveal }) {
       globe.htmlElementsData(reference ? [...pins, { ...reference, answer: true }] : pins);
       const current = reference ? countryCode : undefined;

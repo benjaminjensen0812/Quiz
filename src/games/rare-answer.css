@@ -1,0 +1,42 @@
+.rare-panel { min-width: 0; }
+.rare-form { display: grid; gap: .7rem; }
+.rare-form p { margin: 0; }
+.rare-form label { font-size: .88rem; font-weight: 650; }
+.rare-input-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; }
+#rare-status:empty { display: none; }
+#rare-status { color: var(--accent); min-height: 1.25em; }
+#rare-status[data-error="true"] { color: var(--error); }
+.rare-reveal h3 { margin: 0 0 .7rem; }
+.rare-distribution { margin: 0; padding: 0; list-style: none; }
+.rare-distribution li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: .5rem;
+  padding: .6rem 0;
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.rare-count { color: var(--muted); font-size: .84rem; }
+.rare-points {
+  justify-self: start;
+  display: inline-block;
+  max-width: 100%;
+  border-radius: .35rem;
+  padding: .2rem .4rem;
+  background: #d7dce0;
+  color: #24292c;
+  font-size: .75rem;
+  font-weight: 750;
+}
+.rare-points-medium { background: #b6e4fa; color: #12374a; }
+.rare-points-rare { background: #f4a8ae; color: #4a1421; }
+.rare-points-ultra { background: #d9c6fb; color: #3a205e; }
+.rare-points-gold { background: #f6d582; color: #4a340b; }
+.rare-points-zero { background: #293237; color: #d1dada; }
+
+@media (max-width: 29rem) {
+  .rare-input-row { grid-template-columns: 1fr; }
+  .rare-distribution li { grid-template-columns: minmax(0, 1fr) auto; }
+  .rare-distribution .rare-points { grid-column: 1 / -1; }
+}

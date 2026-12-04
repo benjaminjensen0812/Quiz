@@ -1,0 +1,175 @@
+import { partyError, partyRpc } from '../supabase.js';
+import './rare-answer.css';
+
+const tiers = {
+  10: ['Almen viden', 'common'],
+  20: ['Medium', 'medium'],
+  50: ['Rare', 'rare'],
+  70: ['Ultra rare', 'ultra'],
+  100: ['1 af 1', 'gold'],
+};
+
+export const rareRound = {
+  title: 'Rare Answer',
+  mount: mountRareRound,
+  prompt: (state) => state.prompt,
+  showPlayer(details, player, guessing) {
+    const status = document.createElement('span');
+    status.className = 'globe-player-status';
+    if (guessing) {
+      status.textContent = player.locked ? 'Svar låst' : 'Afventer svar';
+      details.append(status);
+      return;
+    }
+    status.textContent = player.valid ? `${player.answer} · Gyldigt`
+      : player.answer ? `${player.answer} · Forkert` : 'Intet svar';
+    details.append(status, pointsBadge(player.points));
+  },
+  penalty: (player) => `${player.name} havde færrest point og mistede ét liv.`,
+};
+
+function mountRareRound(slot, { roomId, canAnswer, viewer, refresh }) {
+  slot.innerHTML = `
+    <div class="card rare-panel">
+      <form class="rare-form">
+        <p>Et sjældent, korrekt land giver flest point.</p>
+        <label for="rare-country">Skriv et land</label>
+        <div class="rare-input-row">
+          <input id="rare-country" name="country" type="text" maxlength="64" required
+            spellcheck="false" autocomplete="off" placeholder="Fx Spanien" aria-describedby="rare-status">
+          <button class="button button-primary" type="submit">Indsend svar</button>
+        </div>
+        <p id="rare-status" role="status"></p>
+      </form>
+      <section class="rare-reveal" aria-labelledby="rare-reveal-title" hidden>
+        <h3 id="rare-reveal-title">Svarfordeling</h3>
+        <ul class="rare-distribution"></ul>
+      </section>
+    </div>
+  `;
+
+  const form = slot.querySelector('form');
+  const input = slot.querySelector('input');
+  const button = form.querySelector('button');
+  const status = slot.querySelector('#rare-status');
+  const reveal = slot.querySelector('.rare-reveal');
+  const distribution = slot.querySelector('.rare-distribution');
+  let state;
+  let pending;
+
+  function feedback(message = '', error = false) {
+    status.dataset.error = String(error);
+    status.textContent = message;
+  }
+
+  function tick() {
+    const player = viewer();
+    const editable = canAnswer() && !pending && !player?.locked;
+    input.readOnly = !editable;
+    button.disabled = !editable || !input.value.trim();
+  }
+
+  form.addEventListener('input', () => {
+    if (status.dataset.error === 'true') feedback();
+    tick();
+  });
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (button.disabled || !canAnswer() || viewer()?.locked) return;
+
+    const request = { round: state.round, answer: input.value.trim() };
+    pending = request;
+    feedback('Tjekker dit svar …');
+    tick();
+
+    try {
+      const reply = await partyRpc('submit_rare_answer', {
+        p_room_id: roomId, p_round: request.round, p_answer: request.answer,
+      });
+      if (pending !== request) return;
+      if (reply.valid) {
+        input.value = reply.answer;
+        feedback('Gyldigt svar. Dit svar er låst.');
+      } else {
+        pending = undefined;
+        feedback('Forkert svar. Prøv et andet land.', true);
+        tick();
+        input.focus();
+        input.select();
+      }
+    } catch (error) {
+      if (pending === request) {
+        pending = undefined;
+        feedback(partyError(error), true);
+      }
+    } finally {
+      refresh();
+      if (state) tick();
+    }
+  });
+
+  return {
+    render(next, { changed, changedRound }) {
+      const entering = !state;
+      state = next;
+      if (!changed && !entering) return;
+      const player = viewer();
+      if (changedRound || entering) {
+        pending = undefined;
+        input.value = player?.answer ?? '';
+        if (player?.valid === false) feedback('Forkert svar. Prøv et andet land.', true);
+        else feedback();
+      }
+      const guessing = next.phase === 'guessing';
+      form.hidden = !guessing;
+      reveal.hidden = guessing;
+      if (!guessing) {
+        pending = undefined;
+        distribution.replaceChildren(...distributionRows(next.players));
+      } else if (player?.locked) {
+        pending = undefined;
+        input.value = player.answer ?? '';
+        feedback('Gyldigt svar. Dit svar er låst.');
+      } else if (!player?.lives) {
+        feedback('Du kan følge runden fra sidelinjen.');
+      }
+    },
+    tick,
+    hide() { state = undefined; pending = undefined; },
+  };
+}
+
+function pointsBadge(points) {
+  const badge = document.createElement('span');
+  const [label, tier] = tiers[points] ?? ['', 'zero'];
+  badge.className = `rare-points rare-points-${tier}`;
+  badge.textContent = label ? `${label} · ${points} point` : '0 point';
+  return badge;
+}
+
+function distributionRows(players) {
+  const answers = new Map();
+  for (const player of players) {
+    if (player.points == null) continue;
+    const key = player.code ?? (player.answer ? 'wrong' : 'missing');
+    const entry = answers.get(key) ?? {
+      label: player.valid ? player.answer : player.answer ? 'Forkerte svar' : 'Intet svar',
+      total: 0,
+      points: player.points,
+    };
+    entry.total += 1;
+    answers.set(key, entry);
+  }
+
+  return [...answers.values()].sort((a, b) => b.total - a.total || b.points - a.points).map((entry) => {
+    const row = document.createElement('li');
+    const title = document.createElement('span');
+    title.textContent = entry.label;
+    const count = document.createElement('span');
+    count.className = 'rare-count';
+    count.textContent = entry.total === 1 ? '1 spiller' : `${entry.total} spillere`;
+    row.append(title, count, pointsBadge(entry.points));
+    return row;
+  });
+}

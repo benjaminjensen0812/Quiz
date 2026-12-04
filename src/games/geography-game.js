@@ -1,0 +1,304 @@
+import { partyError, partyRpc } from '../supabase.js';
+import { globeRound } from './globe-game.js';
+import { rareRound } from './rare-answer.js';
+import './globe-game.css';
+
+const formats = { globe: globeRound, 'rare-answer': rareRound };
+
+export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying }) {
+  const isHost = playerId === hostId;
+  slot.innerHTML = `
+    <section class="card globe-lobby" aria-labelledby="geography-lobby-title">
+      <div>
+        <h2 id="geography-lobby-title">Geografiquiz</h2>
+        <p>Spil Find landet og Rare Answer. Alle gætter samtidig og starter med fem liv.</p>
+        <p id="geography-lobby-status" role="status">Indlæser spillet …</p>
+        <p id="geography-setup" role="status" hidden>Kør migrationen til Rare Answer for at spille med begge typer.</p>
+      </div>
+      <button class="button button-primary" type="button" id="geography-start" disabled ${isHost ? '' : 'hidden'}>Start geografiquiz</button>
+    </section>
+    <section class="globe-game" aria-labelledby="geography-question" hidden>
+      <div class="globe-game-header">
+        <div>
+          <p class="globe-round"></p>
+          <h2 id="geography-question"></h2>
+        </div>
+        <div class="globe-clock">
+          <span class="globe-clock-label">Tid tilbage</span>
+          <span class="globe-clock-value"></span>
+          <progress aria-label="Rundens nedtælling" max="30" value="30"></progress>
+          <span class="globe-next-round" hidden></span>
+        </div>
+      </div>
+      <div class="globe-game-grid">
+        <div id="geography-round-content"></div>
+        <section class="card globe-scoreboard" aria-labelledby="geography-players-title">
+          <h3 id="geography-players-title">Spillere</h3>
+          <ol class="globe-players"></ol>
+          <p class="globe-result" role="status"></p>
+        </section>
+      </div>
+      <p class="globe-connection" role="status"></p>
+    </section>
+  `;
+
+  const lobby = slot.querySelector('.globe-lobby');
+  const board = slot.querySelector('.globe-game');
+  const startButton = slot.querySelector('#geography-start');
+  const lobbyStatus = slot.querySelector('#geography-lobby-status');
+  const setup = slot.querySelector('#geography-setup');
+  const question = slot.querySelector('#geography-question');
+  const roundText = slot.querySelector('.globe-round');
+  const clock = slot.querySelector('.globe-clock');
+  const clockValue = slot.querySelector('.globe-clock-value');
+  const nextRound = slot.querySelector('.globe-next-round');
+  const clockProgress = slot.querySelector('progress');
+  const playerList = slot.querySelector('.globe-players');
+  const result = slot.querySelector('.globe-result');
+  const connection = slot.querySelector('.globe-connection');
+  const roundContent = slot.querySelector('#geography-round-content');
+
+  let playerCount = 0;
+  let ready = false;
+  let starting = false;
+  let legacy = false;
+  let state;
+  let clockOffset = 0;
+  let nextAdvanceAttempt = 0;
+  let reading;
+  let readAgain = false;
+  let advancing = false;
+  let active;
+  const views = new Map();
+
+  function updateLobby() {
+    startButton.disabled = !ready || starting || playerCount < 2;
+    if (!ready || starting) return;
+
+    setup.hidden = !legacy;
+    setText(startButton, legacy ? 'Start globusquiz' : 'Start geografiquiz');
+    setText(lobbyStatus, playerCount < 2
+      ? 'Venter på mindst to spillere.'
+      : isHost ? 'Klar til at starte.' : 'Værten starter spillet.');
+  }
+
+  function remainingSeconds() {
+    if (!state?.deadline) return 0;
+    return Math.max(0, Math.ceil((Date.parse(state.deadline) - performance.now() - clockOffset) / 1000));
+  }
+
+  function viewer() {
+    return state?.players.find((player) => player.id === playerId);
+  }
+
+  function canAnswer() {
+    return state?.phase === 'guessing' && remainingSeconds() > 0 && viewer()?.lives > 0;
+  }
+
+  function render(next) {
+    const format = formats[next.type];
+    if (!format) throw new Error('geography_unknown_format');
+
+    const changedRound = state?.round !== next.round;
+    const changedPhase = state?.phase !== next.phase;
+    const changed = changedRound || changedPhase || state?.revision !== next.revision;
+    if (changedRound || changedPhase) nextAdvanceAttempt = 0;
+    state = next;
+
+    if (board.hidden) {
+      lobby.hidden = true;
+      board.hidden = false;
+      onPlaying();
+    }
+
+    if (active?.type !== next.type) {
+      if (active) {
+        active.view.hide?.();
+        active.el.hidden = true;
+      }
+      active = views.get(next.type);
+      if (!active) {
+        const el = document.createElement('div');
+        roundContent.append(el);
+        const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh });
+        active = { el, view, type: next.type };
+        views.set(next.type, active);
+      }
+      active.el.hidden = false;
+    }
+
+    if (changed) {
+      const guessing = next.phase === 'guessing';
+      setText(roundText, `Runde ${next.round} · ${format.title}`);
+      setText(question, format.prompt(next, guessing));
+      nextRound.hidden = next.phase !== 'results';
+      playerList.replaceChildren(...next.players.map((player, index) => playerRow(player, index, guessing, playerId, format)));
+      setText(result, guessing ? '' : resultText(next, format));
+    }
+
+    active.view.render(next, { changed, changedRound, changedPhase });
+    tick();
+  }
+
+  async function getSnapshot() {
+    if (!legacy) {
+      try {
+        return await partyRpc('get_geography_game', { p_room_id: roomId });
+      } catch (error) {
+        if (error?.code !== 'PGRST202') throw error;
+        legacy = true;
+      }
+    }
+    const next = await partyRpc('get_globe_game', { p_room_id: roomId });
+    return next && { ...next, type: 'globe' };
+  }
+
+  async function read() {
+    try {
+      const began = performance.now();
+      const next = await getSnapshot();
+      const now = performance.now();
+      const wasReady = ready;
+      ready = true;
+      setText(connection, '');
+      if (!wasReady && !state) onAvailable();
+      if (next) {
+        clockOffset = Date.parse(next.server_now) + Math.min((now - began) / 2, 1000) - now;
+        render(next);
+      } else {
+        updateLobby();
+        if (!wasReady) globeRound.preload().catch(() => {});
+      }
+    } catch (error) {
+      ready = false;
+      const message = error?.code === 'PGRST202'
+        ? 'Geografiquiz kræver Supabase-migrationerne.'
+        : partyError(error);
+      if (state) {
+        setText(connection, message);
+      } else {
+        startButton.disabled = true;
+        setText(lobbyStatus, message);
+      }
+    }
+  }
+
+  function refresh() {
+    if (reading) {
+      readAgain = true;
+      return reading;
+    }
+    reading = read().finally(() => {
+      reading = undefined;
+      if (readAgain) {
+        readAgain = false;
+        refresh();
+      }
+    });
+    return reading;
+  }
+
+  async function advance() {
+    const { round, phase } = state;
+    advancing = true;
+    nextAdvanceAttempt = performance.now() + 1200;
+    try {
+      const rpc = legacy ? 'advance_globe_game' : 'advance_geography_game';
+      await partyRpc(rpc, { p_room_id: roomId, p_round: round, p_phase: phase });
+      refresh();
+    } catch (error) {
+      setText(connection, partyError(error));
+    } finally {
+      advancing = false;
+    }
+  }
+
+  function tick() {
+    if (!state || document.hidden) return;
+    const seconds = remainingSeconds();
+    const guessing = state.phase === 'guessing';
+    active.view.tick();
+    const guessSeconds = guessing ? seconds : 0;
+    setText(clockValue, String(guessSeconds));
+    clockProgress.value = guessSeconds;
+    clock.classList.toggle('is-urgent', guessing && seconds <= 5);
+    if (state.phase === 'results') setText(nextRound, `Næste runde om ${seconds} sek.`);
+
+    if (state.phase !== 'finished' && seconds === 0 && !advancing && performance.now() >= nextAdvanceAttempt) advance();
+  }
+
+  startButton.addEventListener('click', async () => {
+    if (startButton.disabled) return;
+    starting = true;
+    updateLobby();
+    setText(lobbyStatus, 'Starter geografiquizzen …');
+
+    try {
+      if (legacy) await globeRound.preload();
+      const rpc = legacy ? 'start_globe_game' : 'start_geography_game';
+      await partyRpc(rpc, { p_room_id: roomId });
+      await refresh();
+    } catch (error) {
+      setText(lobbyStatus, partyError(error));
+    } finally {
+      starting = false;
+      startButton.disabled = !ready || playerCount < 2;
+    }
+  });
+
+  const clockInterval = window.setInterval(tick, 200);
+  window.addEventListener('pagehide', (event) => {
+    if (!event.persisted) window.clearInterval(clockInterval);
+  });
+
+  return {
+    refresh,
+    get started() { return Boolean(state); },
+    setPlayerCount(count) {
+      playerCount = count;
+      updateLobby();
+    },
+  };
+}
+
+function setText(element, message) {
+  if (element.textContent !== message) element.textContent = message;
+}
+
+function playerRow(player, index, guessing, viewerId, format) {
+  const row = document.createElement('li');
+  row.className = 'globe-player';
+  const number = document.createElement('span');
+  number.className = 'globe-player-number';
+  number.textContent = index + 1;
+
+  const details = document.createElement('div');
+  details.className = 'globe-player-details';
+  const name = document.createElement('span');
+  name.className = 'globe-player-name';
+  name.textContent = player.id === viewerId ? `${player.name} (dig)` : player.name;
+  details.append(name);
+
+  if (!player.lives && !player.lost_life) {
+    const status = document.createElement('span');
+    status.className = 'globe-player-status';
+    status.textContent = 'Ude af spillet';
+    details.append(status);
+  } else {
+    format.showPlayer(details, player, guessing);
+  }
+
+  const lives = document.createElement('span');
+  lives.className = 'globe-player-lives';
+  lives.textContent = player.lost_life ? `${player.lives} liv (−1)` : `${player.lives} liv`;
+  lives.classList.toggle('lost-life', player.lost_life);
+  row.append(number, details, lives);
+  return row;
+}
+
+function resultText(state, format) {
+  const loser = state.players.find((player) => player.lost_life);
+  const win = state.players.find((player) => player.id === state.winner_id);
+  const penalty = loser ? format.penalty(loser) : 'Delt sidsteplads. Ingen mistede et liv.';
+  return win ? `${win.name} vinder! ${penalty}` : penalty;
+}

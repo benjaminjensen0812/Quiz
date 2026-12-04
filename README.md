@@ -1,10 +1,13 @@
 # Quiz
 
-Vælg **Geografi → Opret party** for at spille **Find landet**. Gæster deltager med et navn via invitationskode eller link. **Spil selv** vises som **Kommer snart**.
+Vælg **Geografi → Opret party**. Gæster deltager med navn via invitationskode eller link. **Spil selv** vises som **Kommer snart**.
 
-Værten starter, når mindst to er i rummet. I hver runde får alle det samme målland og 30 sekunder til at placere eller flytte en pin. Vælg **Lås svar**, når din pin ligger, hvor du vil have den. På globussen kan du trække med mus eller finger. Med tastatur kan du dreje med piletasterne og placere en pin i midten med Enter, mellemrum eller knappen under globussen.
+Værten vælger **Start geografiquiz**, når mindst to er i rummet. Hver runde trækker tilfældigt mellem **Find landet** og **Rare Answer**. Begge kan komme flere gange i træk. Spillerne får samme spørgsmål og fælles 30 sekunder. Alle starter med fem liv. Efter resultatet følger næste runde efter otte sekunder, og den sidste spiller med liv vinder.
 
-Hver spiller starter med fem liv. Når alle spillere med liv tilbage har låst deres svar, går timeren på 0, og facit og alle pins vises med det samme. De afsløres også ved timeout. Afstande måles langs jordens overflade og afrundes til hele meter. En manglende pin rangerer som det fjerneste gæt. Kun sidstepladsen mister ét liv. Hvis flere deler sidstepladsen, beholder alle deres liv. Efter otte sekunder starter næste runde. Den sidste spiller med liv vinder.
+- **Find landet.** Træk med mus, finger eller piletaster for at dreje globussen. Placér en pin med et tryk eller med Enter eller mellemrum i midten. Vælg **Lås svar** for at fastlåse pinnen. Når alle aktive spillere har låst deres pin, eller tiden er gået, afsløres facit og afstande. Et manglende gæt rangerer sidst.
+- **Rare Answer.** Skriv et land, der passer til ledetråden. Du får straks besked om et forkert svar og kan prøve igen. Første gyldige svar låses. Ved timeout vises alle spilleres svar, point, liv og fordelingen af svarene. Gyldige svar giver 10 (**Almen viden**), 20 (**Medium**), 50 (**Rare**), 70 (**Ultra rare**) eller 100 point (**1 af 1**). Et forkert eller manglende svar giver 0 point.
+
+I begge typer mister spilleren på den entydige sidsteplads ét liv. Ved delt sidsteplads beholder alle deres liv.
 
 ## Kør lokalt
 
@@ -20,10 +23,10 @@ npm run dev
 ## Opsæt Supabase til party
 
 1. Opret et separat Supabase-projekt til Quiz. Aktivér **Allow anonymous sign-ins** under **Authentication → Sign In / Providers**. [Supabase Auth](https://supabase.com/docs/guides/auth/auth-anonymous)
-2. Åbn **SQL Editor**. Kør de manglende migrationer én gang i denne rækkefølge. [Party-rum](supabase/migrations/20261204170000_create_parties.sql), [globusspil](supabase/migrations/20261204180000_create_globe_game.sql), [låste svar](supabase/migrations/20261204190000_lock_globe_guesses.sql). Projektets **Data API** skal være aktiv, og skemaet `public` skal være tilgængeligt via API'et. [Supabase Data API](https://supabase.com/docs/guides/api/securing-your-api)
+2. Åbn **SQL Editor**. Kør de manglende migrationer én gang i denne rækkefølge. [Party-rum](supabase/migrations/20261204170000_create_parties.sql), [globusspil](supabase/migrations/20261204180000_create_globe_game.sql), [låste svar](supabase/migrations/20261204190000_lock_globe_guesses.sql), [Rare Answer](supabase/migrations/20261204200000_add_rare_answer.sql). Projektets **Data API** skal være aktiv, og skemaet `public` skal være tilgængeligt via API'et. [Supabase Data API](https://supabase.com/docs/guides/api/securing-your-api)
 3. Kopiér `.env.example` til `.env.local`. Hent de to værdier i projektets **Connect**-dialog. Brug **Project URL** til `VITE_SUPABASE_URL` og den offentlige **Publishable key**, der starter med `sb_publishable_`, til `VITE_SUPABASE_PUBLISHABLE_KEY`. Brug kun disse offentlige værdier i Vite. [Supabase API-nøgler](https://supabase.com/docs/guides/getting-started/api-keys)
 4. Globus-migrationen tilføjer `public.party_games` og `public.party_players` til `supabase_realtime`, når publikationen findes. Kontrollér tabellerne under **Database → Publications**. Hvis de mangler, skal du åbne `supabase_realtime` og slå begge tabeller til. [Supabase Realtime](https://supabase.com/docs/guides/realtime/postgres-changes)
-5. Hvis du har ændret miljøvariablerne, så genstart `npm run dev`. Opret et party i én browser, deltag på en anden enhed eller i et inkognitovindue, og vælg **Start globusquiz** som vært.
+5. Hvis du har ændret miljøvariablerne, så genstart `npm run dev`. Opret et party i én browser, deltag i et inkognitovindue eller med en anden browserprofil, og vælg **Start geografiquiz** som vært. Spil videre, til overskriften **Rare Answer** vises.
 
 Browseren husker den anonyme session. Åbn samme rum i samme browserprofil for at genoptage din plads. Nye spillere kan deltage frem til spilstart. Supabase bruger fælles deadlines, afviser sene pins og beregner resultatet i databasen. Synlige faner beder databasen om at gå videre ved deadline. Hvis alle lukker spillet, afregnes den udløbne fase, næste gang en spiller åbner rummet.
 
@@ -37,4 +40,6 @@ Kategorierne ligger i `src/categories.js`. Party-rummet finder kategorien og ind
 
 `public/world-countries.geojson` indeholder 177 landepolygoner fra Natural Earth 5.1.1 i skala 1:110m. GeoJSON-featurens `id` er kildens stabile `ADM0_A3`-kode. Globus-migrationen samler de 50 danske målnavne og deres referencepunkter i `private.globe_targets`. Flere mållande kan tilføjes i en efterfølgende migration ved at genbruge en kode fra GeoJSON-filen og vælge et punkt inde i landets polygon. [Natural Earth](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/)
 
-[Party-testen](supabase/tests/parties.sql), [globus-testen](supabase/tests/globe_game.sql) og [testen af låste svar](supabase/tests/globe_lock.sql) kan køres i SQL Editor efter migrationerne. De ruller deres testdata tilbage.
+`src/games/geography-game.js` kobler visningerne for de to spørgsmålstyper til den fælles timer og spillerliste. Rare Answer-migrationen samler de otte danske spørgsmål, svarlister, ISO-landekoder og aliaser. Ét land pr. spørgsmål har niveauet **1 af 1** i hver runde. Alle spillere, der vælger det land, får 100 point. Startvægtene tæller som 30 historiske svar pr. spørgsmål. Gyldige svar fra afsluttede runder får gradvist mere vægt, efterhånden som antallet vokser. Pointniveauerne fryses ved rundens start. [FN’s M49-regioner](https://unstats.un.org/unsd/methodology/m49/overview/) · [Frankrigs indenrigsministerium](https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-07/LIVRET%20DU%20CITOYEN%202026_0.pdf#page=49) · [Tysklands udenlandsrepræsentation](https://www.germany.info/resource/blob/2067342/099a50c60e097787786f51726dc9d33e/dykg-en-data.pdf#page=4) · [Brasiliens landegrænser](https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17)
+
+[Party-testen](supabase/tests/parties.sql), [globus-testen](supabase/tests/globe_game.sql), [testen af låste svar](supabase/tests/globe_lock.sql) og [Rare Answer-testen](supabase/tests/rare_answer.sql) kan køres i SQL Editor efter migrationerne. De ruller deres testdata tilbage.

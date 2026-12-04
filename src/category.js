@@ -39,7 +39,7 @@ function showCategory() {
         </article>
         <a class="card card-active mode-card" href="#opret">
           <h3>Opret party</h3>
-          <p>Invitér venner, og spil Find landet på globussen.</p>
+          <p>Invitér venner til Find landet og Rare Answer.</p>
           <span class="card-action">Opret et rum <span aria-hidden="true">→</span></span>
         </a>
       </div>

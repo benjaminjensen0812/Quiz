@@ -1,7 +1,7 @@
 import { partyError, partyRpc, partySession, readParty, supabase } from './supabase.js';
-import { mountGlobeGame } from './games/globe-game.js';
+import { mountGeographyGame } from './games/geography-game.js';
 
-const quizFormats = { globe: mountGlobeGame };
+const partyGames = { geography: mountGeographyGame };
 
 export async function showRoom({ content, category, roomId, setupMessage }) {
   content.innerHTML = `
@@ -75,14 +75,14 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
 
   const playerId = session.user.id;
   const roomGrid = content.querySelector('.room-grid');
-  const game = quizFormats[category.quizType]?.({
+  const game = partyGames[category.quizType]?.({
     slot: content.querySelector('#room-game'),
     roomId,
     playerId,
     hostId: room.host_id,
     onAvailable() {
       content.querySelector('#room-turn').hidden = true;
-      summary.textContent = 'Invitér venner, og start globusquizzen, når I er klar.';
+      summary.textContent = 'Invitér venner, og start geografiquizzen, når I er klar.';
     },
     onPlaying() {
       roomGrid.hidden = true;
