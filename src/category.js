@@ -7,11 +7,15 @@ const category = categories.find(({ id }) => id === document.body.dataset.catego
 const content = document.querySelector('#category-content');
 const params = new URLSearchParams(location.search);
 const roomId = params.get('rum');
+const soloId = params.get('solo');
 const code = normalizeCode(params.get('kode') ?? '');
 const setupMessage = 'Online party kræver, at Supabase er konfigureret.';
 const crumb = document.querySelector('#category-crumb');
 
-if (roomId) {
+if (soloId) {
+  document.title = `Spil selv · ${category.title} · Quiz`;
+  showSolo();
+} else if (roomId) {
   crumb.href = category.path;
   crumb.removeAttribute('aria-current');
   document.title = `Party · ${category.title} · Quiz`;
@@ -33,16 +37,18 @@ function showCategory() {
     <section class="categories" aria-labelledby="play-title">
       <h2 id="play-title">Vælg hvordan du vil spille</h2>
       <div class="mode-grid">
-        <article class="card mode-card">
-          <div class="card-top"><h3>Spil selv</h3><span class="badge">Kommer snart</span></div>
-          <p>Spil på egen hånd, når den første quiz er klar.</p>
-        </article>
+        <a class="card card-active mode-card" href="#spil-selv" id="start-solo">
+          <h3>Spil selv</h3>
+          <p>Spil Find landet og Rare Answer i dit eget tempo.</p>
+          <span class="card-action">Start spil <span aria-hidden="true">→</span></span>
+        </a>
         <a class="card card-active mode-card" href="#opret">
           <h3>Opret party</h3>
           <p>Invitér venner til Find landet og Rare Answer.</p>
           <span class="card-action">Opret et rum <span aria-hidden="true">→</span></span>
         </a>
       </div>
+      <p id="solo-start-status" role="status"></p>
     </section>
     <section class="card party-section" id="opret" aria-labelledby="create-title" hidden>
       <h2 id="create-title">Opret et party</h2>
@@ -63,6 +69,7 @@ function showCategory() {
     </section>
   `;
 
+  const soloLink = document.querySelector('#start-solo');
   const createPanel = document.querySelector('#opret');
   const createLink = document.querySelector('a[href="#opret"]');
   const createForm = document.querySelector('#create-form');
@@ -103,6 +110,7 @@ function showCategory() {
     });
   }
   if (location.hash === '#opret') requestAnimationFrame(openCreatePanel);
+  soloLink.addEventListener('click', startSolo);
   if (!supabase) return;
 
   const submitButtons = content.querySelectorAll('button[type="submit"]');
@@ -156,5 +164,47 @@ function showCategory() {
       pending = false;
       submitButtons.forEach((button) => { button.disabled = false; });
     }
+  }
+}
+
+async function startSolo(event) {
+  event.preventDefault();
+  if (!supabase) {
+    content.querySelector('#solo-start-status').textContent = setupMessage;
+    return;
+  }
+  const link = event.currentTarget;
+  if (link.dataset.pending) return;
+  link.dataset.pending = 'true';
+  try {
+    await partySession({ create: true });
+    const id = await partyRpc('start_solo_geography', { p_room_id: crypto.randomUUID() });
+    location.assign(`${category.path}?solo=${id}`);
+  } catch (error) {
+    content.querySelector('#solo-start-status').textContent = partyError(error);
+    delete link.dataset.pending;
+  }
+}
+
+async function showSolo() {
+  content.innerHTML = `<div class="room-header"><h1>Spil selv</h1><a class="button button-outline" href="${category.path}">Stop spil</a></div><div id="solo-game"></div><p id="solo-error" role="status"></p>`;
+  try {
+    if (!supabase) throw new Error('solo_config');
+    const session = await partySession();
+    const room = session && await readParty(soloId, category.id);
+    if (!room || room.host_id !== session.user.id) throw new Error('party_room_unavailable');
+    const { mountGeographyGame } = await import('./games/geography-game.js');
+    const game = mountGeographyGame({ slot: content.querySelector('#solo-game'), roomId: soloId,
+      playerId: session.user.id, hostId: room.host_id, solo: true,
+      onAvailable() {}, onPlaying() {}, onLobby() {} });
+    game.setPlayerCount(1);
+    game.refresh();
+    const poll = () => { if (!document.hidden) game.refresh(); };
+    const interval = window.setInterval(poll, 3000);
+    window.addEventListener('pagehide', () => clearInterval(interval), { once: true });
+    document.addEventListener('visibilitychange', poll);
+    window.addEventListener('online', poll);
+  } catch (error) {
+    content.querySelector('#solo-error').textContent = error.message === 'solo_config' ? setupMessage : partyError(error);
   }
 }

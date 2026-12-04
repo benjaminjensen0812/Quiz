@@ -5,7 +5,7 @@ import './globe-game.css';
 
 const formats = { globe: globeRound, 'rare-answer': rareRound };
 
-export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby }) {
+export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, solo = false }) {
   const isHost = playerId === hostId;
   slot.innerHTML = `
     <section class="card globe-lobby" aria-labelledby="geography-lobby-title">
@@ -47,6 +47,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   const lobby = slot.querySelector('.globe-lobby');
   const gameHeader = slot.querySelector('.globe-game-header');
   const scoreboard = slot.querySelector('.globe-scoreboard');
+  if (solo) scoreboard.querySelector('h3').textContent = 'Dit svar';
   const returnLobby = slot.querySelector('#geography-return-lobby');
   const returnGame = slot.querySelector('#geography-return-game');
   let viewingLobby = false;
@@ -146,8 +147,8 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       nextRound.hidden = next.phase !== 'results' || !isHost;
       waitHost.hidden = next.phase !== 'results' || isHost;
       nextRound.disabled = false;
-      playerList.replaceChildren(...next.players.map((player, index) => playerRow(player, index, guessing, playerId, format, next)));
-      setText(result, guessing ? '' : resultText(next, format));
+      playerList.replaceChildren(...next.players.map((player, index) => playerRow(player, index, guessing, playerId, format, next, solo)));
+      setText(result, guessing || solo ? '' : resultText(next, format));
     }
 
     active.view.render(next, { changed, changedRound, changedPhase });
@@ -304,7 +305,7 @@ function setText(element, message) {
   if (element.textContent !== message) element.textContent = message;
 }
 
-function playerRow(player, index, guessing, viewerId, format, state) {
+function playerRow(player, index, guessing, viewerId, format, state, solo) {
   const row = document.createElement('li');
   row.className = 'globe-player';
   const number = document.createElement('span');
@@ -337,7 +338,8 @@ function playerRow(player, index, guessing, viewerId, format, state) {
     heart.textContent = '♥';
     lives.append(heart);
   }
-  row.append(number, details, lives);
+  if (solo) row.append(details);
+  else row.append(number, details, lives);
   return row;
 }
 
