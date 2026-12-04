@@ -1,4 +1,5 @@
 import Globe from 'globe.gl';
+import { geoContains } from 'd3-geo';
 
 let countriesPromise;
 
@@ -50,6 +51,20 @@ export function createGlobeMap(container, countries, onGuess) {
 
   let highlighted;
   let pointer;
+  let useCountries = false;
+
+  function guessAt(x, y) {
+    const point = globe.toGlobeCoords(x, y);
+    if (!point) return;
+    if (!useCountries) {
+      onGuess(point);
+      return;
+    }
+
+    const country = countries.find((feature) => geoContains(feature, [point.lng, point.lat]));
+    if (country) onGuess({ code: country.id });
+  }
+
   container.addEventListener('pointerdown', (event) => {
     pointer = event.isPrimary && event.button === 0
       ? { id: event.pointerId, x: event.clientX, y: event.clientY }
@@ -63,13 +78,11 @@ export function createGlobeMap(container, countries, onGuess) {
     if (pointer?.id !== event.pointerId) return;
     pointer = null;
     const rect = container.getBoundingClientRect();
-    const point = globe.toGlobeCoords(event.clientX - rect.left, event.clientY - rect.top);
-    if (point) onGuess(point);
+    guessAt(event.clientX - rect.left, event.clientY - rect.top);
   });
 
   function placeAtCenter() {
-    const point = globe.toGlobeCoords(container.clientWidth / 2, container.clientHeight / 2);
-    if (point) onGuess(point);
+    guessAt(container.clientWidth / 2, container.clientHeight / 2);
   }
 
   container.addEventListener('keydown', (event) => {
@@ -100,12 +113,19 @@ export function createGlobeMap(container, countries, onGuess) {
       if (visible) globe.resumeAnimation();
       else globe.pauseAnimation();
     },
-    show({ pins, reference, countryCode, reveal }) {
-      globe.htmlElementsData(reference ? [...pins, { ...reference, answer: true }] : pins);
+    show({ pins, reference, countryCode, reveal, countrySelection, selected, incorrect = [] }) {
+      useCountries = Boolean(countrySelection);
+      globe.htmlElementsData(useCountries ? [] : reference ? [...pins, { ...reference, answer: true }] : pins);
       const current = reference ? countryCode : undefined;
-      if (current !== highlighted) {
-        highlighted = current;
-        globe.polygonCapColor((country) => country.id === current ? '#a4d48a' : countryColor(country));
+      const signature = [current, selected, ...incorrect].join('/');
+      if (signature !== highlighted) {
+        highlighted = signature;
+        globe.polygonCapColor((country) => {
+          if (country.id === current) return '#a4d48a';
+          if (country.id === selected) return '#f2ca74';
+          if (incorrect.includes(country.id)) return '#cc8280';
+          return countryColor(country);
+        });
       }
       if (reference && reveal) globe.pointOfView({ ...reference, altitude: globe.pointOfView().altitude }, 750);
     },

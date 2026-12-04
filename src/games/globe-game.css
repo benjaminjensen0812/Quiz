@@ -89,6 +89,15 @@
   cursor: grab;
 }
 .globe-surface:active { cursor: grabbing; }
+.globe-surface.is-country-selection:focus-visible::after {
+  content: '+';
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.4rem;
+  text-shadow: 0 1px 3px #000;
+  pointer-events: none;
+}
 .globe-loading {
   position: absolute;
   top: 50%;

@@ -116,8 +116,13 @@ begin
   if snapshot->>'type' <> 'globe' or snapshot->>'round' <> '2' or snapshot->'players'->2->>'lives' <> '4' then
     raise exception 'Switching to globe did not carry over the same roster and lives';
   end if;
-  perform public.submit_globe_guess(room, 2, 55, 12);
-  perform public.lock_globe_guess(room, 2, 55, 12);
+  if snapshot->'country_selection' = 'true'::jsonb then
+    perform public.submit_globe_country(room, 2, 'DNK');
+    perform public.lock_globe_country(room, 2, 'DNK');
+  else
+    perform public.submit_globe_guess(room, 2, 55, 12);
+    perform public.lock_globe_guess(room, 2, 55, 12);
+  end if;
   if public.get_geography_game(room)->'players'->2->'locked' <> 'true'::jsonb then
     raise exception 'Globes in mixed rooms must still support pin locking';
   end if;
@@ -141,15 +146,8 @@ begin
   perform public.submit_rare_answer(room, 3, 'andorra');
   perform set_config('request.jwt.claim.sub', host::text, true);
   perform public.submit_rare_answer(room, 3, 'ANDORRA');
-  if public.advance_geography_game(room, 3, 'guessing') then
-    raise exception 'Locking every rare answer must still wait for timeout';
-  end if;
-
-  reset role;
-  update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
-  set local role authenticated;
-  perform public.advance_geography_game(room, 3, 'guessing');
   snapshot := public.get_geography_game(room);
+  if snapshot->>'phase' <> 'results' then raise exception 'All rare answers should reveal the round immediately'; end if;
   if exists (
     select 1 from jsonb_array_elements(snapshot->'players') p where p->>'points' <> '100' or (p->>'lost_life')::boolean
   ) then raise exception 'Players tied on the gold answer should all receive 100 and keep their lives'; end if;

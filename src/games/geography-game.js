@@ -132,7 +132,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       setText(roundText, `Runde ${next.round} · ${format.title}`);
       setText(question, format.prompt(next, guessing));
       nextRound.hidden = next.phase !== 'results';
-      playerList.replaceChildren(...next.players.map((player, index) => playerRow(player, index, guessing, playerId, format)));
+      playerList.replaceChildren(...next.players.map((player, index) => playerRow(player, index, guessing, playerId, format, next)));
       setText(result, guessing ? '' : resultText(next, format));
     }
 
@@ -265,7 +265,7 @@ function setText(element, message) {
   if (element.textContent !== message) element.textContent = message;
 }
 
-function playerRow(player, index, guessing, viewerId, format) {
+function playerRow(player, index, guessing, viewerId, format, state) {
   const row = document.createElement('li');
   row.className = 'globe-player';
   const number = document.createElement('span');
@@ -285,7 +285,7 @@ function playerRow(player, index, guessing, viewerId, format) {
     status.textContent = 'Ude af spillet';
     details.append(status);
   } else {
-    format.showPlayer(details, player, guessing);
+    format.showPlayer(details, player, guessing, state);
   }
 
   const lives = document.createElement('span');

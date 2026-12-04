@@ -18,17 +18,22 @@ export const globeRound = {
   preload: loadMap,
   mount: mountGlobeRound,
   prompt: (state, guessing) => guessing ? `Find ${state.country.name}` : `Facit: ${state.country.name}`,
-  showPlayer(details, player, guessing) {
+  showPlayer(details, player, guessing, state) {
     const status = document.createElement('span');
     status.className = 'globe-player-status';
     if (guessing) {
-      status.textContent = player.locked ? 'Svar låst' : player.has_guess ? 'Pin placeret' : 'Mangler pin';
+      const saved = state.country_selection ? 'Land markeret' : 'Pin placeret';
+      status.textContent = player.locked ? 'Svar låst' : player.has_guess ? saved : 'Mangler gæt';
+    } else if (player.selection) {
+      status.textContent = player.selection.correct
+        ? `${player.selection.name} · Rigtigt`
+        : `${player.selection.name} · ${distanceFormat.format(player.distance_m / 1000)} km`;
     } else {
-      status.textContent = player.distance_m == null ? 'Ingen pin' : `${distanceFormat.format(player.distance_m / 1000)} km`;
+      status.textContent = player.distance_m == null ? 'Intet gæt' : `${distanceFormat.format(player.distance_m / 1000)} km`;
     }
     details.append(status);
   },
-  penalty: (player) => `${player.name} mistede ét liv${player.has_guess ? ' ved at gætte længst væk' : ' uden en pin'}.`,
+  penalty: (player) => `${player.name} mistede ét liv${player.has_guess ? ' ved at gætte længst væk' : ' uden et gæt'}.`,
 };
 
 function mountGlobeRound(slot, { roomId, playerId, canAnswer, viewer, refresh }) {
@@ -71,22 +76,32 @@ function mountGlobeRound(slot, { roomId, playerId, canAnswer, viewer, refresh })
     return state && canAnswer() && !viewer()?.locked && !lockRequest;
   }
 
-  function showPins(reveal) {
+  function ownGuess() {
+    return optimisticGuess?.value ?? (state?.country_selection ? viewer()?.selection : viewer()?.guess);
+  }
+
+  function showGuesses(reveal) {
     if (!map || !state) return;
     const pins = state.players.flatMap((player, index) => {
-      const guess = (player.id === playerId ? optimisticGuess?.point : null) ?? player.guess;
+      const guess = player.id === playerId && !state.country_selection ? ownGuess() : player.guess;
       return guess ? [{ ...guess, number: index + 1 }] : [];
     });
-    map.show({ pins, reference: state.reference, countryCode: state.country.code, reveal });
+    const selected = state.country_selection ? ownGuess() : null;
+    const incorrect = state.phase === 'guessing' ? [] : state.players
+      .filter((player) => player.selection && !player.selection.correct).map((player) => player.selection.code);
+    map.show({
+      pins, reference: state.reference, countryCode: state.country.code, reveal,
+      countrySelection: state.country_selection, selected: selected?.code, incorrect,
+    });
   }
 
   async function mountMap() {
     try {
       const { module, countries } = await loadMap();
       if (!state) return;
-      map = module.createGlobeMap(surface, countries, placePin);
+      map = module.createGlobeMap(surface, countries, placeGuess);
       loading.hidden = true;
-      showPins(Boolean(state.reference));
+      showGuesses(Boolean(state.reference));
     } catch {
       loading.textContent = 'Globussen kunne ikke vises. Genindlæs siden, eller prøv en browser med WebGL.';
       controls.hidden = true;
@@ -126,19 +141,23 @@ function mountGlobeRound(slot, { roomId, playerId, canAnswer, viewer, refresh })
       centerButton.hidden = !canPlace;
       lockButton.hidden = !playing;
       lockSetup.hidden = !playing || typeof player.locked === 'boolean';
+      centerButton.textContent = next.country_selection ? 'Markér landet i midten' : 'Placér pin i midten';
+      surface.classList.toggle('is-country-selection', Boolean(next.country_selection));
+      const instruction = next.country_selection
+        ? 'Tryk på et land for at markere det.'
+        : 'Tryk på globussen for at placere eller flytte din pin.';
       controlHint.textContent = canPlace
-        ? 'Træk eller brug piletasterne for at dreje globussen. Tryk på den for at placere eller flytte din pin.'
+        ? `Træk eller brug piletasterne for at dreje globussen. ${instruction}`
         : 'Træk eller brug piletasterne for at dreje globussen.';
     }
-    if (changed || savedPin || entering) showPins(changedPhase || entering);
+    if (changed || savedPin || entering) showGuesses(changedPhase || entering);
   }
 
   function tick() {
     const player = viewer();
     const canPlace = canGuess();
     centerButton.disabled = !map || !canPlace;
-    lockButton.disabled = !canPlace || sending || typeof player?.locked !== 'boolean'
-      || !(optimisticGuess?.point ?? player.guess);
+    lockButton.disabled = !canPlace || sending || typeof player?.locked !== 'boolean' || !ownGuess();
     const label = player?.locked ? 'Svar låst' : lockRequest ? 'Låser svar …' : 'Lås svar';
     if (lockButton.textContent !== label) lockButton.textContent = label;
   }
@@ -149,15 +168,14 @@ function mountGlobeRound(slot, { roomId, playerId, canAnswer, viewer, refresh })
       const pending = queuedGuess;
       queuedGuess = undefined;
       try {
-        pending.revision = await partyRpc('submit_globe_guess', {
-          p_room_id: roomId, p_round: pending.round, p_lat: pending.point.lat, p_lng: pending.point.lng,
-        });
-        if (optimisticGuess === pending) pinStatus.textContent = 'Din pin er gemt.';
+        const args = guessArgs(pending);
+        pending.revision = await partyRpc(pending.country ? 'submit_globe_country' : 'submit_globe_guess', args);
+        if (optimisticGuess === pending) pinStatus.textContent = pending.country ? 'Din markering er gemt.' : 'Din pin er gemt.';
       } catch (error) {
         if (optimisticGuess === pending) {
           optimisticGuess = undefined;
           pinStatus.textContent = partyError(error);
-          showPins(false);
+          showGuesses(false);
         }
       }
     }
@@ -166,28 +184,33 @@ function mountGlobeRound(slot, { roomId, playerId, canAnswer, viewer, refresh })
     refresh();
   }
 
-  function placePin(point) {
+  function guessArgs(request) {
+    return {
+      p_room_id: roomId,
+      p_round: request.round,
+      ...(request.country ? { p_country_code: request.value.code } : { p_lat: request.value.lat, p_lng: request.value.lng }),
+    };
+  }
+
+  function placeGuess(value) {
     if (!canGuess()) return;
-    queuedGuess = { round: state.round, point };
+    queuedGuess = { round: state.round, value, country: state.country_selection };
     optimisticGuess = queuedGuess;
-    showPins(false);
-    pinStatus.textContent = 'Gemmer din pin …';
+    showGuesses(false);
+    pinStatus.textContent = state.country_selection ? 'Gemmer din markering …' : 'Gemmer din pin …';
     if (!sending) saveGuesses();
     tick();
   }
 
   lockButton.addEventListener('click', async () => {
     if (lockButton.disabled || !canGuess()) return;
-    const point = optimisticGuess?.point ?? viewer().guess;
-    const request = { round: state.round };
+    const request = { round: state.round, value: ownGuess(), country: state.country_selection };
     lockRequest = request;
     pinStatus.textContent = '';
     tick();
 
     try {
-      await partyRpc('lock_globe_guess', {
-        p_room_id: roomId, p_round: request.round, p_lat: point.lat, p_lng: point.lng,
-      });
+      await partyRpc(request.country ? 'lock_globe_country' : 'lock_globe_guess', guessArgs(request));
     } catch (error) {
       if (lockRequest === request) {
         lockRequest = undefined;

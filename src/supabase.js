@@ -28,6 +28,8 @@ const messages = {
   globe_guess_locked: 'Dit svar er allerede låst.',
   globe_guess_required: 'Placér en pin, før du låser dit svar.',
   globe_guess_changed: 'Din gemte pin er blevet flyttet. Tjek den, og prøv igen.',
+  globe_country_required: 'Markér et land på globussen først.',
+  globe_country_changed: 'Dit gemte land har ændret sig. Tjek det, og prøv igen.',
   geography_host_required: 'Det er værten, der kan starte geografiquizzen.',
   geography_unknown_format: 'Denne spiltype kræver en nyere version af Quiz.',
   rare_answer_length: 'Skriv et landenavn på 1–64 tegn.',
