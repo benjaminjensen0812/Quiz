@@ -70,7 +70,7 @@ async function showPartyPage() {
           <label><input type="radio" name="visibility" value="private" checked> Privat med invitation</label>
           <label><input type="radio" name="visibility" value="public"> Åbent for alle</label>
         </fieldset>
-        <button type="button" class="button party-create" id="party-create">Opret party</button>
+        <button type="button" class="button button-primary party-create" id="party-create">Opret party</button>
         <p>Del invitationskoden eller linket med en ven.</p>
       </section>
       <form class="card party-join" id="party-join"><label for="party-code">Har du en invitationskode?</label><input id="party-code" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB12-CD34-EF56" required><button class="button button-outline" type="submit">Deltag</button></form>
