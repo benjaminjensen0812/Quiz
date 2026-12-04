@@ -84,6 +84,12 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
       content.querySelector('#room-turn').hidden = true;
       summary.textContent = 'Invitér venner, og start geografiquizzen, når I er klar.';
     },
+    onLobby() {
+      roomGrid.hidden = false;
+      summary.hidden = false;
+      summary.textContent = 'Du kan vende tilbage til spillet herfra.';
+      summary.closest('.room-header').classList.remove('is-playing');
+    },
     onPlaying() {
       roomGrid.hidden = true;
       summary.hidden = true;

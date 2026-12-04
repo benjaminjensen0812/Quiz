@@ -5,7 +5,7 @@ import './globe-game.css';
 
 const formats = { globe: globeRound, 'rare-answer': rareRound };
 
-export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying }) {
+export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby }) {
   const isHost = playerId === hostId;
   slot.innerHTML = `
     <section class="card globe-lobby" aria-labelledby="geography-lobby-title">
@@ -17,6 +17,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       </div>
       <button class="button button-primary" type="button" id="geography-start" disabled ${isHost ? '' : 'hidden'}>Start geografiquiz</button>
     </section>
+    <button class="button button-primary" type="button" id="geography-return-game" hidden>Tilbage til spillet</button>
     <section class="globe-game" aria-labelledby="geography-question" hidden>
       <div class="globe-game-header">
         <div>
@@ -27,7 +28,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
           <span class="globe-clock-label">Tid tilbage</span>
           <span class="globe-clock-value"></span>
           <progress aria-label="Rundens nedtælling" max="30" value="30"></progress>
-          <span class="globe-next-round" hidden></span>
+          <button type="button" class="button button-primary globe-next-round" hidden>Næste runde</button><span class="globe-wait-host" hidden>Venter på, at værten starter næste runde.</span>
         </div>
       </div>
       <div class="globe-game-grid">
@@ -39,10 +40,14 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         </section>
       </div>
       <p class="globe-connection" role="status"></p>
+      <button class="button button-outline" type="button" id="geography-return-lobby" hidden>Tilbage til lobbyen</button>
     </section>
   `;
 
   const lobby = slot.querySelector('.globe-lobby');
+  const returnLobby = slot.querySelector('#geography-return-lobby');
+  const returnGame = slot.querySelector('#geography-return-game');
+  let viewingLobby = false;
   const board = slot.querySelector('.globe-game');
   const startButton = slot.querySelector('#geography-start');
   const lobbyStatus = slot.querySelector('#geography-lobby-status');
@@ -52,6 +57,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   const clock = slot.querySelector('.globe-clock');
   const clockValue = slot.querySelector('.globe-clock-value');
   const nextRound = slot.querySelector('.globe-next-round');
+  const waitHost = slot.querySelector('.globe-wait-host');
   const clockProgress = slot.querySelector('progress');
   const playerList = slot.querySelector('.globe-players');
   const result = slot.querySelector('.globe-result');
@@ -105,7 +111,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     if (changedRound || changedPhase) nextAdvanceAttempt = 0;
     state = next;
 
-    if (board.hidden) {
+    if (board.hidden && !viewingLobby) {
       lobby.hidden = true;
       board.hidden = false;
       onPlaying();
@@ -127,11 +133,15 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       active.el.hidden = false;
     }
 
+    returnLobby.hidden = next.phase !== 'finished' && viewer()?.lives > 0;
+
     if (changed) {
       const guessing = next.phase === 'guessing';
       setText(roundText, `Runde ${next.round} · ${format.title}`);
       setText(question, format.prompt(next, guessing));
-      nextRound.hidden = next.phase !== 'results';
+      nextRound.hidden = next.phase !== 'results' || !isHost;
+      waitHost.hidden = next.phase !== 'results' || isHost;
+      nextRound.disabled = false;
       playerList.replaceChildren(...next.players.map((player, index) => playerRow(player, index, guessing, playerId, format, next)));
       setText(result, guessing ? '' : resultText(next, format));
     }
@@ -222,10 +232,35 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     setText(clockValue, String(guessSeconds));
     clockProgress.value = guessSeconds;
     clock.classList.toggle('is-urgent', guessing && seconds <= 5);
-    if (state.phase === 'results') setText(nextRound, `Næste runde om ${seconds} sek.`);
 
-    if (state.phase !== 'finished' && seconds === 0 && !advancing && performance.now() >= nextAdvanceAttempt) advance();
+    if (state.phase === 'guessing' && seconds === 0 && !advancing && performance.now() >= nextAdvanceAttempt) advance();
   }
+
+  nextRound.addEventListener('click', async () => {
+    if (!isHost || state?.phase !== 'results' || nextRound.disabled) return;
+    nextRound.disabled = true;
+    try {
+      await partyRpc('host_next_geography_round', { p_room_id: roomId, p_round: state.round });
+      await refresh();
+    } catch (error) {
+      setText(connection, partyError(error));
+      nextRound.disabled = false;
+    }
+  });
+
+  returnLobby.addEventListener('click', () => {
+    viewingLobby = true;
+    board.hidden = true;
+    returnGame.hidden = false;
+    onLobby();
+  });
+
+  returnGame.addEventListener('click', () => {
+    viewingLobby = false;
+    returnGame.hidden = true;
+    board.hidden = false;
+    onPlaying();
+  });
 
   startButton.addEventListener('click', async () => {
     if (startButton.disabled) return;
