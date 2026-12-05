@@ -102,7 +102,14 @@
 
 .top10-list { display: grid; gap: .35rem; padding-left: 2rem; margin-top: 1rem; }
 .top10-entry { padding: .45rem .7rem; background: rgba(255,255,255,.04); border-radius: .35rem; min-height: 2.2rem; }
-.top10-sound { margin: 0 0 .75rem; }
+.top10-panel { position: relative; }
+.top10-panel .globe-round { padding-right: 3rem; }
+.top10-sound { position: absolute; top: 1rem; right: 1rem; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 1px solid var(--border); border-radius: .6rem; background: transparent; color: var(--text); cursor: pointer; }
+.top10-sound:hover { background: rgba(255,255,255,.08); }
+.top10-sound:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.top10-sound svg { width: 1.25rem; height: 1.25rem; }
+.top10-sound-slash { display: none; }
+.top10-sound[aria-pressed="false"] .top10-sound-slash { display: inline; }
 .top10-entry { transition: background-color .15s, box-shadow .15s; }
 .top10-entry.is-scanning { background: #665928; box-shadow: inset 0 0 0 2px #e6c561; }
 .top10-entry.is-correct { background: #285d43; box-shadow: inset 0 0 0 2px #8bd1a2; }
