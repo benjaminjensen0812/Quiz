@@ -63,7 +63,7 @@ button:disabled, input:disabled { cursor: not-allowed; opacity: .58; }
 .categories { margin-block: 2.5rem 3.25rem; scroll-margin-top: 1rem; }
 h2 { font-size: clamp(1.45rem, 4vw, 1.8rem); line-height: 1.2; letter-spacing: -.035em; }
 .categories h2 { margin-bottom: 1.1rem; }
-.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; }
+.card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
 .card {
   display: block; min-width: 0; padding: 1.2rem; border-radius: .85rem;
   border: 1px solid var(--border); background: var(--panel); text-decoration: none;
@@ -93,12 +93,8 @@ h2 { font-size: clamp(1.45rem, 4vw, 1.8rem); line-height: 1.2; letter-spacing: -
   content: ''; position: absolute; width: .56rem; height: 1.25rem;
   border-radius: 50%; border-inline: 1.5px solid currentColor;
 }
-.category-mark.generel-viden::before { content: '?'; }
-.category-mark.sport::before {
-  content: ''; width: 1.35rem; height: .83rem; border: 1.5px solid currentColor;
-  border-radius: 70% 22% 70% 22%; transform: rotate(-35deg);
-  background: linear-gradient(90deg, transparent 45%, currentColor 45% 55%, transparent 55%);
-}
+.category-mark.name-alle { color: var(--accent); background: #2b413b; }
+.category-mark.name-alle::before { content: '✓'; }
 
 .category-page { padding-bottom: 3rem; }
 .breadcrumbs { display: flex; gap: .7rem; align-items: center; padding-block: 1.4rem; color: var(--muted); font-size: .9rem; }

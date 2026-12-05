@@ -1,19 +1,15 @@
 export const categories = [
   {
     id: 'geografi',
-    title: 'Geografi',
+    title: 'Geografi quiz',
     description: 'Lande, hovedstæder og steder rundt om i verden.',
     path: '/geografi/',
     quizType: 'geography',
   },
   {
-    id: 'generel-viden',
-    title: 'Generel viden',
-    description: 'Spørgsmål på tværs af emner.',
-  },
-  {
-    id: 'sport',
-    title: 'Sport',
-    description: 'Fra store øjeblikke til spillets regler.',
+    id: 'name-alle',
+    title: 'Name alle',
+    description: 'Udfordr dig selv til at nævne lande og hovedstæder.',
+    path: '/name-alle/',
   },
 ];
