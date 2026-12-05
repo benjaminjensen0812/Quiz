@@ -6,12 +6,13 @@ const partyGames = { geography: mountGeographyGame };
 export async function showRoom({ content, category, roomId, setupMessage }) {
   content.innerHTML = `
     <div class="room-header">
-      <div><h1>${category.title}party</h1><p id="room-summary" role="status">Indlæser rum …</p></div>
+      <div><h1>Geografiparty</h1><p id="room-summary" role="status">Indlæser rum …</p></div>
       <a class="button button-outline" href="${category.path}">Tilbage til ${category.title.toLowerCase()}</a>
     </div>
     <div id="room-game"></div>
-    <div class="mode-grid room-grid" hidden>
-      <section class="card" aria-labelledby="invite-title">
+    <div class="card room-grid" hidden>
+      <div class="room-details">
+      <section class="room-invite" aria-labelledby="invite-title">
         <h2 id="invite-title">Invitér deltagere</h2>
         <div class="invite-code"></div>
         <div class="invite-actions">
@@ -21,16 +22,17 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
         <label class="invite-link" hidden>Invitationslink<input id="invite-link" readonly></label>
         <p id="copy-status" class="room-status" role="status"></p>
       </section>
-      <section class="card" aria-labelledby="players-title">
+      <section class="room-players" aria-labelledby="players-title">
         <h2 id="players-title">Deltagere</h2>
         <ul class="player-list"></ul>
       </section>
-      <section class="card" id="room-turn" aria-labelledby="turn-title">
+      <section id="room-turn" aria-labelledby="turn-title">
         <h2 id="turn-title">Hvem har turen?</h2>
         <p class="turn-text" role="status"></p>
         <button type="button" class="button button-primary turn-button" disabled>Giv turen videre</button>
         <p id="turn-result" class="room-status" role="status"></p>
       </section>
+      </div>
     </div>
     <p id="room-connection" class="room-status" role="status" data-error="true"></p>
     <div class="invite-actions" id="room-recovery" hidden>
@@ -97,6 +99,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
       summary.closest('.room-header').classList.add('is-playing');
     },
   });
+  if (game) roomGrid.prepend(content.querySelector('.globe-lobby'));
   const playersList = content.querySelector('.player-list');
   const turnText = content.querySelector('.turn-text');
   const turnButton = content.querySelector('.turn-button');
@@ -142,7 +145,13 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
     );
 
     if (playersList.childElementCount === 0 || changed) {
-      playersList.replaceChildren(...players.map((player) => playerRow(player, nextRoom, playerId)));
+      playersList.replaceChildren(...players.map((player) => playerRow(player, nextRoom, playerId, !game)));
+      if (game && players.length < 2) {
+        const waiting = document.createElement('li');
+        waiting.className = 'player-waiting';
+        waiting.textContent = 'Venter på en spiller';
+        playersList.append(waiting);
+      }
     }
 
     const active = players.find(({ player_id: id }) => id === nextRoom.active_player_id);
@@ -226,7 +235,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
   window.addEventListener('online', poll);
 }
 
-function playerRow(player, room, currentPlayerId) {
+function playerRow(player, room, currentPlayerId, showTurn) {
   const item = document.createElement('li');
   const name = document.createElement('span');
   name.textContent = player.display_name;
@@ -238,13 +247,13 @@ function playerRow(player, room, currentPlayerId) {
   const labels = [
     [player.player_id === currentPlayerId, 'Dig'],
     [player.player_id === room.host_id, 'Vært'],
-    [player.player_id === room.active_player_id, 'Har tur', 'turn-badge'],
+    [showTurn && player.player_id === room.active_player_id, 'Har tur', 'turn-badge'],
   ];
 
   for (const [visible, label, style] of labels) {
     if (!visible) continue;
     const badge = document.createElement('span');
-    badge.className = style ? `badge ${style}` : 'badge';
+    badge.className = style ? `player-role ${style}` : 'player-role';
     badge.textContent = label;
     badges.append(badge);
   }

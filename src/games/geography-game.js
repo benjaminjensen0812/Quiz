@@ -13,7 +13,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     <section class="card globe-lobby" aria-labelledby="geography-lobby-title">
       <div>
         <h2 id="geography-lobby-title">Geografiquiz</h2>
-        <p>Spil Find landet, Rare Answer og Korteste rute. Alle starter med fem liv.</p>
+        <p>Fire geografispil · Alle starter med fem liv.</p>
         <p id="geography-lobby-status" role="status">Indlæser spillet …</p>
         <p id="geography-setup" role="status" hidden>Kør migrationen til Rare Answer for at spille med begge typer.</p>
       </div>
