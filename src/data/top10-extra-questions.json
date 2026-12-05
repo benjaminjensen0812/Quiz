@@ -1,0 +1,1603 @@
+[
+  {
+    "id": "geografi-ekstra-01",
+    "question": "De 10 lande med flest vulkaner med udbrud de seneste 12.000 år",
+    "source": "Smithsonian Global Volcanism Program, kolonnen Holocene Volcanoes. Opgørelsen er fra marts 2026. Kilde",
+    "source_url": "https://volcano.si.edu/faq/Countries_with_most_volcanoes.cfm",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "USA",
+        "name": "USA",
+        "aliases": [
+          "United States",
+          "United States of America",
+          "De Forenede Stater"
+        ],
+        "value": "165 vulkaner"
+      },
+      {
+        "code": "JPN",
+        "name": "Japan",
+        "aliases": [],
+        "value": "116 vulkaner"
+      },
+      {
+        "code": "RUS",
+        "name": "Rusland",
+        "aliases": [],
+        "value": "106 vulkaner"
+      },
+      {
+        "code": "IDN",
+        "name": "Indonesien",
+        "aliases": [],
+        "value": "101 vulkaner"
+      },
+      {
+        "code": "CHL",
+        "name": "Chile",
+        "aliases": [],
+        "value": "90 vulkaner"
+      },
+      {
+        "code": "ETH",
+        "name": "Etiopien",
+        "aliases": [],
+        "value": "49 vulkaner"
+      },
+      {
+        "code": "PNG",
+        "name": "Papua Ny Guinea",
+        "aliases": [],
+        "value": "39 vulkaner"
+      },
+      {
+        "code": "ECU",
+        "name": "Ecuador",
+        "aliases": [],
+        "value": "36 vulkaner"
+      },
+      {
+        "code": "ISL",
+        "name": "Island",
+        "aliases": [],
+        "value": "35 vulkaner"
+      },
+      {
+        "code": "ARG",
+        "name": "Argentina",
+        "aliases": [],
+        "value": "32 vulkaner"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-02",
+    "question": "De 10 lande med den højeste gennemsnitlige højde over havet",
+    "source": "Survey of Nations’ opgørelse for 2026, baseret på CIA World Factbook. Selvstændige stater. Kilde",
+    "source_url": "https://surveyofnations.com/rank/elevation-mean/",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "TJK",
+        "name": "Tadsjikistan",
+        "aliases": [
+          "Tajikistan"
+        ],
+        "value": "3.186 m"
+      },
+      {
+        "code": "KGZ",
+        "name": "Kirgisistan",
+        "aliases": [
+          "Kyrgyzstan"
+        ],
+        "value": "2.988 m"
+      },
+      {
+        "code": "NPL",
+        "name": "Nepal",
+        "aliases": [],
+        "value": "2.565 m"
+      },
+      {
+        "code": "BTN",
+        "name": "Bhutan",
+        "aliases": [],
+        "value": "2.220 m"
+      },
+      {
+        "code": "LSO",
+        "name": "Lesotho",
+        "aliases": [],
+        "value": "2.161 m"
+      },
+      {
+        "code": "AND",
+        "name": "Andorra",
+        "aliases": [],
+        "value": "1.996 m"
+      },
+      {
+        "code": "AFG",
+        "name": "Afghanistan",
+        "aliases": [],
+        "value": "1.884 m"
+      },
+      {
+        "code": "CHL",
+        "name": "Chile",
+        "aliases": [],
+        "value": "1.871 m"
+      },
+      {
+        "code": "CHN",
+        "name": "Kina",
+        "aliases": [],
+        "value": "1.840 m"
+      },
+      {
+        "code": "ARM",
+        "name": "Armenien",
+        "aliases": [],
+        "value": "1.792 m"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-03",
+    "question": "De 10 lande med de største interne vedvarende ferskvandsressourcer i 2022",
+    "source": "FAO AQUASTAT via Verdensbanken. Vand, der dannes inden for landets egne grænser. Langtidsgennemsnit fra opgørelsen for 2022. Kilde",
+    "source_url": "https://ourworldindata.org/grapher/internal-renewable-freshwater-resources-by-region",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "BRA",
+        "name": "Brasilien",
+        "aliases": [],
+        "value": "5.661 mia. m³/år"
+      },
+      {
+        "code": "RUS",
+        "name": "Rusland",
+        "aliases": [],
+        "value": "4.312 mia. m³/år"
+      },
+      {
+        "code": "CAN",
+        "name": "Canada",
+        "aliases": [],
+        "value": "2.850 mia. m³/år"
+      },
+      {
+        "code": "USA",
+        "name": "USA",
+        "aliases": [
+          "United States",
+          "United States of America",
+          "De Forenede Stater"
+        ],
+        "value": "2.818 mia. m³/år"
+      },
+      {
+        "code": "CHN",
+        "name": "Kina",
+        "aliases": [],
+        "value": "2.813 mia. m³/år"
+      },
+      {
+        "code": "COL",
+        "name": "Colombia",
+        "aliases": [],
+        "value": "2.145 mia. m³/år"
+      },
+      {
+        "code": "IDN",
+        "name": "Indonesien",
+        "aliases": [],
+        "value": "2.019 mia. m³/år"
+      },
+      {
+        "code": "PER",
+        "name": "Peru",
+        "aliases": [],
+        "value": "1.641 mia. m³/år"
+      },
+      {
+        "code": "IND",
+        "name": "Indien",
+        "aliases": [],
+        "value": "1.446 mia. m³/år"
+      },
+      {
+        "code": "MMR",
+        "name": "Myanmar",
+        "aliases": [
+          "Burma"
+        ],
+        "value": "1.003 mia. m³/år"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-04",
+    "question": "De 10 lande og territorier med størst samlet gletsjerareal",
+    "source": "Geography Worlds, baseret på Randolph Glacier Inventory 6.0. Grønlands randgletsjere tæller. Indlandsisen og Antarktis ligger uden for opgørelsen. Norsk areal omfatter Svalbard. Kilde",
+    "source_url": "https://geographyworlds.com/blog/countries-with-the-most-glaciers/",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "CAN",
+        "name": "Canada",
+        "aliases": [],
+        "value": "184.600 km²"
+      },
+      {
+        "code": "GRL",
+        "name": "Grønland",
+        "aliases": [
+          "Greenland",
+          "Kalaallit Nunaat"
+        ],
+        "value": "89.719 km²"
+      },
+      {
+        "code": "USA",
+        "name": "USA",
+        "aliases": [
+          "United States",
+          "United States of America",
+          "De Forenede Stater"
+        ],
+        "value": "63.620 km²"
+      },
+      {
+        "code": "RUS",
+        "name": "Rusland",
+        "aliases": [],
+        "value": "54.318 km²"
+      },
+      {
+        "code": "CHN",
+        "name": "Kina",
+        "aliases": [],
+        "value": "47.724 km²"
+      },
+      {
+        "code": "NOR",
+        "name": "Norge",
+        "aliases": [],
+        "value": "36.702 km²"
+      },
+      {
+        "code": "CHL",
+        "name": "Chile",
+        "aliases": [],
+        "value": "24.567 km²"
+      },
+      {
+        "code": "PAK",
+        "name": "Pakistan",
+        "aliases": [],
+        "value": "13.964 km²"
+      },
+      {
+        "code": "IND",
+        "name": "Indien",
+        "aliases": [],
+        "value": "13.571 km²"
+      },
+      {
+        "code": "ISL",
+        "name": "Island",
+        "aliases": [],
+        "value": "11.060 km²"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-05",
+    "question": "De 10 lande med flest internationale turistankomster i 2024",
+    "source": "UN Tourism, International Tourism Highlights, 2025-udgaven, side 16. Ankomster er antal besøg, så samme person kan tælle flere gange. Kilde",
+    "source_url": "https://mekongtourism.org/wp-content/uploads/2026/05/2026-international-tourism-highlights-2025-edition.pdf#page=16",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "FRA",
+        "name": "Frankrig",
+        "aliases": [],
+        "value": "102 mio. ankomster"
+      },
+      {
+        "code": "ESP",
+        "name": "Spanien",
+        "aliases": [],
+        "value": "94 mio. ankomster"
+      },
+      {
+        "code": "USA",
+        "name": "USA",
+        "aliases": [
+          "United States",
+          "United States of America",
+          "De Forenede Stater"
+        ],
+        "value": "72 mio. ankomster"
+      },
+      {
+        "code": "TUR",
+        "name": "Tyrkiet",
+        "aliases": [],
+        "value": "61 mio. ankomster"
+      },
+      {
+        "code": "ITA",
+        "name": "Italien",
+        "aliases": [],
+        "value": "58 mio. ankomster"
+      },
+      {
+        "code": "MEX",
+        "name": "Mexico",
+        "aliases": [],
+        "value": "45 mio. ankomster"
+      },
+      {
+        "code": "GBR",
+        "name": "Storbritannien",
+        "aliases": [
+          "UK",
+          "United Kingdom",
+          "Det Forenede Kongerige"
+        ],
+        "value": "42 mio. ankomster"
+      },
+      {
+        "code": "DEU",
+        "name": "Tyskland",
+        "aliases": [],
+        "value": "38 mio. ankomster"
+      },
+      {
+        "code": "JPN",
+        "name": "Japan",
+        "aliases": [],
+        "value": "37 mio. ankomster"
+      },
+      {
+        "code": "CHN",
+        "name": "Kina",
+        "aliases": [],
+        "value": "36 mio. ankomster"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-06",
+    "question": "De 10 lande med størst andel af befolkningen bosat i byområder i 2024",
+    "source": "Verdensbankens indikator SP.URB.TOTL.IN.ZS, 2024. Kun selvstændige stater. Kildens rækkefølge bruges som visningsrækkefølge ved ens afrundede værdier. Kilde",
+    "source_url": "https://world-stats.vallis.info/en/i/urban-population/2024.html",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "BHR",
+        "name": "Bahrain",
+        "aliases": [],
+        "value": "100 %"
+      },
+      {
+        "code": "KWT",
+        "name": "Kuwait",
+        "aliases": [],
+        "value": "100 %"
+      },
+      {
+        "code": "MCO",
+        "name": "Monaco",
+        "aliases": [],
+        "value": "100 %"
+      },
+      {
+        "code": "NRU",
+        "name": "Nauru",
+        "aliases": [],
+        "value": "100 %"
+      },
+      {
+        "code": "SGP",
+        "name": "Singapore",
+        "aliases": [],
+        "value": "100 %"
+      },
+      {
+        "code": "QAT",
+        "name": "Qatar",
+        "aliases": [],
+        "value": "99,3 %"
+      },
+      {
+        "code": "SMR",
+        "name": "San Marino",
+        "aliases": [],
+        "value": "97,2 %"
+      },
+      {
+        "code": "MLT",
+        "name": "Malta",
+        "aliases": [],
+        "value": "95,7 %"
+      },
+      {
+        "code": "NLD",
+        "name": "Nederlandene",
+        "aliases": [
+          "Holland",
+          "Netherlands"
+        ],
+        "value": "95,6 %"
+      },
+      {
+        "code": "URY",
+        "name": "Uruguay",
+        "aliases": [],
+        "value": "95,6 %"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-07",
+    "question": "De 10 største jernbanenet blandt landene med tal for 2021 i Verdensbankens opgørelse",
+    "source": "Verdensbankens indikator IS.RRS.TOTL.KM, kun observationer fra 2021. Rutens længde tælles én gang, også hvor der er flere parallelle spor. Kilde",
+    "source_url": "https://www.factbase.org/charts/wdi_si_is_rrs_totl_km/",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "USA",
+        "name": "USA",
+        "aliases": [
+          "United States",
+          "United States of America",
+          "De Forenede Stater"
+        ],
+        "value": "148.600 rutekm"
+      },
+      {
+        "code": "CHN",
+        "name": "Kina",
+        "aliases": [],
+        "value": "109.800 rutekm"
+      },
+      {
+        "code": "RUS",
+        "name": "Rusland",
+        "aliases": [],
+        "value": "85.540 rutekm"
+      },
+      {
+        "code": "IND",
+        "name": "Indien",
+        "aliases": [],
+        "value": "68.100 rutekm"
+      },
+      {
+        "code": "CAN",
+        "name": "Canada",
+        "aliases": [],
+        "value": "48.150 rutekm"
+      },
+      {
+        "code": "DEU",
+        "name": "Tyskland",
+        "aliases": [],
+        "value": "33.400 rutekm"
+      },
+      {
+        "code": "FRA",
+        "name": "Frankrig",
+        "aliases": [],
+        "value": "27.720 rutekm"
+      },
+      {
+        "code": "ZAF",
+        "name": "Sydafrika",
+        "aliases": [],
+        "value": "20.950 rutekm"
+      },
+      {
+        "code": "POL",
+        "name": "Polen",
+        "aliases": [],
+        "value": "18.620 rutekm"
+      },
+      {
+        "code": "ITA",
+        "name": "Italien",
+        "aliases": [],
+        "value": "17.310 rutekm"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-08",
+    "question": "De 10 mest folkerige lande i 2025 med mindst én stjerne i nationalflaget",
+    "source": "Verdensbankens befolkningstal for 2025 kombineret med flagoversigten. Stjerner med forskellige antal takker tæller, inklusive dem i et våbenskjold. Solen, månen og stiliserede hjul tæller som andre motiver. Kilde · Flagoversigt",
+    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "CHN",
+        "name": "Kina",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "USA",
+        "name": "USA",
+        "aliases": [
+          "United States",
+          "United States of America",
+          "De Forenede Stater"
+        ],
+        "value": null
+      },
+      {
+        "code": "PAK",
+        "name": "Pakistan",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "BRA",
+        "name": "Brasilien",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "ETH",
+        "name": "Etiopien",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "PHL",
+        "name": "Filippinerne",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "COD",
+        "name": "Den Demokratiske Republik Congo",
+        "aliases": [
+          "DR Congo",
+          "DRC",
+          "Congo-Kinshasa"
+        ],
+        "value": null
+      },
+      {
+        "code": "VNM",
+        "name": "Vietnam",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "TUR",
+        "name": "Tyrkiet",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "MMR",
+        "name": "Myanmar",
+        "aliases": [
+          "Burma"
+        ],
+        "value": null
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-09",
+    "question": "De 10 mest folkerige spansksprogede lande i 2025",
+    "source": "Instituto Cervantes, El español: lengua para el mundo 2025, tabel 1. Spansk skal være officielt eller fungere som nationalt administrationssprog. Rangeringen bruger hele landets befolkning. Kilde",
+    "source_url": "https://cvc.cervantes.es/lengua/anuario/anuario_25/el_espanol_en_el_mundo_anuario_instituto_cervantes_2025.pdf#page=37",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "MEX",
+        "name": "Mexico",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "COL",
+        "name": "Colombia",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "ESP",
+        "name": "Spanien",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "ARG",
+        "name": "Argentina",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "PER",
+        "name": "Peru",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "VEN",
+        "name": "Venezuela",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "CHL",
+        "name": "Chile",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "ECU",
+        "name": "Ecuador",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "GTM",
+        "name": "Guatemala",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "BOL",
+        "name": "Bolivia",
+        "aliases": [],
+        "value": null
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-10",
+    "question": "De 10 største lande, som mindst én af vendekredsene går gennem på land",
+    "source": "Vendekredsenes placering i 2026 og Verdensbankens samlede overfladeareal. En passage skal berøre landjord. Den nordlige vendekreds rammer også en lille del af det nordlige Tchad. Kilde · Den nordlige vendekreds · Den sydlige vendekreds",
+    "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "country",
+    "entries": [
+      {
+        "code": "CHN",
+        "name": "Kina",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "BRA",
+        "name": "Brasilien",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "AUS",
+        "name": "Australien",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "IND",
+        "name": "Indien",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "ARG",
+        "name": "Argentina",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "DZA",
+        "name": "Algeriet",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "SAU",
+        "name": "Saudi-Arabien",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "MEX",
+        "name": "Mexico",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "LBY",
+        "name": "Libyen",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "TCD",
+        "name": "Tchad",
+        "aliases": [
+          "Chad"
+        ],
+        "value": null
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-11",
+    "question": "De 10 største byområder i Sydamerika målt på indbyggertal i 2025",
+    "source": "Visual Capitalists 2025-opgørelse baseret på World Population Review. Brug de afgrænsede byområder i denne opgørelse frem for befolkningen inden for kommunegrænsen. Kilde",
+    "source_url": "https://www.visualcapitalist.com/mapped-south-americas-biggest-cities-in-2025/",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q11_01",
+        "name": "São Paulo",
+        "aliases": [
+          "Sao Paulo"
+        ],
+        "value": "22.990.000 indbyggere"
+      },
+      {
+        "code": "Q11_02",
+        "name": "Buenos Aires",
+        "aliases": [],
+        "value": "15.752.300 indbyggere"
+      },
+      {
+        "code": "Q11_03",
+        "name": "Rio de Janeiro",
+        "aliases": [],
+        "value": "13.923.200 indbyggere"
+      },
+      {
+        "code": "Q11_04",
+        "name": "Bogotá",
+        "aliases": [
+          "Bogota"
+        ],
+        "value": "11.795.800 indbyggere"
+      },
+      {
+        "code": "Q11_05",
+        "name": "Lima",
+        "aliases": [],
+        "value": "11.517.300 indbyggere"
+      },
+      {
+        "code": "Q11_06",
+        "name": "Santiago",
+        "aliases": [],
+        "value": "6.999.460 indbyggere"
+      },
+      {
+        "code": "Q11_07",
+        "name": "Belo Horizonte",
+        "aliases": [],
+        "value": "6.351.680 indbyggere"
+      },
+      {
+        "code": "Q11_08",
+        "name": "Brasília",
+        "aliases": [
+          "Brasilia"
+        ],
+        "value": "4.990.930 indbyggere"
+      },
+      {
+        "code": "Q11_09",
+        "name": "Recife",
+        "aliases": [],
+        "value": "4.344.050 indbyggere"
+      },
+      {
+        "code": "Q11_10",
+        "name": "Fortaleza",
+        "aliases": [],
+        "value": "4.284.450 indbyggere"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-12",
+    "question": "De 10 europæiske hovedstæder, der ligger højest over havet",
+    "source": "Atlasocio. Højden er kildens referencehøjde for byen. Pristina tæller som Kosovos hovedstad, og Bern tæller som Schweiz’ forbundsby. Kilde",
+    "source_url": "https://atlasocio.com/classements/geographie/villes/classement-capitales-par-altitude-europe.php",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q12_01",
+        "name": "Andorra la Vella",
+        "aliases": [
+          "Andorra"
+        ],
+        "value": "1.023 m"
+      },
+      {
+        "code": "Q12_02",
+        "name": "Madrid",
+        "aliases": [],
+        "value": "667 m"
+      },
+      {
+        "code": "Q12_03",
+        "name": "Pristina",
+        "aliases": [
+          "Prishtina"
+        ],
+        "value": "652 m"
+      },
+      {
+        "code": "Q12_04",
+        "name": "Sofia",
+        "aliases": [],
+        "value": "591 m"
+      },
+      {
+        "code": "Q12_05",
+        "name": "Bern",
+        "aliases": [
+          "Berne"
+        ],
+        "value": "542 m"
+      },
+      {
+        "code": "Q12_06",
+        "name": "Sarajevo",
+        "aliases": [],
+        "value": "518 m"
+      },
+      {
+        "code": "Q12_07",
+        "name": "Vaduz",
+        "aliases": [],
+        "value": "455 m"
+      },
+      {
+        "code": "Q12_08",
+        "name": "San Marino",
+        "aliases": [],
+        "value": "328 m"
+      },
+      {
+        "code": "Q12_09",
+        "name": "Ljubljana",
+        "aliases": [],
+        "value": "281 m"
+      },
+      {
+        "code": "Q12_10",
+        "name": "Luxembourg",
+        "aliases": [
+          "Luxembourg by"
+        ],
+        "value": "273 m"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-13",
+    "question": "De 10 hovedstæder, der lå tættest på ækvator ved udgangen af 2025",
+    "source": "Sorteret efter absolut breddegrad for byens referencepunkt. Yaren tæller som Naurus administrative sæde. Tarawa betyder South Tarawa. Nairobi og Singapore ligger praktisk talt lige tæt i den valgte tabel og vises i dens rækkefølge. Kilde",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_capitals_by_latitude",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q13_01",
+        "name": "Quito",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "Q13_02",
+        "name": "Kampala",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "Q13_03",
+        "name": "São Tomé",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "Q13_04",
+        "name": "Libreville",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "Q13_05",
+        "name": "Yaren",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "Q13_06",
+        "name": "Nairobi",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "Q13_07",
+        "name": "Singapore",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "Q13_08",
+        "name": "South Tarawa",
+        "aliases": [
+          "Tarawa",
+          "Sydtarawa"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q13_09",
+        "name": "Kigali",
+        "aliases": [],
+        "value": null
+      },
+      {
+        "code": "Q13_10",
+        "name": "Mogadishu",
+        "aliases": [],
+        "value": null
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-14",
+    "question": "Verdens 10 største ferskvandssøer målt på overfladeareal",
+    "source": "NASA/JPL’s World Lakes-liste. Michigan og Huron tælles som to navngivne søer. Kun ferskvandssøer. Kilde",
+    "source_url": "https://largelakes.jpl.nasa.gov/world-lakes/",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q14_01",
+        "name": "Lake Superior",
+        "aliases": [
+          "Øvresøen",
+          "Superior",
+          "Lake Superior",
+          "Øvresøen",
+          "Superior"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_02",
+        "name": "Victoriasøen",
+        "aliases": [
+          "Lake Victoria",
+          "Victoria"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_03",
+        "name": "Huronsøen",
+        "aliases": [
+          "Lake Huron",
+          "Huron"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_04",
+        "name": "Michigansøen",
+        "aliases": [
+          "Lake Michigan",
+          "Michigan"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_05",
+        "name": "Tanganyikasøen",
+        "aliases": [
+          "Lake Tanganyika",
+          "Tanganyika"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_06",
+        "name": "Bajkalsøen",
+        "aliases": [
+          "Lake Baikal",
+          "Baikal"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_07",
+        "name": "Great Bear Lake",
+        "aliases": [
+          "Store Bjørnesø"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_08",
+        "name": "Malawisøen",
+        "aliases": [
+          "Nyasasøen",
+          "Lake Malawi",
+          "Lake Nyasa"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_09",
+        "name": "Great Slave Lake",
+        "aliases": [
+          "Store Slavesø"
+        ],
+        "value": null
+      },
+      {
+        "code": "Q14_10",
+        "name": "Eriesøen",
+        "aliases": [
+          "Lake Erie",
+          "Erie"
+        ],
+        "value": null
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-15",
+    "question": "Verdens 10 største ørkener uden for polarområderne",
+    "source": "Areal efter List of deserts by area. Den Store Australske Ørken tæller som én samlet region. Dens delørkener får derfor ikke egne pladser. Kilde",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q15_01",
+        "name": "Sahara",
+        "aliases": [
+          "Saharaørkenen"
+        ],
+        "value": "9.200.000 km²"
+      },
+      {
+        "code": "Q15_02",
+        "name": "Den Arabiske Ørken",
+        "aliases": [
+          "Arabiske Ørken",
+          "Arabian Desert"
+        ],
+        "value": "2.330.000 km²"
+      },
+      {
+        "code": "Q15_03",
+        "name": "Den Store Australske Ørken",
+        "aliases": [],
+        "value": "1.371.000 km²"
+      },
+      {
+        "code": "Q15_04",
+        "name": "Gobiørkenen",
+        "aliases": [
+          "Gobi"
+        ],
+        "value": "1.295.000 km²"
+      },
+      {
+        "code": "Q15_05",
+        "name": "Kalahariørkenen",
+        "aliases": [
+          "Kalahari"
+        ],
+        "value": "900.000 km²"
+      },
+      {
+        "code": "Q15_06",
+        "name": "Den Patagoniske Ørken",
+        "aliases": [],
+        "value": "673.000 km²"
+      },
+      {
+        "code": "Q15_07",
+        "name": "Den Syriske Ørken",
+        "aliases": [],
+        "value": "500.000 km²"
+      },
+      {
+        "code": "Q15_08",
+        "name": "Great Basin-ørkenen",
+        "aliases": [],
+        "value": "492.000 km²"
+      },
+      {
+        "code": "Q15_09",
+        "name": "Chihuahuanørkenen",
+        "aliases": [],
+        "value": "450.000 km²"
+      },
+      {
+        "code": "Q15_10",
+        "name": "Karakumørkenen",
+        "aliases": [
+          "Karakum"
+        ],
+        "value": "350.000 km²"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-16",
+    "question": "Verdens 10 højeste vandfald målt på deres længste ubrudte fald",
+    "source": "Mål det længste sammenhængende trin i vandfaldet. Brug tabellen By tallest single drop og dens rækkefølge ved ens værdier. Kilde",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_waterfalls_by_height#By_tallest_single_drop",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q16_01",
+        "name": "Angel Falls",
+        "aliases": [
+          "Salto Ángel",
+          "Kerepakupai Merú"
+        ],
+        "value": "807 m"
+      },
+      {
+        "code": "Q16_02",
+        "name": "Waihilau Falls",
+        "aliases": [],
+        "value": "792 m"
+      },
+      {
+        "code": "Q16_03",
+        "name": "Mongefossen",
+        "aliases": [],
+        "value": "773 m"
+      },
+      {
+        "code": "Q16_04",
+        "name": "Manawainui Falls",
+        "aliases": [],
+        "value": "719 m"
+      },
+      {
+        "code": "Q16_05",
+        "name": "Kjeragfossen",
+        "aliases": [],
+        "value": "715 m"
+      },
+      {
+        "code": "Q16_06",
+        "name": "Tågfossen",
+        "aliases": [],
+        "value": "710 m"
+      },
+      {
+        "code": "Q16_07",
+        "name": "Ølmåfossen",
+        "aliases": [],
+        "value": "710 m"
+      },
+      {
+        "code": "Q16_08",
+        "name": "Salto Kukenaam",
+        "aliases": [
+          "Cuquenan Falls",
+          "Kukenán"
+        ],
+        "value": "674 m"
+      },
+      {
+        "code": "Q16_09",
+        "name": "Langfoss",
+        "aliases": [
+          "Langfossen"
+        ],
+        "value": "612 m"
+      },
+      {
+        "code": "Q16_10",
+        "name": "Tverrgrovfossen",
+        "aliases": [],
+        "value": "610 m"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-17",
+    "question": "Verdens 10 største øer i Middelhavet målt på areal",
+    "source": "GeographyPins opgørelse af enkeltøer i Middelhavet, inklusive de tilstødende middelhavsbassiner som Det Ægæiske Hav. Cypern tæller som én geografisk ø. Kilde",
+    "source_url": "https://geographypin.com/largest-islands-in-the-mediterranean/",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q17_01",
+        "name": "Sicilien",
+        "aliases": [
+          "Sicily"
+        ],
+        "value": "25.540 km²"
+      },
+      {
+        "code": "Q17_02",
+        "name": "Sardinien",
+        "aliases": [
+          "Sardinia"
+        ],
+        "value": "23.920 km²"
+      },
+      {
+        "code": "Q17_03",
+        "name": "Cypern",
+        "aliases": [
+          "Cyprus"
+        ],
+        "value": "9.300 km²"
+      },
+      {
+        "code": "Q17_04",
+        "name": "Korsika",
+        "aliases": [
+          "Corsica"
+        ],
+        "value": "8.750 km²"
+      },
+      {
+        "code": "Q17_05",
+        "name": "Kreta",
+        "aliases": [
+          "Crete"
+        ],
+        "value": "8.330 km²"
+      },
+      {
+        "code": "Q17_06",
+        "name": "Eubøa",
+        "aliases": [
+          "Evia",
+          "Euboea"
+        ],
+        "value": "3.690 km²"
+      },
+      {
+        "code": "Q17_07",
+        "name": "Mallorca",
+        "aliases": [
+          "Majorca"
+        ],
+        "value": "3.650 km²"
+      },
+      {
+        "code": "Q17_08",
+        "name": "Lesbos",
+        "aliases": [
+          "Lesvos"
+        ],
+        "value": "1.650 km²"
+      },
+      {
+        "code": "Q17_09",
+        "name": "Rhodos",
+        "aliases": [
+          "Rhodes"
+        ],
+        "value": "1.410 km²"
+      },
+      {
+        "code": "Q17_10",
+        "name": "Chios",
+        "aliases": [
+          "Khios"
+        ],
+        "value": "860 km²"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-18",
+    "question": "De 10 floder med størst gennemsnitlig vandføring ifølge FAO’s flodtabel",
+    "source": "FAO, River fisheries, tabellen over 50 floder rangeret efter gennemsnitlig vandføring. Rangeringen følger kildens målepunkter og flodsystemer. Ganges og Brahmaputra har hver sin plads, og Mississippi–Missouri tæller som ét system. Kilde",
+    "source_url": "https://www.fao.org/4/t0537e/T0537E01.htm",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q18_01",
+        "name": "Amazonas",
+        "aliases": [
+          "Amazon"
+        ],
+        "value": "212.500 m³/s"
+      },
+      {
+        "code": "Q18_02",
+        "name": "Congofloden",
+        "aliases": [
+          "Congo",
+          "Zaïrefloden"
+        ],
+        "value": "39.700 m³/s"
+      },
+      {
+        "code": "Q18_03",
+        "name": "Yangtze",
+        "aliases": [
+          "Chang Jiang",
+          "Yangtze Kiang"
+        ],
+        "value": "21.800 m³/s"
+      },
+      {
+        "code": "Q18_04",
+        "name": "Brahmaputra",
+        "aliases": [
+          "Brahmaputrafloden"
+        ],
+        "value": "19.800 m³/s"
+      },
+      {
+        "code": "Q18_05",
+        "name": "Ganges",
+        "aliases": [],
+        "value": "18.700 m³/s"
+      },
+      {
+        "code": "Q18_06",
+        "name": "Jenisej",
+        "aliases": [
+          "Yenisei"
+        ],
+        "value": "17.400 m³/s"
+      },
+      {
+        "code": "Q18_07",
+        "name": "Mississippi–Missouri",
+        "aliases": [
+          "Mississippi",
+          "Mississippi-Missouri"
+        ],
+        "value": "17.300 m³/s"
+      },
+      {
+        "code": "Q18_08",
+        "name": "Orinoco",
+        "aliases": [],
+        "value": "17.000 m³/s"
+      },
+      {
+        "code": "Q18_09",
+        "name": "Lena",
+        "aliases": [],
+        "value": "15.500 m³/s"
+      },
+      {
+        "code": "Q18_10",
+        "name": "Paraná",
+        "aliases": [
+          "Parana"
+        ],
+        "value": "14.900 m³/s"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-19",
+    "question": "De 10 længste vejbroer og vejviadukter i Europa ifølge Spheramas opgørelse",
+    "source": "Spheramas broliste. Broer med både vej og jernbane tæller. Rangeringen følger kildens afgrænsning af hvert anlæg. Storebælts Østbro og Vestbro har hver sin plads. Kilde",
+    "source_url": "https://spherama.com/classements/ponts/longueur/classement-des-ponts-les-plus-longs-europe.php",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q19_01",
+        "name": "Krimbroen",
+        "aliases": [
+          "Kertjbroen",
+          "Kerch Bridge"
+        ],
+        "value": "18.100 m"
+      },
+      {
+        "code": "Q19_02",
+        "name": "Vasco da Gama-broen",
+        "aliases": [],
+        "value": "17.185 m"
+      },
+      {
+        "code": "Q19_03",
+        "name": "Lezíria-broen",
+        "aliases": [],
+        "value": "11.670 m"
+      },
+      {
+        "code": "Q19_04",
+        "name": "Coltano-viadukten",
+        "aliases": [
+          "Viadotto di Coltano"
+        ],
+        "value": "9.860 m"
+      },
+      {
+        "code": "Q19_05",
+        "name": "Den sydlige viadukt på Sankt Petersborgs vestlige ringmotorvej",
+        "aliases": [],
+        "value": "9.378 m"
+      },
+      {
+        "code": "Q19_06",
+        "name": "Den nordlige viadukt på Sankt Petersborgs vestlige ringmotorvej",
+        "aliases": [],
+        "value": "8.794 m"
+      },
+      {
+        "code": "Q19_07",
+        "name": "Øresundsbroen",
+        "aliases": [
+          "Øresund Bridge",
+          "Öresundsbron"
+        ],
+        "value": "7.845 m"
+      },
+      {
+        "code": "Q19_08",
+        "name": "Fichera-viadukten",
+        "aliases": [
+          "Viadotto Fichera"
+        ],
+        "value": "7.350 m"
+      },
+      {
+        "code": "Q19_09",
+        "name": "Storebælts Østbro",
+        "aliases": [],
+        "value": "6.790 m"
+      },
+      {
+        "code": "Q19_10",
+        "name": "Storebælts Vestbro",
+        "aliases": [],
+        "value": "6.611 m"
+      }
+    ]
+  },
+  {
+    "id": "geografi-ekstra-20",
+    "question": "De 10 største lufthavne i Asien målt på passagerer i 2025",
+    "source": "ACI World, Total Passengers 2025. Både indenrigs- og udenrigspassagerer tæller. Geografisk placering afgør verdensdelen. Istanbul Airport ligger på den europæiske side. Kilde",
+    "source_url": "https://aci.aero/resources/busiest-airports-in-the-world/",
+    "data_period": "Kilde og år angivet i kildeteksten",
+    "answer_kind": "place",
+    "entries": [
+      {
+        "code": "Q20_01",
+        "name": "Dubai International (DXB)",
+        "aliases": [
+          "DXB",
+          "Dubai International"
+        ],
+        "value": "95.192.160 passagerer"
+      },
+      {
+        "code": "Q20_02",
+        "name": "Tokyo Haneda (HND)",
+        "aliases": [
+          "HND",
+          "Haneda",
+          "Tokyo Haneda"
+        ],
+        "value": "91.679.814 passagerer"
+      },
+      {
+        "code": "Q20_03",
+        "name": "Shanghai Pudong (PVG)",
+        "aliases": [
+          "PVG",
+          "Shanghai Pudong",
+          "Pudong"
+        ],
+        "value": "84.994.548 passagerer"
+      },
+      {
+        "code": "Q20_04",
+        "name": "Guangzhou Baiyun (CAN)",
+        "aliases": [
+          "CAN",
+          "Guangzhou Baiyun",
+          "Baiyun"
+        ],
+        "value": "83.582.952 passagerer"
+      },
+      {
+        "code": "Q20_05",
+        "name": "Delhi Indira Gandhi (DEL)",
+        "aliases": [
+          "DEL",
+          "Delhi Indira Gandhi",
+          "Indira Gandhi"
+        ],
+        "value": "78.148.081 passagerer"
+      },
+      {
+        "code": "Q20_06",
+        "name": "Seoul Incheon (ICN)",
+        "aliases": [
+          "ICN",
+          "Seoul Incheon",
+          "Incheon"
+        ],
+        "value": "74.126.912 passagerer"
+      },
+      {
+        "code": "Q20_07",
+        "name": "Beijing Capital (PEK)",
+        "aliases": [
+          "PEK",
+          "Beijing Capital"
+        ],
+        "value": "70.742.712 passagerer"
+      },
+      {
+        "code": "Q20_08",
+        "name": "Singapore Changi (SIN)",
+        "aliases": [
+          "SIN",
+          "Singapore Changi",
+          "Changi"
+        ],
+        "value": "69.982.000 passagerer"
+      },
+      {
+        "code": "Q20_09",
+        "name": "Shenzhen Bao’an (SZX)",
+        "aliases": [
+          "SZX",
+          "Shenzhen Baoan",
+          "Baoan"
+        ],
+        "value": "66.485.213 passagerer"
+      },
+      {
+        "code": "Q20_10",
+        "name": "Kuala Lumpur International (KUL)",
+        "aliases": [
+          "KUL",
+          "Kuala Lumpur International"
+        ],
+        "value": "63.409.501 passagerer"
+      }
+    ]
+  }
+]
