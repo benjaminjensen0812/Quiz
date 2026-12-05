@@ -8,7 +8,7 @@ const displayNames = new Intl.DisplayNames(['da'], { type: 'region' });
 const entries = countries.map(country => ({ ...country, name: displayNames.of(country.iso) || country.aliases[0] }));
 const $ = selector => document.querySelector(selector);
 const options = $('#region-options'), regionsField = $('#regions'), guess = $('#guess'), form = $('#guess-form'), submit = form.querySelector('button'), status = $('#status'), score = $('#score'), elapsed = $('#elapsed'), start = $('#start'), giveUp = $('#give-up'), groups = $('#country-groups'), description = $('#results-description'), map = $('#world-map'), message = $('#map-message');
-let selected = [], found = new Set(), active = false, startedAt = 0, timer, paths = new Map(), projection, mapLayer, scale = 1, translate = [0, 0], messageTimer;
+let selected = [], found = new Set(), active = false, resultsRevealed = false, startedAt = 0, timer, paths = new Map(), projection, mapLayer, scale = 1, translate = [0, 0], messageTimer;
 
 for (const [code, name] of Object.entries(regions)) {
   const label = document.createElement('label');
@@ -51,29 +51,43 @@ function focusCountry(country) {
 function updateMap() {
   for (const [code,path] of paths) {
     path.classList.toggle('is-found',found.has(code));
-    path.classList.toggle('is-missed',!active && selected.some(c=>c.code===code) && !found.has(code));
+    path.classList.toggle('is-missed',resultsRevealed && selected.some(c=>c.code===code) && !found.has(code));
   }
 }
 function updateResults(reveal=false) {
+  resultsRevealed=reveal;
   groups.replaceChildren();
+  groups.style.setProperty('--country-columns', Math.max(1, chosenRegions().length));
   for (const [code,name] of Object.entries(regions)) {
     const regionCountries=selected.filter(c=>c.region===code); if (!regionCountries.length) continue;
     const group=document.createElement('section'), heading=document.createElement('h3'), list=document.createElement('ul');
-    heading.textContent=`${name} · ${regionCountries.filter(c=>found.has(c.code)).length}/${regionCountries.length}`;
+    const remaining=regionCountries.filter(c=>!found.has(c.code)).length;
+    heading.textContent=`${name} · ${remaining} mangler`;
     for (const country of regionCountries.toSorted((a,b)=>a.name.localeCompare(b.name,'da'))) {
       const item=document.createElement('li'); item.className=found.has(country.code)?'is-found':reveal?'is-missed':'is-hidden';
-      item.textContent=found.has(country.code)||reveal?country.name:'—'; list.append(item);
+      if (found.has(country.code)||reveal) item.textContent=country.name;
+      else item.setAttribute('aria-label','Land ikke fundet endnu');
+      list.append(item);
     }
     group.append(heading,list); groups.append(group);
   }
   score.textContent=`${found.size} / ${selected.length}`;
-  description.textContent=reveal?'De grønne lande fandt du. De røde nåede du ikke.':'Landene afsløres, når du gætter dem.';
+  description.textContent=reveal?'De grønne lande fandt du. De røde nåede du ikke.':'Hver tom plads er et land, du mangler at finde.';
   updateMap();
 }
 function finish(completed=false) {
   if (!active) return; drawTime(); active=false; clearInterval(timer); guess.disabled=true; submit.disabled=true; regionsField.disabled=false; start.hidden=false; start.textContent='Nyt spil'; giveUp.hidden=true;
   status.textContent=completed?`Flot! Du fandt alle ${selected.length} lande.`:`Du fandt ${found.size} af ${selected.length} lande.`; updateResults(true);
 }
+options.addEventListener('change',()=>{
+  if (active) return;
+  selected=entries.filter(c=>chosenRegions().includes(c.region));
+  found=new Set(); elapsed.textContent='00:00'; guess.value='';
+  status.textContent=selected.length ? 'Vælg verdensdele og start spillet.' : 'Vælg mindst én verdensdel.';
+  resetView(); updateResults();
+});
+selected=entries.filter(c=>chosenRegions().includes(c.region));
+updateResults();
 start.addEventListener('click',()=>{
   const chosen=chosenRegions(); if (!chosen.length) {status.textContent='Vælg mindst én verdensdel.';return;}
   selected=entries.filter(c=>chosen.includes(c.region)); found=new Set(); active=true; startedAt=Date.now(); elapsed.textContent='00:00'; regionsField.disabled=true; start.hidden=true; giveUp.hidden=false; guess.disabled=false; submit.disabled=false; guess.value=''; status.textContent='Spillet er i gang. Skriv et land og tryk Enter.'; resetView(); updateResults(); guess.focus(); clearInterval(timer); timer=setInterval(drawTime,1000);
