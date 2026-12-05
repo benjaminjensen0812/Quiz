@@ -1,797 +1,996 @@
 {
   "Fiji": {
+    "code": "FJI",
     "lat": -17.8261,
     "lng": 177.9754
   },
   "Canada": {
+    "code": "CAN",
     "lat": 60.3243,
     "lng": -101.9107
   },
   "USA": {
+    "code": "USA",
     "lat": 39.5385,
     "lng": -97.4826
   },
   "Kasakhstan": {
+    "code": "KAZ",
     "lat": 49.0541,
     "lng": 68.6855
   },
   "Usbekistan": {
+    "code": "UZB",
     "lat": 41.6936,
     "lng": 64.0054
   },
   "Papua Ny Guinea": {
+    "code": "PNG",
     "lat": -5.6953,
     "lng": 143.9102
   },
   "Indonesien": {
+    "code": "IDN",
     "lat": -0.9544,
     "lng": 101.8929
   },
   "Argentina": {
+    "code": "ARG",
     "lat": -33.5012,
     "lng": -64.1733
   },
   "Chile": {
+    "code": "CHL",
     "lat": -38.1518,
     "lng": -72.3189
   },
   "Congo-Kinshasa": {
+    "code": "COD",
     "lat": -1.8582,
     "lng": 23.4588
   },
   "Somalia": {
+    "code": "SOM",
     "lat": 3.5689,
     "lng": 45.1924
   },
   "Kenya": {
+    "code": "KEN",
     "lat": 0.549,
     "lng": 37.9076
   },
   "Sudan": {
+    "code": "SDN",
     "lat": 16.3307,
     "lng": 29.2607
   },
   "Tchad": {
+    "code": "TCD",
     "lat": 15.143,
     "lng": 18.645
   },
   "Haiti": {
+    "code": "HTI",
     "lat": 19.2638,
     "lng": -72.2241
   },
   "Den Dominikanske Republik": {
+    "code": "DOM",
     "lat": 19.1041,
     "lng": -70.654
   },
   "Rusland": {
+    "code": "RUS",
     "lat": 58.2494,
     "lng": 44.6865
   },
   "Moskva": {
+    "code": "RUS",
     "lat": 58.2494,
     "lng": 44.6865
   },
   "Bahamas": {
+    "code": "BHS",
     "lat": 26.4018,
     "lng": -77.1467
   },
   "Norge": {
+    "code": "NOR",
     "lat": 61.3571,
     "lng": 9.68
   },
   "Oslo": {
+    "code": "NOR",
     "lat": 61.3571,
     "lng": 9.68
   },
   "Østtimor": {
+    "code": "TLS",
     "lat": -8.8037,
     "lng": 125.8547
   },
   "Sydafrika": {
+    "code": "ZAF",
     "lat": -29.7088,
     "lng": 23.6657
   },
   "Lesotho": {
+    "code": "LSO",
     "lat": -29.4802,
     "lng": 28.2466
   },
   "Mexico": {
+    "code": "MEX",
     "lat": 23.92,
     "lng": -102.2894
   },
   "Uruguay": {
+    "code": "URY",
     "lat": -32.9611,
     "lng": -55.9669
   },
   "Brasilien": {
+    "code": "BRA",
     "lat": -12.0987,
     "lng": -49.5594
   },
   "Bolivia": {
+    "code": "BOL",
     "lat": -16.666,
     "lng": -64.5934
   },
   "Peru": {
+    "code": "PER",
     "lat": -12.9767,
     "lng": -72.9002
   },
   "Colombia": {
+    "code": "COL",
     "lat": 3.3731,
     "lng": -73.1743
   },
   "Panama": {
+    "code": "PAN",
     "lat": 8.722,
     "lng": -80.3521
   },
   "Costa Rica": {
+    "code": "CRI",
     "lat": 10.0651,
     "lng": -84.0779
   },
   "Nicaragua": {
+    "code": "NIC",
     "lat": 12.6707,
     "lng": -85.0693
   },
   "Honduras": {
+    "code": "HND",
     "lat": 14.7948,
     "lng": -86.8876
   },
   "El Salvador": {
+    "code": "SLV",
     "lat": 13.6854,
     "lng": -88.8901
   },
   "Guatemala": {
+    "code": "GTM",
     "lat": 14.9821,
     "lng": -90.4971
   },
   "Belize": {
+    "code": "BLZ",
     "lat": 17.2021,
     "lng": -88.713
   },
   "Venezuela": {
+    "code": "VEN",
     "lat": 7.1825,
     "lng": -64.5994
   },
   "Guyana": {
+    "code": "GUY",
     "lat": 5.1243,
     "lng": -58.9426
   },
   "Surinam": {
+    "code": "SUR",
     "lat": 4.144,
     "lng": -55.9109
   },
   "Frankrig": {
+    "code": "FRA",
     "lat": 46.6961,
     "lng": 2.5523
   },
   "Paris": {
+    "code": "FRA",
     "lat": 46.6961,
     "lng": 2.5523
   },
   "Ecuador": {
+    "code": "ECU",
     "lat": -1.2591,
     "lng": -78.1884
   },
   "Jamaica": {
+    "code": "JAM",
     "lat": 18.1371,
     "lng": -77.3188
   },
   "Cuba": {
+    "code": "CUB",
     "lat": 21.334,
     "lng": -77.9759
   },
   "Zimbabwe": {
+    "code": "ZWE",
     "lat": -18.9116,
     "lng": 29.9254
   },
   "Botswana": {
+    "code": "BWA",
     "lat": -22.1026,
     "lng": 24.1792
   },
   "Namibia": {
+    "code": "NAM",
     "lat": -20.5753,
     "lng": 17.1082
   },
   "Senegal": {
+    "code": "SEN",
     "lat": 15.1381,
     "lng": -14.7786
   },
   "Mali": {
+    "code": "MLI",
     "lat": 18.6927,
     "lng": -2.0385
   },
   "Mauretanien": {
+    "code": "MRT",
     "lat": 19.5871,
     "lng": -9.7403
   },
   "Benin": {
+    "code": "BEN",
     "lat": 10.3248,
     "lng": 2.352
   },
   "Niger": {
+    "code": "NER",
     "lat": 17.4462,
     "lng": 9.5044
   },
   "Nigeria": {
+    "code": "NGA",
     "lat": 9.4398,
     "lng": 7.5032
   },
   "Cameroun": {
+    "code": "CMR",
     "lat": 4.585,
     "lng": 12.4735
   },
   "Togo": {
+    "code": "TGO",
     "lat": 8.8072,
     "lng": 1.0581
   },
   "Ghana": {
+    "code": "GHA",
     "lat": 7.7176,
     "lng": -1.0369
   },
   "Elfenbenskysten": {
+    "code": "CIV",
     "lat": 7.4914,
     "lng": -5.5686
   },
   "Guinea": {
+    "code": "GIN",
     "lat": 10.6185,
     "lng": -10.0164
   },
   "Guinea-Bissau": {
+    "code": "GNB",
     "lat": 12.1637,
     "lng": -14.5241
   },
   "Liberia": {
+    "code": "LBR",
     "lat": 6.4472,
     "lng": -9.4604
   },
   "Sierra Leone": {
+    "code": "SLE",
     "lat": 8.6174,
     "lng": -11.7637
   },
   "Burkina Faso": {
+    "code": "BFA",
     "lat": 12.673,
     "lng": -1.3639
   },
   "Den Centralafrikanske Republik": {
+    "code": "CAF",
     "lat": 6.9897,
     "lng": 20.9069
   },
   "Congo-Brazzaville": {
+    "code": "COG",
     "lat": 0.1423,
     "lng": 15.9005
   },
   "Gabon": {
+    "code": "GAB",
     "lat": -0.4377,
     "lng": 11.8359
   },
   "Ækvatorialguinea": {
+    "code": "GNQ",
     "lat": 1.646,
     "lng": 10.366
   },
   "Zambia": {
+    "code": "ZMB",
     "lat": -14.6608,
     "lng": 26.3953
   },
   "Malawi": {
+    "code": "MWI",
     "lat": -13.3867,
     "lng": 33.6081
   },
   "Mozambique": {
+    "code": "MOZ",
     "lat": -13.9432,
     "lng": 37.8379
   },
   "Eswatini": {
+    "code": "SWZ",
     "lat": -26.5337,
     "lng": 31.4673
   },
   "Angola": {
+    "code": "AGO",
     "lat": -12.1828,
     "lng": 17.9842
   },
   "Burundi": {
+    "code": "BDI",
     "lat": -3.3328,
     "lng": 29.9171
   },
   "Israel": {
+    "code": "ISR",
     "lat": 30.9111,
     "lng": 34.8479
   },
   "Libanon": {
+    "code": "LBN",
     "lat": 34.1334,
     "lng": 35.9929
   },
   "Gambia": {
+    "code": "GMB",
     "lat": 13.6417,
     "lng": -14.9983
   },
   "Tunesien": {
+    "code": "TUN",
     "lat": 33.6873,
     "lng": 9.0079
   },
   "Algeriet": {
+    "code": "DZA",
     "lat": 27.3974,
     "lng": 2.8082
   },
   "Jordan": {
+    "code": "JOR",
     "lat": 30.805,
     "lng": 36.376
   },
   "De Forenede Arabiske Emirater": {
+    "code": "ARE",
     "lat": 23.4663,
     "lng": 54.5473
   },
   "Qatar": {
+    "code": "QAT",
     "lat": 25.2374,
     "lng": 51.1435
   },
   "Kuwait": {
+    "code": "KWT",
     "lat": 29.4136,
     "lng": 47.314
   },
   "Irak": {
+    "code": "IRQ",
     "lat": 33.094,
     "lng": 43.2618
   },
   "Oman": {
+    "code": "OMN",
     "lat": 22.1204,
     "lng": 57.3366
   },
   "Vanuatu": {
+    "code": "VUT",
     "lat": -15.3715,
     "lng": 166.9088
   },
   "Cambodja": {
+    "code": "KHM",
     "lat": 12.6476,
     "lng": 104.5049
   },
   "Thailand": {
+    "code": "THA",
     "lat": 15.4597,
     "lng": 101.0732
   },
   "Laos": {
+    "code": "LAO",
     "lat": 19.4318,
     "lng": 102.5339
   },
   "Myanmar (Burma)": {
+    "code": "MMR",
     "lat": 21.5739,
     "lng": 95.8045
   },
   "Vietnam": {
+    "code": "VNM",
     "lat": 21.7154,
     "lng": 105.3873
   },
   "Nordkorea": {
+    "code": "PRK",
     "lat": 39.8853,
     "lng": 126.4445
   },
   "Sydkorea": {
+    "code": "KOR",
     "lat": 36.3849,
     "lng": 128.1295
   },
   "Mongoliet": {
+    "code": "MNG",
     "lat": 45.9975,
     "lng": 104.1504
   },
   "Indien": {
+    "code": "IND",
     "lat": 22.6869,
     "lng": 79.3581
   },
   "Bangladesh": {
+    "code": "BGD",
     "lat": 24.215,
     "lng": 89.685
   },
   "Bhutan": {
+    "code": "BTN",
     "lat": 27.5367,
     "lng": 90.0403
   },
   "Nepal": {
+    "code": "NPL",
     "lat": 28.2979,
     "lng": 83.6399
   },
   "Pakistan": {
+    "code": "PAK",
     "lat": 29.3284,
     "lng": 68.5456
   },
   "Afghanistan": {
+    "code": "AFG",
     "lat": 34.1643,
     "lng": 66.4966
   },
   "Tadsjikistan": {
+    "code": "TJK",
     "lat": 38.1998,
     "lng": 72.5873
   },
   "Kirgisistan": {
+    "code": "KGZ",
     "lat": 41.6685,
     "lng": 74.5326
   },
   "Turkmenistan": {
+    "code": "TKM",
     "lat": 39.8552,
     "lng": 58.6766
   },
   "Iran": {
+    "code": "IRN",
     "lat": 32.1662,
     "lng": 54.9315
   },
   "Syrien": {
+    "code": "SYR",
     "lat": 35.0066,
     "lng": 38.2778
   },
   "Armenien": {
+    "code": "ARM",
     "lat": 40.4591,
     "lng": 44.8006
   },
   "Sverige": {
+    "code": "SWE",
     "lat": 65.8592,
     "lng": 19.0171
   },
   "Stockholm": {
+    "code": "SWE",
     "lat": 65.8592,
     "lng": 19.0171
   },
   "Belarus": {
+    "code": "BLR",
     "lat": 53.8219,
     "lng": 28.4177
   },
   "Minsk": {
+    "code": "BLR",
     "lat": 53.8219,
     "lng": 28.4177
   },
   "Ukraine": {
+    "code": "UKR",
     "lat": 49.7247,
     "lng": 32.1409
   },
   "Kyiv": {
+    "code": "UKR",
     "lat": 49.7247,
     "lng": 32.1409
   },
   "Polen": {
+    "code": "POL",
     "lat": 51.9903,
     "lng": 19.4905
   },
   "Warszawa": {
+    "code": "POL",
     "lat": 51.9903,
     "lng": 19.4905
   },
   "Østrig": {
+    "code": "AUT",
     "lat": 47.5189,
     "lng": 14.1305
   },
   "Wien": {
+    "code": "AUT",
     "lat": 47.5189,
     "lng": 14.1305
   },
   "Ungarn": {
+    "code": "HUN",
     "lat": 47.0868,
     "lng": 19.4479
   },
   "Budapest": {
+    "code": "HUN",
     "lat": 47.0868,
     "lng": 19.4479
   },
   "Moldova": {
+    "code": "MDA",
     "lat": 47.435,
     "lng": 28.4879
   },
   "Chișinău": {
+    "code": "MDA",
     "lat": 47.435,
     "lng": 28.4879
   },
   "Rumænien": {
+    "code": "ROU",
     "lat": 45.7332,
     "lng": 24.9726
   },
   "Bukarest": {
+    "code": "ROU",
     "lat": 45.7332,
     "lng": 24.9726
   },
   "Litauen": {
+    "code": "LTU",
     "lat": 55.1037,
     "lng": 24.0899
   },
   "Vilnius": {
+    "code": "LTU",
     "lat": 55.1037,
     "lng": 24.0899
   },
   "Letland": {
+    "code": "LVA",
     "lat": 57.0669,
     "lng": 25.4587
   },
   "Riga": {
+    "code": "LVA",
     "lat": 57.0669,
     "lng": 25.4587
   },
   "Estland": {
+    "code": "EST",
     "lat": 58.7249,
     "lng": 25.8671
   },
   "Tallinn": {
+    "code": "EST",
     "lat": 58.7249,
     "lng": 25.8671
   },
   "Tyskland": {
+    "code": "DEU",
     "lat": 50.9617,
     "lng": 9.6783
   },
   "Berlin": {
+    "code": "DEU",
     "lat": 50.9617,
     "lng": 9.6783
   },
   "Bulgarien": {
+    "code": "BGR",
     "lat": 42.5088,
     "lng": 25.1571
   },
   "Sofia": {
+    "code": "BGR",
     "lat": 42.5088,
     "lng": 25.1571
   },
   "Grækenland": {
+    "code": "GRC",
     "lat": 39.4928,
     "lng": 21.7257
   },
   "Athen": {
+    "code": "GRC",
     "lat": 39.4928,
     "lng": 21.7257
   },
   "Tyrkiet": {
+    "code": "TUR",
     "lat": 39.3454,
     "lng": 34.5083
   },
   "Albanien": {
+    "code": "ALB",
     "lat": 40.6549,
     "lng": 20.1138
   },
   "Tirana": {
+    "code": "ALB",
     "lat": 40.6549,
     "lng": 20.1138
   },
   "Kroatien": {
+    "code": "HRV",
     "lat": 45.8058,
     "lng": 16.3724
   },
   "Zagreb": {
+    "code": "HRV",
     "lat": 45.8058,
     "lng": 16.3724
   },
   "Schweiz": {
+    "code": "CHE",
     "lat": 46.7191,
     "lng": 7.464
   },
   "Bern": {
+    "code": "CHE",
     "lat": 46.7191,
     "lng": 7.464
   },
   "Luxembourg": {
+    "code": "LUX",
     "lat": 49.7337,
     "lng": 6.0776
   },
   "Belgien": {
+    "code": "BEL",
     "lat": 50.7854,
     "lng": 4.8004
   },
   "Bruxelles": {
+    "code": "BEL",
     "lat": 50.7854,
     "lng": 4.8004
   },
   "Nederlandene": {
+    "code": "NLD",
     "lat": 52.4222,
     "lng": 5.6114
   },
   "Amsterdam": {
+    "code": "NLD",
     "lat": 52.4222,
     "lng": 5.6114
   },
   "Portugal": {
+    "code": "PRT",
     "lat": 39.6067,
     "lng": -8.2718
   },
   "Lissabon": {
+    "code": "PRT",
     "lat": 39.6067,
     "lng": -8.2718
   },
   "Spanien": {
+    "code": "ESP",
     "lat": 40.091,
     "lng": -3.4647
   },
   "Madrid": {
+    "code": "ESP",
     "lat": 40.091,
     "lng": -3.4647
   },
   "Irland": {
+    "code": "IRL",
     "lat": 53.0787,
     "lng": -7.7986
   },
   "Dublin": {
+    "code": "IRL",
     "lat": 53.0787,
     "lng": -7.7986
   },
   "Salomonøerne": {
+    "code": "SLB",
     "lat": -8.0295,
     "lng": 159.1705
   },
   "New Zealand": {
+    "code": "NZL",
     "lat": -41.5516,
     "lng": 172.9508
   },
   "Australien": {
+    "code": "AUS",
     "lat": -24.1295,
     "lng": 134.0497
   },
   "Sri Lanka": {
+    "code": "LKA",
     "lat": 7.5811,
     "lng": 80.7048
   },
   "Kina": {
+    "code": "CHN",
     "lat": 32.4982,
     "lng": 106.3373
   },
   "Italien": {
+    "code": "ITA",
     "lat": 44.7325,
     "lng": 11.0769
   },
   "Rom": {
+    "code": "ITA",
     "lat": 44.7325,
     "lng": 11.0769
   },
   "Danmark": {
+    "code": "DNK",
     "lat": 55.967,
     "lng": 9.0182
   },
   "København": {
+    "code": "DNK",
     "lat": 55.967,
     "lng": 9.0182
   },
   "Storbritannien": {
+    "code": "GBR",
     "lat": 54.4027,
     "lng": -2.1163
   },
   "London": {
+    "code": "GBR",
     "lat": 54.4027,
     "lng": -2.1163
   },
   "Island": {
+    "code": "ISL",
     "lat": 64.7793,
     "lng": -18.6737
   },
   "Reykjavík": {
+    "code": "ISL",
     "lat": 64.7793,
     "lng": -18.6737
   },
   "Aserbajdsjan": {
+    "code": "AZE",
     "lat": 40.4024,
     "lng": 47.211
   },
   "Georgien": {
+    "code": "GEO",
     "lat": 41.8701,
     "lng": 43.7357
   },
   "Filippinerne": {
+    "code": "PHL",
     "lat": 11.198,
     "lng": 122.465
   },
   "Malaysia": {
+    "code": "MYS",
     "lat": 2.5287,
     "lng": 113.8371
   },
   "Brunei": {
+    "code": "BRN",
     "lat": 4.4483,
     "lng": 114.5519
   },
   "Slovenien": {
+    "code": "SVN",
     "lat": 46.0608,
     "lng": 14.9153
   },
   "Ljubljana": {
+    "code": "SVN",
     "lat": 46.0608,
     "lng": 14.9153
   },
   "Finland": {
+    "code": "FIN",
     "lat": 63.2524,
     "lng": 27.2764
   },
   "Helsinki": {
+    "code": "FIN",
     "lat": 63.2524,
     "lng": 27.2764
   },
   "Slovakiet": {
+    "code": "SVK",
     "lat": 48.734,
     "lng": 19.0499
   },
   "Bratislava": {
+    "code": "SVK",
     "lat": 48.734,
     "lng": 19.0499
   },
   "Tjekkiet": {
+    "code": "CZE",
     "lat": 49.8824,
     "lng": 15.3776
   },
   "Prag": {
+    "code": "CZE",
     "lat": 49.8824,
     "lng": 15.3776
   },
   "Eritrea": {
+    "code": "ERI",
     "lat": 15.7874,
     "lng": 38.2856
   },
   "Japan": {
+    "code": "JPN",
     "lat": 36.1425,
     "lng": 138.4422
   },
   "Paraguay": {
+    "code": "PRY",
     "lat": -21.6745,
     "lng": -60.1464
   },
   "Yemen": {
+    "code": "YEM",
     "lat": 15.3282,
     "lng": 45.8744
   },
   "Saudi-Arabien": {
+    "code": "SAU",
     "lat": 23.8069,
     "lng": 44.6996
   },
   "Cypern": {
+    "code": "CYP",
     "lat": 34.9133,
     "lng": 33.0842
   },
   "Marokko": {
+    "code": "MAR",
     "lat": 31.6507,
     "lng": -7.1873
   },
   "Egypten": {
+    "code": "EGY",
     "lat": 26.1862,
     "lng": 29.4458
   },
   "Libyen": {
+    "code": "LBY",
     "lat": 26.6389,
     "lng": 18.011
   },
   "Etiopien": {
+    "code": "ETH",
     "lat": 8.0328,
     "lng": 39.0886
   },
   "Djibouti": {
+    "code": "DJI",
     "lat": 11.9763,
     "lng": 42.4988
   },
   "Uganda": {
+    "code": "UGA",
     "lat": 1.9726,
     "lng": 32.9486
   },
   "Rwanda": {
+    "code": "RWA",
     "lat": -1.8972,
     "lng": 30.1039
   },
   "Bosnien-Hercegovina": {
+    "code": "BIH",
     "lat": 44.0911,
     "lng": 18.0684
   },
   "Sarajevo": {
+    "code": "BIH",
     "lat": 44.0911,
     "lng": 18.0684
   },
   "Nordmakedonien": {
+    "code": "MKD",
     "lat": 41.5582,
     "lng": 21.5558
   },
   "Skopje": {
+    "code": "MKD",
     "lat": 41.5582,
     "lng": 21.5558
   },
   "Serbien": {
+    "code": "SRB",
     "lat": 44.1899,
     "lng": 20.788
   },
   "Beograd": {
+    "code": "SRB",
     "lat": 44.1899,
     "lng": 20.788
   },
   "Montenegro": {
+    "code": "MNE",
     "lat": 42.8031,
     "lng": 19.1437
   },
   "Podgorica": {
+    "code": "MNE",
     "lat": 42.8031,
     "lng": 19.1437
   },
   "Trinidad og Tobago": {
+    "code": "TTO",
     "lat": 10.4283,
     "lng": -61.3305
   }

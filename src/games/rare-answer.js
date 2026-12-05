@@ -207,6 +207,7 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
       if (changedRound || entering) {
         pending = undefined;
         focusTarget = undefined;
+        globe?.clearAnswer();
         label.textContent = next.answer_kind === 'capital' ? 'Skriv en hovedstad' : 'Skriv et land';
         names = next.answer_kind === 'capital' ? answerNames.capitals : answerNames.countries;
         suggestions.hidden = true;

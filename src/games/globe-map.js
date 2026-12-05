@@ -115,7 +115,13 @@ export function createGlobeMap(container, countries, onGuess) {
   return {
     placeAtCenter,
     focusAnswer(target) {
+      globe.polygonCapColor((country) =>
+        country.id === target.code || (target.code === 'DNK' && country.id === 'GRL')
+          ? '#f2ca74' : countryColor(country));
       globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, 900);
+    },
+    clearAnswer() {
+      globe.polygonCapColor(countryColor);
     },
     focusRoute(start, destination) {
       const from = [start.lng, start.lat];
