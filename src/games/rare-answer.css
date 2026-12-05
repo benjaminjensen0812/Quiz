@@ -102,3 +102,9 @@
 
 .top10-list { display: grid; gap: .35rem; padding-left: 2rem; margin-top: 1rem; }
 .top10-entry { padding: .45rem .7rem; background: rgba(255,255,255,.04); border-radius: .35rem; min-height: 2.2rem; }
+.top10-sound { margin: 0 0 .75rem; }
+.top10-entry { transition: background-color .15s, box-shadow .15s; }
+.top10-entry.is-scanning { background: #665928; box-shadow: inset 0 0 0 2px #e6c561; }
+.top10-entry.is-correct { background: #285d43; box-shadow: inset 0 0 0 2px #8bd1a2; }
+.top10-entry.is-wrong { background: #6d3335; box-shadow: inset 0 0 0 2px #ef9191; }
+@media (prefers-reduced-motion: reduce) { .top10-entry { transition: none; } }
