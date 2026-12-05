@@ -1,5 +1,6 @@
 import { partyError, partyRpc } from '../supabase.js';
 import './rare-answer.css';
+import answerNames from '../data/answer-names.json';
 
 const colors = ['#7cbbe4', '#ef917b'];
 
@@ -23,7 +24,7 @@ function mountRoute(slot, { roomId, playerId, refresh, gameHeader }) {
       <div class="card rare-panel"><div class="rare-heading"></div>
         <p>Forbind landene via landegrænser med færrest mulige mellemstop.</p>
         <p class="route-turn" role="status"></p>
-        <form class="rare-form"><label for="route-answer">Næste land</label><div class="rare-input-row"><input id="route-answer" maxlength="64" autocomplete="off" required><button class="button button-primary">Indsend</button></div><p class="route-feedback" role="status"></p></form>
+        <form class="rare-form"><label for="route-answer">Næste land</label><div class="rare-input-row"><input id="route-answer" maxlength="64" autocomplete="off" list="route-suggestions" required><datalist id="route-suggestions"></datalist><button class="button button-primary">Indsend</button></div><p class="route-feedback" role="status"></p></form>
         <h3>Ruten</h3><ol class="route-list"></ol><p class="route-result"></p>
       </div>
     </div>`;
@@ -33,6 +34,11 @@ function mountRoute(slot, { roomId, playerId, refresh, gameHeader }) {
   const turn = slot.querySelector('.route-turn');
   const form = slot.querySelector('form');
   const input = slot.querySelector('input');
+  slot.querySelector('#route-suggestions').replaceChildren(...answerNames.countries.map((name) => {
+    const option = document.createElement('option');
+    option.value = name;
+    return option;
+  }));
   const button = form.querySelector('button');
   const feedback = slot.querySelector('.route-feedback');
   const list = slot.querySelector('.route-list');

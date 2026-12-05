@@ -69,3 +69,7 @@ Syv Rare Answer-spørgsmål om befolkning, samlet areal og befolkningstæthed br
 Middelhavsspørgsmålet følger FN’s liste over kyststater og omfatter Storbritannien via Gibraltar og Palæstina. Spørgsmålet om Oceanien følger FN’s M49-region og omfatter selvstændige stater. Kør `20261205090000_rare_oceania_mediterranean.sql` for at tilføje dem. [FN om Middelhavets kyststater](https://www.un.org/depts/los/LEGISLATIONANDTREATIES/mediterranean_sea.htm) · [FN M49](https://unstats.un.org/unsd/methodology/m49/overview/)
 
 Valg af singleplayer-typer og spring over kræver `20261205100000_solo_formats_and_skip.sql` i Supabase SQL Editor efter de tidligere migrationer.
+
+Små stavefejl i land- og hovedstadssvar kan rettes i Rare Answer og Korteste rute. Eksakte svar har forrang. Ved mindst fem normaliserede tegn accepteres én tilføjelse, udeladelse eller udskiftning, når kun ét land eller én hovedstad passer. Kør `20261205110000_answer_spelling.sql` i Supabase SQL Editor efter de tidligere migrationer.
+
+De 30 ønskede Rare Answer-spørgsmål tilføjes eller opdateres af `20261205120000_requested_rare_geography.sql`. De bruger de angivne pointkategorier som udgangspunkt. Efter 30 registrerede svar på et spørgsmål bruges den eksisterende historikbaserede rangordning til senere runder. Kosovo har koden XKX og Wales den lokale kode WLS. Spørgsmålene trækkes i både singleplayer og party.

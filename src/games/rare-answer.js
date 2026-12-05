@@ -1,5 +1,7 @@
 import { partyError, partyRpc } from '../supabase.js';
 import './rare-answer.css';
+import answerNames from '../data/answer-names.json';
+import answerTargets from '../data/answer-targets.json';
 
 const tiers = {
   10: ['Almen viden', 'common'],
@@ -42,7 +44,8 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
         <label for="rare-country">Skriv et land</label>
         <div class="rare-input-row">
           <input id="rare-country" name="answer" type="text" maxlength="64" required
-            spellcheck="false" autocomplete="off" aria-describedby="rare-status">
+            spellcheck="false" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="rare-suggestions" aria-describedby="rare-status">
+          <div class="answer-suggestions" id="rare-suggestions" role="listbox" hidden></div>
           <button class="button button-primary" type="submit">Indsend svar</button>
         </div>
         <p id="rare-status" role="status"></p>
@@ -65,6 +68,7 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
   const form = slot.querySelector('form');
   const input = slot.querySelector('input');
   const label = slot.querySelector('label');
+  const suggestions = slot.querySelector('#rare-suggestions');
   const button = form.querySelector('button');
   const status = slot.querySelector('#rare-status');
   const reveal = slot.querySelector('.rare-reveal');
@@ -73,6 +77,10 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
   const tierList = slot.querySelector('.rare-tier-list');
   let state;
   let pending;
+  let focusTarget;
+  let names = [];
+  let selectedIndex = 0;
+  let options = [];
   let globe;
   let globeLoadingPromise;
 
@@ -86,6 +94,7 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
       globe = module.createGlobeMap(globeSurface, countries, () => {});
       globeLoading.hidden = true;
       if (!state) globe.setVisible(false);
+      else if (focusTarget) globe.focusAnswer(focusTarget);
     }).catch(() => {
       globeLoading.textContent = 'Globussen kunne ikke indlæses.';
       globeLoadingPromise = undefined;
@@ -110,7 +119,43 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
     button.disabled = !editable || !input.value.trim();
   }
 
+  function showSuggestions() {
+    const value = input.value.trim().toLocaleLowerCase('da');
+    options = value ? names.filter((name) => name.toLocaleLowerCase('da').startsWith(value)).slice(0, 8) : [];
+    selectedIndex = 0;
+    suggestions.replaceChildren(...options.map((name, index) => {
+      const option = document.createElement('button');
+      option.type = 'button'; option.className = 'answer-suggestion';
+      option.setAttribute('role', 'option'); option.textContent = name;
+      option.setAttribute('aria-selected', String(index === selectedIndex));
+      option.addEventListener('click', () => choose(index));
+      return option;
+    }));
+    suggestions.hidden = options.length === 0;
+    input.setAttribute('aria-expanded', String(options.length > 0));
+  }
+  function choose(index) {
+    input.value = options[index];
+    suggestions.hidden = true;
+    input.setAttribute('aria-expanded', 'false');
+    tick();
+    form.requestSubmit();
+  }
+  input.addEventListener('keydown', (event) => {
+    if (suggestions.hidden) return;
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      selectedIndex = (selectedIndex + (event.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length;
+      [...suggestions.children].forEach((option, index) => option.setAttribute('aria-selected', String(index === selectedIndex)));
+    } else if (event.key === 'Enter' || event.key === 'Tab') {
+      event.preventDefault(); choose(selectedIndex);
+    } else if (event.key === 'Escape') {
+      suggestions.hidden = true; input.setAttribute('aria-expanded', 'false');
+    }
+  });
+
   form.addEventListener('input', () => {
+    showSuggestions();
     if (status.dataset.error === 'true') feedback();
     tick();
   });
@@ -132,6 +177,8 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
       if (reply.valid) {
         input.value = reply.answer;
         feedback('Gyldigt svar. Dit svar er låst.');
+        focusTarget = answerTargets[reply.answer];
+        if (focusTarget) globe?.focusAnswer(focusTarget);
       } else {
         pending = undefined;
         wrongAnswer();
@@ -159,7 +206,11 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
       const player = viewer();
       if (changedRound || entering) {
         pending = undefined;
+        focusTarget = undefined;
         label.textContent = next.answer_kind === 'capital' ? 'Skriv en hovedstad' : 'Skriv et land';
+        names = next.answer_kind === 'capital' ? answerNames.capitals : answerNames.countries;
+        suggestions.hidden = true;
+        input.setAttribute('aria-expanded', 'false');
         input.value = player?.answer ?? '';
         if (player?.valid === false) wrongAnswer();
         else feedback();

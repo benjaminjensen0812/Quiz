@@ -114,6 +114,9 @@ export function createGlobeMap(container, countries, onGuess) {
 
   return {
     placeAtCenter,
+    focusAnswer(target) {
+      globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, 900);
+    },
     focusRoute(start, destination) {
       const from = [start.lng, start.lat];
       const to = [destination.lng, destination.lat];
