@@ -1,0 +1,19 @@
+.connections { max-width: 52rem; margin: 0 auto; }
+.connections .globe-game-header { margin-bottom: 1rem; }
+.connections-intro { color: var(--muted); line-height: 1.5; }
+.connections-turn { min-height: 1.5rem; margin: 1rem 0; color: var(--accent); font-weight: 650; }
+.connections-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .5rem; }
+.connections-card { min-width: 0; min-height: 5rem; padding: .65rem; border: 1px solid #485658; border-radius: .6rem; background: #283334; color: var(--text); font: inherit; font-weight: 650; overflow-wrap: anywhere; cursor: pointer; }
+.connections-card:not(:disabled):hover { background: #344943; }
+.connections-card[aria-pressed="true"] { background: #a4d3bf; color: #14251e; border-color: #bce7d4; }
+.connections-card:disabled { opacity: .8; }
+.connections-solved { display: grid; gap: .5rem; margin-bottom: .5rem; }
+.connections-group { padding: .8rem 1rem; background: #294a3d; border: 1px solid #507361; border-radius: .6rem; text-align: center; }
+.connections-group.is-unfound { background: #293036; border-color: #465156; }
+.connections-group h3 { margin: 0; font-size: 1rem; }
+.connections-group p { margin: .25rem 0; overflow-wrap: anywhere; }
+.connections-group span,.connections-hint { color: var(--muted); font-size: .85rem; }
+.connections-feedback { min-height: 1.5rem; margin: .8rem 0; color: var(--accent); }
+.connections-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.connections-hint { margin-top: .6rem; }
+@media (max-width: 32rem) { .connections-grid { gap: .3rem; } .connections-card { min-height: 4.5rem; padding: .3rem; font-size: .8rem; } }

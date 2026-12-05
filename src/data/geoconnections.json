@@ -1,0 +1,1130 @@
+{
+  "groups": [
+    {
+      "id": "01",
+      "category": "Flaget har kun rødt og hvidt",
+      "countries": [
+        {
+          "code": "DNK",
+          "name": "Danmark"
+        },
+        {
+          "code": "POL",
+          "name": "Polen"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "category": "Flaget har kun blåt og hvidt",
+      "countries": [
+        {
+          "code": "FIN",
+          "name": "Finland"
+        },
+        {
+          "code": "GRC",
+          "name": "Grækenland"
+        },
+        {
+          "code": "ISR",
+          "name": "Israel"
+        },
+        {
+          "code": "SOM",
+          "name": "Somalia"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "category": "Flaget består af tre lige høje, vandrette striber uden symboler",
+      "countries": [
+        {
+          "code": "AUT",
+          "name": "Østrig"
+        },
+        {
+          "code": "EST",
+          "name": "Estland"
+        },
+        {
+          "code": "NLD",
+          "name": "Nederlandene"
+        },
+        {
+          "code": "HUN",
+          "name": "Ungarn"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "category": "Flaget har et nordisk kors",
+      "countries": [
+        {
+          "code": "DNK",
+          "name": "Danmark"
+        },
+        {
+          "code": "SWE",
+          "name": "Sverige"
+        },
+        {
+          "code": "NOR",
+          "name": "Norge"
+        },
+        {
+          "code": "FIN",
+          "name": "Finland"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "category": "Flaget har både en halvmåne og en stjerne",
+      "countries": [
+        {
+          "code": "DZA",
+          "name": "Algeriet"
+        },
+        {
+          "code": "MYS",
+          "name": "Malaysia"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan"
+        },
+        {
+          "code": "TUN",
+          "name": "Tunesien"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "category": "Det britiske flag ses i øverste venstre hjørne af nationalflaget",
+      "countries": [
+        {
+          "code": "AUS",
+          "name": "Australien"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand"
+        },
+        {
+          "code": "FJI",
+          "name": "Fiji"
+        },
+        {
+          "code": "TUV",
+          "name": "Tuvalu"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "category": "Flaget har mindst én rød, femtakket stjerne",
+      "countries": [
+        {
+          "code": "PRK",
+          "name": "Nordkorea"
+        },
+        {
+          "code": "DJI",
+          "name": "Djibouti"
+        },
+        {
+          "code": "ZWE",
+          "name": "Zimbabwe"
+        },
+        {
+          "code": "SYR",
+          "name": "Syrien"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "category": "Flaget har tre lodrette felter i tre forskellige farver uden symboler",
+      "countries": [
+        {
+          "code": "FRA",
+          "name": "Frankrig"
+        },
+        {
+          "code": "ITA",
+          "name": "Italien"
+        },
+        {
+          "code": "IRL",
+          "name": "Irland"
+        },
+        {
+          "code": "BEL",
+          "name": "Belgien"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "category": "Flaget viser en fugl",
+      "countries": [
+        {
+          "code": "MEX",
+          "name": "Mexico"
+        },
+        {
+          "code": "UGA",
+          "name": "Uganda"
+        },
+        {
+          "code": "KAZ",
+          "name": "Kasakhstan"
+        },
+        {
+          "code": "PNG",
+          "name": "Papua Ny Guinea"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "category": "Flaget viser en plante eller del af en plante",
+      "countries": [
+        {
+          "code": "LBN",
+          "name": "Libanon"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico"
+        },
+        {
+          "code": "LKA",
+          "name": "Sri Lanka"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "category": "Flaget har kun rødt og gult",
+      "countries": [
+        {
+          "code": "CHN",
+          "name": "Kina"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam"
+        },
+        {
+          "code": "MKD",
+          "name": "Nordmakedonien"
+        },
+        {
+          "code": "KGZ",
+          "name": "Kirgisistan"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "category": "Flaget viser en sol",
+      "countries": [
+        {
+          "code": "ARG",
+          "name": "Argentina"
+        },
+        {
+          "code": "URY",
+          "name": "Uruguay"
+        },
+        {
+          "code": "NAM",
+          "name": "Namibia"
+        },
+        {
+          "code": "RWA",
+          "name": "Rwanda"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "category": "Spansk er hovedsprog",
+      "countries": [
+        {
+          "code": "ESP",
+          "name": "Spanien"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "category": "Portugisisk er et officielt sprog",
+      "countries": [
+        {
+          "code": "PRT",
+          "name": "Portugal"
+        },
+        {
+          "code": "BRA",
+          "name": "Brasilien"
+        },
+        {
+          "code": "AGO",
+          "name": "Angola"
+        },
+        {
+          "code": "MOZ",
+          "name": "Mozambique"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "category": "Fransk er et officielt sprog",
+      "countries": [
+        {
+          "code": "FRA",
+          "name": "Frankrig"
+        },
+        {
+          "code": "BEL",
+          "name": "Belgien"
+        },
+        {
+          "code": "CHE",
+          "name": "Schweiz"
+        },
+        {
+          "code": "CAN",
+          "name": "Canada"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "category": "Engelsk er et officielt sprog eller hovedsprog i landets myndigheder",
+      "countries": [
+        {
+          "code": "IRL",
+          "name": "Irland"
+        },
+        {
+          "code": "MLT",
+          "name": "Malta"
+        },
+        {
+          "code": "JAM",
+          "name": "Jamaica"
+        },
+        {
+          "code": "GHA",
+          "name": "Ghana"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "category": "Arabisk er et officielt sprog",
+      "countries": [
+        {
+          "code": "MAR",
+          "name": "Marokko"
+        },
+        {
+          "code": "TUN",
+          "name": "Tunesien"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan"
+        },
+        {
+          "code": "OMN",
+          "name": "Oman"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "category": "Tysk er et officielt sprog",
+      "countries": [
+        {
+          "code": "DEU",
+          "name": "Tyskland"
+        },
+        {
+          "code": "AUT",
+          "name": "Østrig"
+        },
+        {
+          "code": "CHE",
+          "name": "Schweiz"
+        },
+        {
+          "code": "LIE",
+          "name": "Liechtenstein"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "category": "Swahili er et officielt sprog",
+      "countries": [
+        {
+          "code": "KEN",
+          "name": "Kenya"
+        },
+        {
+          "code": "TZA",
+          "name": "Tanzania"
+        },
+        {
+          "code": "UGA",
+          "name": "Uganda"
+        },
+        {
+          "code": "RWA",
+          "name": "Rwanda"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "category": "Har præcis ét naboland over land",
+      "countries": [
+        {
+          "code": "PRT",
+          "name": "Portugal"
+        },
+        {
+          "code": "QAT",
+          "name": "Qatar"
+        },
+        {
+          "code": "HTI",
+          "name": "Haiti"
+        },
+        {
+          "code": "KOR",
+          "name": "Sydkorea"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "category": "Deler en landegrænse med Østrig",
+      "countries": [
+        {
+          "code": "DEU",
+          "name": "Tyskland"
+        },
+        {
+          "code": "ITA",
+          "name": "Italien"
+        },
+        {
+          "code": "CHE",
+          "name": "Schweiz"
+        },
+        {
+          "code": "HUN",
+          "name": "Ungarn"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "category": "Deler en landegrænse med Kina",
+      "countries": [
+        {
+          "code": "LAO",
+          "name": "Laos"
+        },
+        {
+          "code": "MNG",
+          "name": "Mongoliet"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam"
+        },
+        {
+          "code": "NPL",
+          "name": "Nepal"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "category": "Deler en landegrænse med Brasilien",
+      "countries": [
+        {
+          "code": "PER",
+          "name": "Peru"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia"
+        },
+        {
+          "code": "BOL",
+          "name": "Bolivia"
+        },
+        {
+          "code": "PRY",
+          "name": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "category": "Deler en landegrænse med Tyskland",
+      "countries": [
+        {
+          "code": "NLD",
+          "name": "Nederlandene"
+        },
+        {
+          "code": "BEL",
+          "name": "Belgien"
+        },
+        {
+          "code": "CZE",
+          "name": "Tjekkiet"
+        },
+        {
+          "code": "POL",
+          "name": "Polen"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "category": "Deler en landegrænse med Rusland",
+      "countries": [
+        {
+          "code": "NOR",
+          "name": "Norge"
+        },
+        {
+          "code": "FIN",
+          "name": "Finland"
+        },
+        {
+          "code": "EST",
+          "name": "Estland"
+        },
+        {
+          "code": "LVA",
+          "name": "Letland"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "category": "Deler en landegrænse med Sydafrika",
+      "countries": [
+        {
+          "code": "BWA",
+          "name": "Botswana"
+        },
+        {
+          "code": "NAM",
+          "name": "Namibia"
+        },
+        {
+          "code": "LSO",
+          "name": "Lesotho"
+        },
+        {
+          "code": "SWZ",
+          "name": "Eswatini"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "category": "Deler en landegrænse med Afghanistan",
+      "countries": [
+        {
+          "code": "CHN",
+          "name": "Kina"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran"
+        },
+        {
+          "code": "TKM",
+          "name": "Turkmenistan"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "category": "Deler en landegrænse med Polen",
+      "countries": [
+        {
+          "code": "DEU",
+          "name": "Tyskland"
+        },
+        {
+          "code": "LTU",
+          "name": "Litauen"
+        },
+        {
+          "code": "CZE",
+          "name": "Tjekkiet"
+        },
+        {
+          "code": "SVK",
+          "name": "Slovakiet"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "category": "Deler en landegrænse med Tyrkiet",
+      "countries": [
+        {
+          "code": "GRC",
+          "name": "Grækenland"
+        },
+        {
+          "code": "BGR",
+          "name": "Bulgarien"
+        },
+        {
+          "code": "GEO",
+          "name": "Georgien"
+        },
+        {
+          "code": "ARM",
+          "name": "Armenien"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "category": "Deler en landegrænse med DR Congo",
+      "countries": [
+        {
+          "code": "AGO",
+          "name": "Angola"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia"
+        },
+        {
+          "code": "RWA",
+          "name": "Rwanda"
+        },
+        {
+          "code": "UGA",
+          "name": "Uganda"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "category": "Har kyst ved Sortehavet",
+      "countries": [
+        {
+          "code": "BGR",
+          "name": "Bulgarien"
+        },
+        {
+          "code": "ROU",
+          "name": "Rumænien"
+        },
+        {
+          "code": "TUR",
+          "name": "Tyrkiet"
+        },
+        {
+          "code": "GEO",
+          "name": "Georgien"
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "category": "Har kyst ved Østersøen eller en af dens bugter",
+      "countries": [
+        {
+          "code": "SWE",
+          "name": "Sverige"
+        },
+        {
+          "code": "FIN",
+          "name": "Finland"
+        },
+        {
+          "code": "EST",
+          "name": "Estland"
+        },
+        {
+          "code": "LVA",
+          "name": "Letland"
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "category": "Har kyst ved Middelhavet eller et af dets delhave",
+      "countries": [
+        {
+          "code": "DZA",
+          "name": "Algeriet"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypten"
+        },
+        {
+          "code": "ITA",
+          "name": "Italien"
+        },
+        {
+          "code": "GRC",
+          "name": "Grækenland"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "category": "Har kyst ved Rødehavet",
+      "countries": [
+        {
+          "code": "EGY",
+          "name": "Egypten"
+        },
+        {
+          "code": "SDN",
+          "name": "Sudan"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi-Arabien"
+        },
+        {
+          "code": "ERI",
+          "name": "Eritrea"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "category": "Har kyst ved Den Persiske Golf",
+      "countries": [
+        {
+          "code": "KWT",
+          "name": "Kuwait"
+        },
+        {
+          "code": "BHR",
+          "name": "Bahrain"
+        },
+        {
+          "code": "QAT",
+          "name": "Qatar"
+        },
+        {
+          "code": "ARE",
+          "name": "De Forenede Arabiske Emirater"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "category": "Har kyst ved Det Caribiske Hav",
+      "countries": [
+        {
+          "code": "JAM",
+          "name": "Jamaica"
+        },
+        {
+          "code": "CUB",
+          "name": "Cuba"
+        },
+        {
+          "code": "HTI",
+          "name": "Haiti"
+        },
+        {
+          "code": "DOM",
+          "name": "Den Dominikanske Republik"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "category": "Har kyst ved Det Sydkinesiske Hav",
+      "countries": [
+        {
+          "code": "VNM",
+          "name": "Vietnam"
+        },
+        {
+          "code": "PHL",
+          "name": "Filippinerne"
+        },
+        {
+          "code": "MYS",
+          "name": "Malaysia"
+        },
+        {
+          "code": "BRN",
+          "name": "Brunei"
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "category": "Er en østat i Stillehavet i Oceanien",
+      "countries": [
+        {
+          "code": "KIR",
+          "name": "Kiribati"
+        },
+        {
+          "code": "TON",
+          "name": "Tonga"
+        },
+        {
+          "code": "WSM",
+          "name": "Samoa"
+        },
+        {
+          "code": "TUV",
+          "name": "Tuvalu"
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "category": "Er en østat i Det Indiske Ocean",
+      "countries": [
+        {
+          "code": "MDG",
+          "name": "Madagaskar"
+        },
+        {
+          "code": "MUS",
+          "name": "Mauritius"
+        },
+        {
+          "code": "SYC",
+          "name": "Seychellerne"
+        },
+        {
+          "code": "MDV",
+          "name": "Maldiverne"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "category": "Har kyst ved Adriaterhavet",
+      "countries": [
+        {
+          "code": "ITA",
+          "name": "Italien"
+        },
+        {
+          "code": "HRV",
+          "name": "Kroatien"
+        },
+        {
+          "code": "MNE",
+          "name": "Montenegro"
+        },
+        {
+          "code": "ALB",
+          "name": "Albanien"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "category": "Har kyst ved Det Kaspiske Hav",
+      "countries": [
+        {
+          "code": "RUS",
+          "name": "Rusland"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran"
+        },
+        {
+          "code": "KAZ",
+          "name": "Kasakhstan"
+        },
+        {
+          "code": "TKM",
+          "name": "Turkmenistan"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "category": "Har søbred ved Tanganyikasøen",
+      "countries": [
+        {
+          "code": "BDI",
+          "name": "Burundi"
+        },
+        {
+          "code": "COD",
+          "name": "DR Congo"
+        },
+        {
+          "code": "TZA",
+          "name": "Tanzania"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia"
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "category": "Ækvator går gennem landets landjord",
+      "countries": [
+        {
+          "code": "ECU",
+          "name": "Ecuador"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia"
+        },
+        {
+          "code": "BRA",
+          "name": "Brasilien"
+        },
+        {
+          "code": "GAB",
+          "name": "Gabon"
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "category": "Den sydlige vendekreds går gennem landets landjord",
+      "countries": [
+        {
+          "code": "CHL",
+          "name": "Chile"
+        },
+        {
+          "code": "ARG",
+          "name": "Argentina"
+        },
+        {
+          "code": "BWA",
+          "name": "Botswana"
+        },
+        {
+          "code": "AUS",
+          "name": "Australien"
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "category": "Andesbjergene strækker sig ind i landet",
+      "countries": [
+        {
+          "code": "COL",
+          "name": "Colombia"
+        },
+        {
+          "code": "ECU",
+          "name": "Ecuador"
+        },
+        {
+          "code": "PER",
+          "name": "Peru"
+        },
+        {
+          "code": "BOL",
+          "name": "Bolivia"
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "category": "Er et afrikansk land uden kyst til havet",
+      "countries": [
+        {
+          "code": "NER",
+          "name": "Niger"
+        },
+        {
+          "code": "MLI",
+          "name": "Mali"
+        },
+        {
+          "code": "TCD",
+          "name": "Tchad"
+        },
+        {
+          "code": "BFA",
+          "name": "Burkina Faso"
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "category": "Er et europæisk land uden kyst til havet",
+      "countries": [
+        {
+          "code": "AUT",
+          "name": "Østrig"
+        },
+        {
+          "code": "CHE",
+          "name": "Schweiz"
+        },
+        {
+          "code": "CZE",
+          "name": "Tjekkiet"
+        },
+        {
+          "code": "SVK",
+          "name": "Slovakiet"
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "category": "Donau løber gennem landets hovedstad",
+      "countries": [
+        {
+          "code": "AUT",
+          "name": "Østrig"
+        },
+        {
+          "code": "SVK",
+          "name": "Slovakiet"
+        },
+        {
+          "code": "HUN",
+          "name": "Ungarn"
+        },
+        {
+          "code": "SRB",
+          "name": "Serbien"
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "category": "Den nordlige vendekreds går gennem landets landjord",
+      "countries": [
+        {
+          "code": "MEX",
+          "name": "Mexico"
+        },
+        {
+          "code": "EGY",
+          "name": "Egypten"
+        },
+        {
+          "code": "OMN",
+          "name": "Oman"
+        },
+        {
+          "code": "IND",
+          "name": "Indien"
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "category": "Bruger euro og har kyst ved Middelhavet eller et af dets delhave",
+      "countries": [
+        {
+          "code": "ESP",
+          "name": "Spanien"
+        },
+        {
+          "code": "FRA",
+          "name": "Frankrig"
+        },
+        {
+          "code": "ITA",
+          "name": "Italien"
+        },
+        {
+          "code": "GRC",
+          "name": "Grækenland"
+        }
+      ]
+    }
+  ],
+  "boards": [
+    [
+      "01",
+      "13",
+      "34",
+      "46"
+    ],
+    [
+      "02",
+      "14",
+      "35",
+      "45"
+    ],
+    [
+      "06",
+      "18",
+      "31",
+      "39"
+    ],
+    [
+      "12",
+      "27",
+      "33",
+      "42"
+    ]
+  ]
+}

@@ -32,6 +32,8 @@ const messages = {
   globe_country_required: 'Markér et land på globussen først.',
   globe_country_changed: 'Dit gemte land har ændret sig. Tjek det, og prøv igen.',
   geography_host_required: 'Det er værten, der kan starte geografiquizzen.',
+  geoconnections_invalid_selection: 'Vælg fire forskellige lande på brættet.',
+  geoconnections_cannot_give_up: 'Du kan give op, når en anden spiller har givet op først.',
   geography_unknown_format: 'Denne spiltype kræver en nyere version af Quiz.',
   rare_answer_length: 'Skriv et svar på 1–64 tegn.',
   rare_round_closed: 'Runden er slut. Du kan svare igen i næste runde.',

@@ -3,9 +3,10 @@ import { globeRound } from './globe-game.js';
 import { rareRound } from './rare-answer.js';
 import { routeRound } from './shortest-route.js';
 import { top10Round } from './top10.js';
+import { connectionsRound } from './geoconnections.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, solo = false }) {
   const isHost = playerId === hostId;
@@ -13,7 +14,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     <section class="card globe-lobby" aria-labelledby="geography-lobby-title">
       <div>
         <h2 id="geography-lobby-title">Geografiquiz</h2>
-        <p>Fire geografispil · Alle starter med fem liv.</p>
+        <p>Geografispil · Alle starter med fem liv.</p>
         <p id="geography-lobby-status" role="status">Indlæser spillet …</p>
         <p id="geography-setup" role="status" hidden>Kør migrationen til Rare Answer for at spille med begge typer.</p>
       </div>
@@ -147,9 +148,9 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     if (changed) {
       const guessing = next.phase === 'guessing';
       setText(roundText, `Runde ${next.round} · ${format.title}`);
-      clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route' || (solo && next.type === 'top10');
-      clockValue.hidden = next.type === 'shortest-route' || (solo && next.type === 'top10');
-      clockProgress.hidden = next.type === 'shortest-route' || (solo && next.type === 'top10');
+      clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
+      clockValue.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
+      clockProgress.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
       setText(question, format.prompt(next, guessing));
       nextRound.hidden = next.phase !== 'results' || !isHost;
       soloSkip.hidden = !solo || next.phase !== 'guessing';
@@ -351,7 +352,7 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
 
   const lives = document.createElement('span');
   lives.className = 'globe-player-lives';
-  lives.setAttribute('aria-label', `${player.lives} af 5 liv${player.lost_life ? ', mistede ét liv' : ''}`);
+  lives.setAttribute('aria-label', `${player.lives} af 5 liv${player.lost_life ? `, mistede ${player.lost_lives ?? 1} liv` : ''}`);
   for (let position = 0; position < 5; position += 1) {
     const heart = document.createElement('span');
     heart.className = position < player.lives ? 'heart' : 'heart heart-lost';
@@ -365,6 +366,15 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
 }
 
 function resultText(state, format) {
+  if (state.type === 'geoconnections') {
+    const winner = state.players.find(player => player.id === state.winner_id);
+    const max = Math.max(...state.players.map(player => player.score));
+    const roundWinners = state.players.filter(player => player.score === max);
+    const allGaveUp = state.players.filter(player => player.lives > 0 || player.lost_life).every(player => player.gave_up);
+    const round = allGaveUp ? 'Alle gav op. Ingen mistede liv.' : roundWinners.length > 1 ? 'Delt førsteplads.' : `${roundWinners[0].name} vandt runden.`;
+    return winner ? `${winner.name} vinder spillet! ${round}` : round;
+  }
+
   const loser = state.players.find((player) => player.lost_life);
   const win = state.players.find((player) => player.id === state.winner_id);
   const penalty = loser ? format.penalty(loser) : ['shortest-route', 'top10'].includes(state.type) ? 'Runden er slut. Ingen mistede et liv.' : 'Delt sidsteplads. Ingen mistede et liv.';

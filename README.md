@@ -94,3 +94,9 @@ Landespillet åbnes fra Name alle og kører lokalt i browseren uden Supabase. Ve
 ### Name all capitals
 
 Hovedstadsspillet bruger samme verdensdele og kort som landespillet og kører lokalt uden Supabase. Svarene ligger i `src/data/name-all-capitals.json`: hovedstæder fra DataHubs landekodedatasæt, danske navne og aliaser fra projektets eksisterende hovedstadsspørgsmål samt enkelte præciseringer. Der er ét svar pr. land; alternative regeringssæder accepteres for lande med flere hovedstæder. Yaren bruges som Naurus administrative centrum. Palæstina vises med Østjerusalem, og Ramallah accepteres også.
+
+### Geoforbindelser
+
+Kør [Geoforbindelser-migrationen](supabase/migrations/20261205170000_geoconnections.sql) i Supabase SQL Editor efter de tidligere migrationer. Spørgsmålstypen kan vælges under singleplayer og indgår i party sammen med de andre geografispil. Party kan have to eller tre deltagere.
+
+De 50 grupper og fire startbrætter ligger i [geoconnections.json](src/data/geoconnections.json). De aktive data ligger også i Supabase-tabellerne `private.geoconnection_groups` og `private.geoconnection_boards`, som oprettes af migrationen. For at tilføje flere grupper eller brætter skal du tilføje dem i JSON-filen og lave en ny SQL-migration, der indsætter tilsvarende rækker. Et bræt skal bestå af fire grupper med 16 forskellige landekoder; kontrollér også, at ingen andre lande på brættet opfylder hver gruppes kategori. Der udtrækkes kun blandt de brætter, der findes i databasen. Testene i [geoconnections.sql](supabase/tests/geoconnections.sql) kontrollerer blandt andet de fire startbrætter, turskifte og livsfradrag.
