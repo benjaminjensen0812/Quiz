@@ -194,3 +194,11 @@ p[data-error="true"] { color: var(--error); }
 .open-parties-list { padding: 0; list-style: none; }
 .open-parties-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--border); padding: .8rem 0; overflow-wrap: anywhere; }
 @media (max-width: 28rem) { .party-join button { width: 100%; } }
+
+.solo-setup { margin-top: 1.4rem; }
+.solo-setup h2 { margin-bottom: .8rem; }
+.solo-formats { display: grid; gap: .65rem; border: 0; padding: 0; margin: 0 0 1rem; }
+.solo-formats legend { color: var(--muted); margin-bottom: .6rem; }
+.solo-formats label { display: flex; align-items: center; gap: .55rem; }
+.solo-formats input { width: auto; accent-color: var(--accent); }
+#solo-start-status:empty { display: none; }

@@ -1,6 +1,6 @@
 # Quiz
 
-Vælg **Geografi → Opret party**. Gæster deltager med navn via invitationskode eller link. **Spil selv** starter et frit spil uden liv og fast antal runder. Vælg **Næste runde** efter resultatet, eller **Stop spil** for at vende tilbage.
+Vælg **Geografi → Opret party**. Gæster deltager med navn via invitationskode eller link. **Spil selv** lader dig vælge én eller flere spørgsmålstyper og starter et frit spil uden liv og fast antal runder. Brug **Spring spørgsmål over** for at gå videre uden at svare. Vælg **Næste runde** efter resultatet, eller **Stop spil** for at vende tilbage.
 
 Værten vælger **Start geografiquiz**, når mindst to er i rummet. Hver runde trækker tilfældigt mellem **Find landet**, **Rare Answer** og **Korteste rute**. Begge kan komme flere gange i træk. Spillerne får samme spørgsmål. Find landet og Rare Answer har op til 30 sekunder. Når alle aktive spillere har låst deres svar, går timeren på 0, og resultatet vises. Værten vælger Næste runde, når alle er klar til at fortsætte. Alle starter med fem liv, og den sidste spiller med liv vinder.
 
@@ -67,3 +67,5 @@ Korteste rute kræver migrationerne `20261205060000_route_graph.sql` og `2026120
 Syv Rare Answer-spørgsmål om befolkning, samlet areal og befolkningstæthed bruger Verdensbankens World Development Indicators for 2023, hentet 5. december 2026. Tætheden beregnes pr. km² landareal. Listen omfatter lande med tilgængelige 2023-værdier. Vatikanstaten og Taiwan mangler i de hentede serier. Den indledende sjældenhed bruger befolkningens størrelse som et groft udgangspunkt og justeres efter spillerhistorik. Kør `20261205080000_rare_world_bank.sql` for at tilføje spørgsmålene. [Befolkning](https://data.worldbank.org/indicator/SP.POP.TOTL) · [Areal](https://data.worldbank.org/indicator/AG.SRF.TOTL.K2) · [Befolkningstæthed](https://data.worldbank.org/indicator/EN.POP.DNST)
 
 Middelhavsspørgsmålet følger FN’s liste over kyststater og omfatter Storbritannien via Gibraltar og Palæstina. Spørgsmålet om Oceanien følger FN’s M49-region og omfatter selvstændige stater. Kør `20261205090000_rare_oceania_mediterranean.sql` for at tilføje dem. [FN om Middelhavets kyststater](https://www.un.org/depts/los/LEGISLATIONANDTREATIES/mediterranean_sea.htm) · [FN M49](https://unstats.un.org/unsd/methodology/m49/overview/)
+
+Valg af singleplayer-typer og spring over kræver `20261205100000_solo_formats_and_skip.sql` i Supabase SQL Editor efter de tidligere migrationer.

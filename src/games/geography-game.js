@@ -30,6 +30,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
           <span class="globe-clock-label">Tid tilbage</span>
           <span class="globe-clock-value"></span>
           <progress aria-label="Rundens nedtælling" max="30" value="30"></progress>
+          <button type="button" class="button button-outline" id="solo-skip" hidden>Spring spørgsmål over</button>
           <button type="button" class="button button-primary globe-next-round" hidden>Næste runde</button><span class="globe-wait-host" hidden>Venter på, at værten starter næste runde.</span>
         </div>
       </div>
@@ -61,6 +62,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   const clock = slot.querySelector('.globe-clock');
   const clockValue = slot.querySelector('.globe-clock-value');
   const nextRound = slot.querySelector('.globe-next-round');
+  const soloSkip = slot.querySelector('#solo-skip');
   const waitHost = slot.querySelector('.globe-wait-host');
   const clockProgress = slot.querySelector('progress');
   const playerList = slot.querySelector('.globe-players');
@@ -149,6 +151,8 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       clockProgress.hidden = next.type === 'shortest-route';
       setText(question, format.prompt(next, guessing));
       nextRound.hidden = next.phase !== 'results' || !isHost;
+      soloSkip.hidden = !solo || next.phase !== 'guessing';
+      soloSkip.disabled = false;
       waitHost.hidden = next.phase !== 'results' || isHost;
       nextRound.disabled = false;
       playerList.replaceChildren(...next.players.map((player, index) => playerRow(player, index, guessing, playerId, format, next, solo)));
@@ -244,6 +248,18 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
 
     if (state.phase === 'guessing' && seconds === 0 && !advancing && performance.now() >= nextAdvanceAttempt) advance();
   }
+
+  soloSkip.addEventListener('click', async () => {
+    if (!solo || state?.phase !== 'guessing' || soloSkip.disabled) return;
+    soloSkip.disabled = true;
+    try {
+      await partyRpc('skip_solo_round', { p_room_id: roomId, p_round: state.round });
+      await refresh();
+    } catch (error) {
+      setText(connection, partyError(error));
+      soloSkip.disabled = false;
+    }
+  });
 
   nextRound.addEventListener('click', async () => {
     if (!isHost || state?.phase !== 'results' || nextRound.disabled) return;

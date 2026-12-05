@@ -50,12 +50,31 @@ function showCategory() {
           <span class="card-action">Opret et rum <span aria-hidden="true">→</span></span>
         </a>
       </div>
-      <p id="solo-start-status" role="status"></p>
+      <section class="card solo-setup" id="solo-setup" hidden>
+        <h2>Vælg spørgsmålstyper</h2>
+        <form id="solo-setup-form">
+          <fieldset class="solo-formats">
+            <legend>Vælg én eller flere typer</legend>
+            <label><input type="checkbox" name="format" value="globe" checked> Find landet</label>
+            <label><input type="checkbox" name="format" value="rare-answer" checked> Rare Answer</label>
+            <label><input type="checkbox" name="format" value="shortest-route" checked> Korteste rute</label>
+          </fieldset>
+          <button type="submit" class="button button-primary">Start singleplayer</button>
+          <p id="solo-start-status" role="status"></p>
+        </form>
+      </section>
     </section>
   `;
 
   const soloLink = document.querySelector('#start-solo');
-  soloLink.addEventListener('click', startSolo);
+  soloLink.addEventListener('click', (event) => {
+    event.preventDefault();
+    const setup = content.querySelector('#solo-setup');
+    setup.hidden = false;
+    setup.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    setup.querySelector('input').focus({ preventScroll: true });
+  });
+  content.querySelector('#solo-setup-form').addEventListener('submit', startSolo);
 }
 
 async function showPartyPage() {
@@ -155,16 +174,23 @@ async function startSolo(event) {
     content.querySelector('#solo-start-status').textContent = setupMessage;
     return;
   }
-  const link = event.currentTarget;
-  if (link.dataset.pending) return;
-  link.dataset.pending = 'true';
+  const form = event.currentTarget;
+  if (form.dataset.pending) return;
+  const formats = [...form.querySelectorAll('input[name="format"]:checked')].map((input) => input.value);
+  if (!formats.length) {
+    content.querySelector('#solo-start-status').textContent = 'Vælg mindst én spørgsmålstype.';
+    return;
+  }
+  form.dataset.pending = 'true';
+  form.querySelector('button').disabled = true;
   try {
     await partySession({ create: true });
-    const id = await partyRpc('start_solo_geography', { p_room_id: crypto.randomUUID() });
+    const id = await partyRpc('start_solo_geography_selected', { p_room_id: crypto.randomUUID(), p_formats: formats });
     location.assign(`${category.path}?solo=${id}`);
   } catch (error) {
     content.querySelector('#solo-start-status').textContent = partyError(error);
-    delete link.dataset.pending;
+    delete form.dataset.pending;
+    form.querySelector('button').disabled = false;
   }
 }
 
