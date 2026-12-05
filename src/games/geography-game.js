@@ -2,9 +2,10 @@ import { partyError, partyRpc } from '../supabase.js';
 import { globeRound } from './globe-game.js';
 import { rareRound } from './rare-answer.js';
 import { routeRound } from './shortest-route.js';
+import { top10Round } from './top10.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, solo = false }) {
   const isHost = playerId === hostId;
@@ -146,9 +147,9 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     if (changed) {
       const guessing = next.phase === 'guessing';
       setText(roundText, `Runde ${next.round} · ${format.title}`);
-      clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route';
-      clockValue.hidden = next.type === 'shortest-route';
-      clockProgress.hidden = next.type === 'shortest-route';
+      clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route' || (solo && next.type === 'top10');
+      clockValue.hidden = next.type === 'shortest-route' || (solo && next.type === 'top10');
+      clockProgress.hidden = next.type === 'shortest-route' || (solo && next.type === 'top10');
       setText(question, format.prompt(next, guessing));
       nextRound.hidden = next.phase !== 'results' || !isHost;
       soloSkip.hidden = !solo || next.phase !== 'guessing';
@@ -366,6 +367,6 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
 function resultText(state, format) {
   const loser = state.players.find((player) => player.lost_life);
   const win = state.players.find((player) => player.id === state.winner_id);
-  const penalty = loser ? format.penalty(loser) : state.type === 'shortest-route' ? 'Runden er slut.' : 'Delt sidsteplads. Ingen mistede et liv.';
+  const penalty = loser ? format.penalty(loser) : ['shortest-route', 'top10'].includes(state.type) ? 'Runden er slut. Ingen mistede et liv.' : 'Delt sidsteplads. Ingen mistede et liv.';
   return win ? `${win.name} vinder! ${penalty}` : penalty;
 }

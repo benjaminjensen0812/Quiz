@@ -123,6 +123,15 @@ export function createGlobeMap(container, countries, onGuess) {
     clearAnswer() {
       globe.polygonCapColor(countryColor);
     },
+    focusTop10(target) {
+      globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, 900);
+    },
+    showTop10(entries) {
+      const colors = new Map(entries.map(entry => [entry.code, entry.color]));
+      if (colors.has('DNK')) colors.set('GRL', colors.get('DNK'));
+      if (colors.has('SSD')) colors.set('SDS', colors.get('SSD'));
+      globe.polygonCapColor(country => colors.get(country.id) ?? countryColor(country));
+    },
     focusRoute(start, destination) {
       const from = [start.lng, start.lat];
       const to = [destination.lng, destination.lat];

@@ -58,6 +58,7 @@ function showCategory() {
             <label><input type="checkbox" name="format" value="globe" checked> Find landet</label>
             <label><input type="checkbox" name="format" value="rare-answer" checked> Rare Answer</label>
             <label><input type="checkbox" name="format" value="shortest-route" checked> Korteste rute</label>
+            <label><input type="checkbox" name="format" value="top10" checked> Geografi Top 10</label>
           </fieldset>
           <button type="submit" class="button button-primary">Start singleplayer</button>
           <p id="solo-start-status" role="status"></p>

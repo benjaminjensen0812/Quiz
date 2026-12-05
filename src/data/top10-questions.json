@@ -1,0 +1,154 @@
+[
+  {
+    "id": "gladeste-lande-2026",
+    "question": "Nævn de ti lande, der ligger højest i World Happiness Report 2026.",
+    "source": "World Happiness Report 2026, figur 2.1",
+    "source_url": "https://files.worldhappiness.report/WHR26.pdf",
+    "data_period": "2023–2025",
+    "answers": [
+      "FIN",
+      "ISL",
+      "DNK",
+      "CRI",
+      "SWE",
+      "NOR",
+      "NLD",
+      "ISR",
+      "LUX",
+      "CHE"
+    ]
+  },
+  {
+    "id": "befolkning-verdensbanken-2023",
+    "question": "Nævn de ti lande med flest indbyggere ifølge Verdensbanken i 2023.",
+    "source": "Verdensbanken, SP.POP.TOTL, data hentet 5. december 2026",
+    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "data_period": "2023",
+    "answers": [
+      "IND",
+      "CHN",
+      "USA",
+      "IDN",
+      "PAK",
+      "NGA",
+      "BRA",
+      "BGD",
+      "RUS",
+      "MEX"
+    ]
+  },
+  {
+    "id": "bnp-ppp-hoej-2025",
+    "question": "Nævn de ti lande med højest BNP pr. indbygger, justeret for købekraft, i IMF’s opgørelse for 2025.",
+    "source": "IMF World Economic Outlook, oktober 2026, BNP pr. indbygger (PPP), data hentet 5. december 2026",
+    "source_url": "https://www.imf.org/external/datamapper/PPPPC@WEO",
+    "data_period": "2025",
+    "answers": [
+      "LIE",
+      "SGP",
+      "LUX",
+      "IRL",
+      "QAT",
+      "NOR",
+      "CHE",
+      "BRN",
+      "USA",
+      "DNK"
+    ]
+  },
+  {
+    "id": "bnp-ppp-lav-2025",
+    "question": "Nævn de ti lande med lavest BNP pr. indbygger, justeret for købekraft, i IMF’s opgørelse for 2025.",
+    "source": "IMF World Economic Outlook, oktober 2026, BNP pr. indbygger (PPP), data hentet 5. december 2026",
+    "source_url": "https://www.imf.org/external/datamapper/PPPPC@WEO",
+    "data_period": "2025",
+    "answers": [
+      "BDI",
+      "SSD",
+      "YEM",
+      "MOZ",
+      "MWI",
+      "SOM",
+      "LBR",
+      "COD",
+      "MDG",
+      "NER"
+    ]
+  },
+  {
+    "id": "registrerede-oeer-geonames-2026",
+    "question": "Nævn de ti lande med flest registrerede øer i GeoNames’ T.ISL-opgørelse.",
+    "source": "GeoNames, T.ISL island, hentet 5. december 2026. Antal registrerede stedobjekter pr. landekode, ikke en fuldstændig optælling af alle øer.",
+    "source_url": "https://www.geonames.org/statistics/T.ISL.html",
+    "data_period": "2026-12-05",
+    "answers": [
+      "FIN",
+      "CAN",
+      "USA",
+      "IDN",
+      "SWE",
+      "NOR",
+      "RUS",
+      "AUS",
+      "BRA",
+      "GBR"
+    ]
+  },
+  {
+    "id": "areal-stoerst",
+    "question": "Nævn de ti største lande målt på samlet areal (land og indre vand).",
+    "source": "Worldometer, samlet areal, hentet 5. december 2026",
+    "source_url": "https://www.worldometers.info/geography/largest-countries-in-the-world/",
+    "data_period": "2026-12-05",
+    "answers": [
+      "RUS",
+      "CAN",
+      "CHN",
+      "USA",
+      "BRA",
+      "AUS",
+      "IND",
+      "ARG",
+      "KAZ",
+      "DZA"
+    ]
+  },
+  {
+    "id": "areal-mindst",
+    "question": "Nævn de ti mindste lande målt på samlet areal (land og indre vand).",
+    "source": "Worldometer, samlet areal, hentet 5. december 2026",
+    "source_url": "https://www.worldometers.info/geography/largest-countries-in-the-world/",
+    "data_period": "2026-12-05",
+    "answers": [
+      "VAT",
+      "MCO",
+      "NRU",
+      "TUV",
+      "SMR",
+      "LIE",
+      "MHL",
+      "KNA",
+      "MDV",
+      "MLT"
+    ]
+  },
+  {
+    "id": "kystlinje",
+    "question": "Nævn de ti lande med længst registreret kystlinje i CIA World Factbook.",
+    "source": "CIA World Factbook, opgørelse 2025, landenes særskilte landekoder",
+    "source_url": "https://geographichistory.app/rankings/coastline/",
+    "data_period": "2026-12-05",
+    "answers": [
+      "CAN",
+      "IDN",
+      "RUS",
+      "PHL",
+      "JPN",
+      "AUS",
+      "NOR",
+      "USA",
+      "NZL",
+      "CHN"
+    ]
+  }
+]

@@ -73,3 +73,12 @@ Valg af singleplayer-typer og spring over kræver `20261205100000_solo_formats_a
 Små stavefejl i land- og hovedstadssvar kan rettes i Rare Answer og Korteste rute. Eksakte svar har forrang. Ved mindst fem normaliserede tegn accepteres én tilføjelse, udeladelse eller udskiftning, når kun ét land eller én hovedstad passer. Kør `20261205110000_answer_spelling.sql` i Supabase SQL Editor efter de tidligere migrationer.
 
 De 30 ønskede Rare Answer-spørgsmål tilføjes eller opdateres af `20261205120000_requested_rare_geography.sql`. De bruger de angivne pointkategorier som udgangspunkt. Efter 30 registrerede svar på et spørgsmål bruges den eksisterende historikbaserede rangordning til senere runder. Kosovo har koden XKX og Wales den lokale kode WLS. Spørgsmålene trækkes i både singleplayer og party.
+
+
+### Geografi Top 10
+
+Kør [Top 10-migrationen](supabase/migrations/20261205140000_geography_top10.sql) i Supabase SQL Editor efter alle tidligere migrationer. Singleplayer: vælg Geografi Top 10 under Spil selv. I party trækkes typen sammen med de øvrige typer. Værten starter næste runde.
+
+De otte lister, deres kilder, år og ISO-landekoder ligger i [top10-questions.json](src/data/top10-questions.json). Ø-listen tæller registrerede enkeltøer i GeoNames under hver landekode, ikke alle eksisterende øer. Kystlisten benytter landene i kildeopgørelsen uden at lægge særskilt registrerede territorier til. For at tilføje en liste til et eksisterende Supabase-projekt: tilføj et objekt i JSON-filen og en ny migration med et `insert` i `private.top10_questions` med samme id, spørgsmål, kilde, kilde-URL, periode og præcis ti landekoder i rækkefølge. Kør migrationen i SQL Editor.
+
+Databasetesten [top10.sql](supabase/tests/top10.sql) opretter midlertidige rum og ruller ændringerne tilbage.
