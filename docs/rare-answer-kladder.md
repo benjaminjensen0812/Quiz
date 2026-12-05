@@ -6,7 +6,6 @@ Disse spørgsmål er kladder og indgår ikke i spillets spørgsmålsbank. De kr�
 
 - Nævn et land, der grænser op til mindst fem andre lande.
 - Nævn et land, der kun grænser op til ét andet land.
-- Nævn et land, der grænser op til Middelhavet.
 - Nævn et land, der grænser op til både Atlanterhavet og Middelhavet.
 
 ## Verdensdele og placering
@@ -16,18 +15,10 @@ Disse spørgsmål er kladder og indgår ikke i spillets spørgsmålsbank. De kr�
 - Nævn et land på den sydlige halvkugle.
 - Nævn et land, der ligger i både Europa og Asien.
 - Nævn et ø-land i Det Indiske Ocean.
-- Nævn et land i Oceanien.
 - Nævn et land på den Arabiske Halvø.
 
 ## Befolkning og størrelse
 
-- Nævn et land med under én million indbyggere.
-- Nævn et land med under fem millioner indbyggere.
-- Nævn et land med over 100 millioner indbyggere.
-- Nævn et land med et areal under 10.000 km².
-- Nævn et land med et areal over én million km².
-- Nævn et land med mere end 500 indbyggere pr. km².
-- Nævn et land med under 50 indbyggere pr. km².
 - Nævn et land, hvor hovedstaden har under én million indbyggere.
 
 ## Flag og landenavne
