@@ -1,0 +1,1407 @@
+[
+  {
+    "code": "AFG",
+    "name": "Kabul",
+    "aliases": [
+      "Kabul"
+    ]
+  },
+  {
+    "code": "ALB",
+    "name": "Tirana",
+    "aliases": [
+      "Tiranë",
+      "Tirane",
+      "Tirana"
+    ]
+  },
+  {
+    "code": "DZA",
+    "name": "Algier",
+    "aliases": [
+      "Algiers"
+    ]
+  },
+  {
+    "code": "AND",
+    "name": "Andorra la Vella",
+    "aliases": [
+      "Andorra la Vella"
+    ]
+  },
+  {
+    "code": "AGO",
+    "name": "Luanda",
+    "aliases": [
+      "Luanda"
+    ]
+  },
+  {
+    "code": "ATG",
+    "name": "St. John's",
+    "aliases": [
+      "St. John's"
+    ]
+  },
+  {
+    "code": "ARG",
+    "name": "Buenos Aires",
+    "aliases": [
+      "Buenos Aires"
+    ]
+  },
+  {
+    "code": "ARM",
+    "name": "Yerevan",
+    "aliases": [
+      "Yerevan"
+    ]
+  },
+  {
+    "code": "AUS",
+    "name": "Canberra",
+    "aliases": [
+      "Canberra"
+    ]
+  },
+  {
+    "code": "AUT",
+    "name": "Wien",
+    "aliases": [
+      "Vienna"
+    ]
+  },
+  {
+    "code": "AZE",
+    "name": "Baku",
+    "aliases": [
+      "Baku"
+    ]
+  },
+  {
+    "code": "BHS",
+    "name": "Nassau",
+    "aliases": [
+      "Nassau"
+    ]
+  },
+  {
+    "code": "BHR",
+    "name": "Manama",
+    "aliases": [
+      "Manama"
+    ]
+  },
+  {
+    "code": "BGD",
+    "name": "Dhaka",
+    "aliases": [
+      "Dhaka"
+    ]
+  },
+  {
+    "code": "BRB",
+    "name": "Bridgetown",
+    "aliases": [
+      "Bridgetown"
+    ]
+  },
+  {
+    "code": "BLR",
+    "name": "Minsk",
+    "aliases": [
+      "Minsk"
+    ]
+  },
+  {
+    "code": "BEL",
+    "name": "Bruxelles",
+    "aliases": [
+      "Brussels",
+      "Brussel"
+    ]
+  },
+  {
+    "code": "BLZ",
+    "name": "Belmopan",
+    "aliases": [
+      "Belmopan"
+    ]
+  },
+  {
+    "code": "BEN",
+    "name": "Porto-Novo",
+    "aliases": [
+      "Porto-Novo"
+    ]
+  },
+  {
+    "code": "BTN",
+    "name": "Thimphu",
+    "aliases": [
+      "Thimphu"
+    ]
+  },
+  {
+    "code": "BOL",
+    "name": "Sucre",
+    "aliases": [
+      "Sucre"
+    ]
+  },
+  {
+    "code": "BIH",
+    "name": "Sarajevo",
+    "aliases": [
+      "Sarajevo"
+    ]
+  },
+  {
+    "code": "BWA",
+    "name": "Gaborone",
+    "aliases": [
+      "Gaborone"
+    ]
+  },
+  {
+    "code": "BRA",
+    "name": "Brasília",
+    "aliases": [
+      "Brasilia"
+    ]
+  },
+  {
+    "code": "BRN",
+    "name": "Bandar Seri Begawan",
+    "aliases": [
+      "Bandar Seri Begawan"
+    ]
+  },
+  {
+    "code": "BGR",
+    "name": "Sofia",
+    "aliases": [
+      "Sofiya",
+      "Sofia"
+    ]
+  },
+  {
+    "code": "BFA",
+    "name": "Ouagadougou",
+    "aliases": [
+      "Ouagadougou"
+    ]
+  },
+  {
+    "code": "BDI",
+    "name": "Gitega",
+    "aliases": [
+      "Gitega"
+    ]
+  },
+  {
+    "code": "CPV",
+    "name": "Praia",
+    "aliases": [
+      "Praia"
+    ]
+  },
+  {
+    "code": "KHM",
+    "name": "Phnom Penh",
+    "aliases": [
+      "Phnom Penh"
+    ]
+  },
+  {
+    "code": "CMR",
+    "name": "Yaounde",
+    "aliases": [
+      "Yaounde"
+    ]
+  },
+  {
+    "code": "CAN",
+    "name": "Ottawa",
+    "aliases": [
+      "Ottawa"
+    ]
+  },
+  {
+    "code": "CAF",
+    "name": "Bangui",
+    "aliases": [
+      "Bangui"
+    ]
+  },
+  {
+    "code": "TCD",
+    "name": "N'Djamena",
+    "aliases": [
+      "N'Djamena"
+    ]
+  },
+  {
+    "code": "CHL",
+    "name": "Santiago",
+    "aliases": [
+      "Santiago"
+    ]
+  },
+  {
+    "code": "CHN",
+    "name": "Beijing",
+    "aliases": [
+      "Peking",
+      "Beijing"
+    ]
+  },
+  {
+    "code": "COL",
+    "name": "Bogota",
+    "aliases": [
+      "Bogota"
+    ]
+  },
+  {
+    "code": "COM",
+    "name": "Moroni",
+    "aliases": [
+      "Moroni"
+    ]
+  },
+  {
+    "code": "COG",
+    "name": "Brazzaville",
+    "aliases": [
+      "Brazzaville"
+    ]
+  },
+  {
+    "code": "CRI",
+    "name": "San Jose",
+    "aliases": [
+      "San Jose"
+    ]
+  },
+  {
+    "code": "HRV",
+    "name": "Zagreb",
+    "aliases": [
+      "Zagreb"
+    ]
+  },
+  {
+    "code": "CUB",
+    "name": "Havana",
+    "aliases": [
+      "Havana"
+    ]
+  },
+  {
+    "code": "CYP",
+    "name": "Nicosia",
+    "aliases": [
+      "Nicosia"
+    ]
+  },
+  {
+    "code": "CZE",
+    "name": "Prag",
+    "aliases": [
+      "Prague",
+      "Praha"
+    ]
+  },
+  {
+    "code": "PRK",
+    "name": "Pyongyang",
+    "aliases": [
+      "Pyongyang"
+    ]
+  },
+  {
+    "code": "COD",
+    "name": "Kinshasa",
+    "aliases": [
+      "Kinshasa"
+    ]
+  },
+  {
+    "code": "DNK",
+    "name": "København",
+    "aliases": [
+      "Copenhagen",
+      "Kobenhavn",
+      "Kopenhagen"
+    ]
+  },
+  {
+    "code": "DJI",
+    "name": "Djibouti",
+    "aliases": [
+      "Djibouti"
+    ]
+  },
+  {
+    "code": "DMA",
+    "name": "Roseau",
+    "aliases": [
+      "Roseau"
+    ]
+  },
+  {
+    "code": "DOM",
+    "name": "Santo Domingo",
+    "aliases": [
+      "Santo Domingo"
+    ]
+  },
+  {
+    "code": "ECU",
+    "name": "Quito",
+    "aliases": [
+      "Quito"
+    ]
+  },
+  {
+    "code": "EGY",
+    "name": "Cairo",
+    "aliases": [
+      "Kairo",
+      "Cairo"
+    ]
+  },
+  {
+    "code": "SLV",
+    "name": "San Salvador",
+    "aliases": [
+      "San Salvador"
+    ]
+  },
+  {
+    "code": "GNQ",
+    "name": "Ciudad de la Paz",
+    "aliases": [
+      "Ciudad de la Paz"
+    ]
+  },
+  {
+    "code": "ERI",
+    "name": "Asmara",
+    "aliases": [
+      "Asmara"
+    ]
+  },
+  {
+    "code": "EST",
+    "name": "Tallinn",
+    "aliases": [
+      "Tallin",
+      "Tallinn"
+    ]
+  },
+  {
+    "code": "SWZ",
+    "name": "Mbabane",
+    "aliases": [
+      "Lobamba",
+      "Mbabane"
+    ]
+  },
+  {
+    "code": "ETH",
+    "name": "Addis Ababa",
+    "aliases": [
+      "Addis Ababa"
+    ]
+  },
+  {
+    "code": "FJI",
+    "name": "Suva",
+    "aliases": [
+      "Suva"
+    ]
+  },
+  {
+    "code": "FIN",
+    "name": "Helsinki",
+    "aliases": [
+      "Helsingfors",
+      "Helsinki"
+    ]
+  },
+  {
+    "code": "FRA",
+    "name": "Paris",
+    "aliases": [
+      "Paris"
+    ]
+  },
+  {
+    "code": "GAB",
+    "name": "Libreville",
+    "aliases": [
+      "Libreville"
+    ]
+  },
+  {
+    "code": "GMB",
+    "name": "Banjul",
+    "aliases": [
+      "Banjul"
+    ]
+  },
+  {
+    "code": "GEO",
+    "name": "Tbilisi",
+    "aliases": [
+      "Tbilisi"
+    ]
+  },
+  {
+    "code": "DEU",
+    "name": "Berlin",
+    "aliases": [
+      "Berlin"
+    ]
+  },
+  {
+    "code": "GHA",
+    "name": "Accra",
+    "aliases": [
+      "Accra"
+    ]
+  },
+  {
+    "code": "GRC",
+    "name": "Athen",
+    "aliases": [
+      "Athens",
+      "Athina"
+    ]
+  },
+  {
+    "code": "GRD",
+    "name": "St. George's",
+    "aliases": [
+      "St. George's"
+    ]
+  },
+  {
+    "code": "GTM",
+    "name": "Guatemala City",
+    "aliases": [
+      "Guatemala City"
+    ]
+  },
+  {
+    "code": "GIN",
+    "name": "Conakry",
+    "aliases": [
+      "Conakry"
+    ]
+  },
+  {
+    "code": "GNB",
+    "name": "Bissau",
+    "aliases": [
+      "Bissau"
+    ]
+  },
+  {
+    "code": "GUY",
+    "name": "Georgetown",
+    "aliases": [
+      "Georgetown"
+    ]
+  },
+  {
+    "code": "HTI",
+    "name": "Port-au-Prince",
+    "aliases": [
+      "Port-au-Prince"
+    ]
+  },
+  {
+    "code": "VAT",
+    "name": "Vatikanbyen",
+    "aliases": [
+      "Vatikanstaten",
+      "Vatikanet",
+      "Vatican City"
+    ]
+  },
+  {
+    "code": "HND",
+    "name": "Tegucigalpa",
+    "aliases": [
+      "Tegucigalpa"
+    ]
+  },
+  {
+    "code": "HUN",
+    "name": "Budapest",
+    "aliases": [
+      "Budapest"
+    ]
+  },
+  {
+    "code": "ISL",
+    "name": "Reykjavík",
+    "aliases": [
+      "Reykjavik"
+    ]
+  },
+  {
+    "code": "IND",
+    "name": "New Delhi",
+    "aliases": [
+      "New Delhi"
+    ]
+  },
+  {
+    "code": "IDN",
+    "name": "Jakarta",
+    "aliases": [
+      "Jakarta"
+    ]
+  },
+  {
+    "code": "IRN",
+    "name": "Tehran",
+    "aliases": [
+      "Tehran"
+    ]
+  },
+  {
+    "code": "IRQ",
+    "name": "Baghdad",
+    "aliases": [
+      "Baghdad"
+    ]
+  },
+  {
+    "code": "IRL",
+    "name": "Dublin",
+    "aliases": [
+      "Dublin"
+    ]
+  },
+  {
+    "code": "ISR",
+    "name": "Jerusalem",
+    "aliases": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "code": "ITA",
+    "name": "Rom",
+    "aliases": [
+      "Rome",
+      "Roma"
+    ]
+  },
+  {
+    "code": "CIV",
+    "name": "Yamoussoukro",
+    "aliases": [
+      "Yamoussoukro"
+    ]
+  },
+  {
+    "code": "JAM",
+    "name": "Kingston",
+    "aliases": [
+      "Kingston"
+    ]
+  },
+  {
+    "code": "JPN",
+    "name": "Tokyo",
+    "aliases": [
+      "Tokio",
+      "Tokyo"
+    ]
+  },
+  {
+    "code": "JOR",
+    "name": "Amman",
+    "aliases": [
+      "Amman"
+    ]
+  },
+  {
+    "code": "KAZ",
+    "name": "Astana",
+    "aliases": [
+      "Nur-Sultan",
+      "Nursultan"
+    ]
+  },
+  {
+    "code": "KEN",
+    "name": "Nairobi",
+    "aliases": [
+      "Nairobi"
+    ]
+  },
+  {
+    "code": "KIR",
+    "name": "Tarawa",
+    "aliases": [
+      "Tarawa"
+    ]
+  },
+  {
+    "code": "KWT",
+    "name": "Kuwait City",
+    "aliases": [
+      "Kuwait City"
+    ]
+  },
+  {
+    "code": "KGZ",
+    "name": "Bishkek",
+    "aliases": [
+      "Bishkek"
+    ]
+  },
+  {
+    "code": "LAO",
+    "name": "Vientiane",
+    "aliases": [
+      "Vientiane"
+    ]
+  },
+  {
+    "code": "LVA",
+    "name": "Riga",
+    "aliases": [
+      "Rīga",
+      "Riga"
+    ]
+  },
+  {
+    "code": "LBN",
+    "name": "Beirut",
+    "aliases": [
+      "Beirut"
+    ]
+  },
+  {
+    "code": "LSO",
+    "name": "Maseru",
+    "aliases": [
+      "Maseru"
+    ]
+  },
+  {
+    "code": "LBR",
+    "name": "Monrovia",
+    "aliases": [
+      "Monrovia"
+    ]
+  },
+  {
+    "code": "LBY",
+    "name": "Tripoli",
+    "aliases": [
+      "Tripoli"
+    ]
+  },
+  {
+    "code": "LIE",
+    "name": "Vaduz",
+    "aliases": [
+      "Vaduz"
+    ]
+  },
+  {
+    "code": "LTU",
+    "name": "Vilnius",
+    "aliases": [
+      "Vilnius"
+    ]
+  },
+  {
+    "code": "LUX",
+    "name": "Luxembourg",
+    "aliases": [
+      "Luxembourg City",
+      "Stad Lëtzebuerg",
+      "Luxembourg"
+    ]
+  },
+  {
+    "code": "MDG",
+    "name": "Antananarivo",
+    "aliases": [
+      "Antananarivo"
+    ]
+  },
+  {
+    "code": "MWI",
+    "name": "Lilongwe",
+    "aliases": [
+      "Lilongwe"
+    ]
+  },
+  {
+    "code": "MYS",
+    "name": "Kuala Lumpur",
+    "aliases": [
+      "Kuala Lumpur"
+    ]
+  },
+  {
+    "code": "MDV",
+    "name": "Male",
+    "aliases": [
+      "Male"
+    ]
+  },
+  {
+    "code": "MLI",
+    "name": "Bamako",
+    "aliases": [
+      "Bamako"
+    ]
+  },
+  {
+    "code": "MLT",
+    "name": "Valletta",
+    "aliases": [
+      "Valetta",
+      "Valletta"
+    ]
+  },
+  {
+    "code": "MHL",
+    "name": "Majuro",
+    "aliases": [
+      "Majuro"
+    ]
+  },
+  {
+    "code": "MRT",
+    "name": "Nouakchott",
+    "aliases": [
+      "Nouakchott"
+    ]
+  },
+  {
+    "code": "MUS",
+    "name": "Port Louis",
+    "aliases": [
+      "Port Louis"
+    ]
+  },
+  {
+    "code": "MEX",
+    "name": "Mexico City",
+    "aliases": [
+      "Mexico by",
+      "Mexico City"
+    ]
+  },
+  {
+    "code": "FSM",
+    "name": "Palikir",
+    "aliases": [
+      "Palikir"
+    ]
+  },
+  {
+    "code": "MCO",
+    "name": "Monaco",
+    "aliases": [
+      "Monaco-Ville",
+      "Monaco City",
+      "Monaco"
+    ]
+  },
+  {
+    "code": "MNG",
+    "name": "Ulaanbaatar",
+    "aliases": [
+      "Ulaanbaatar"
+    ]
+  },
+  {
+    "code": "MNE",
+    "name": "Podgorica",
+    "aliases": [
+      "Podgorica"
+    ]
+  },
+  {
+    "code": "MAR",
+    "name": "Rabat",
+    "aliases": [
+      "Rabat"
+    ]
+  },
+  {
+    "code": "MOZ",
+    "name": "Maputo",
+    "aliases": [
+      "Maputo"
+    ]
+  },
+  {
+    "code": "MMR",
+    "name": "Nay Pyi Taw",
+    "aliases": [
+      "Nay Pyi Taw"
+    ]
+  },
+  {
+    "code": "NAM",
+    "name": "Windhoek",
+    "aliases": [
+      "Windhoek"
+    ]
+  },
+  {
+    "code": "NRU",
+    "name": "Yaren",
+    "aliases": [
+      "Yaren"
+    ]
+  },
+  {
+    "code": "NPL",
+    "name": "Kathmandu",
+    "aliases": [
+      "Kathmandu"
+    ]
+  },
+  {
+    "code": "NLD",
+    "name": "Amsterdam",
+    "aliases": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "code": "NZL",
+    "name": "Wellington",
+    "aliases": [
+      "Wellington"
+    ]
+  },
+  {
+    "code": "NIC",
+    "name": "Managua",
+    "aliases": [
+      "Managua"
+    ]
+  },
+  {
+    "code": "NER",
+    "name": "Niamey",
+    "aliases": [
+      "Niamey"
+    ]
+  },
+  {
+    "code": "NGA",
+    "name": "Abuja",
+    "aliases": [
+      "Abuja"
+    ]
+  },
+  {
+    "code": "MKD",
+    "name": "Skopje",
+    "aliases": [
+      "Skopje"
+    ]
+  },
+  {
+    "code": "NOR",
+    "name": "Oslo",
+    "aliases": [
+      "Oslo"
+    ]
+  },
+  {
+    "code": "OMN",
+    "name": "Muscat",
+    "aliases": [
+      "Muscat"
+    ]
+  },
+  {
+    "code": "PAK",
+    "name": "Islamabad",
+    "aliases": [
+      "Islamabad"
+    ]
+  },
+  {
+    "code": "PLW",
+    "name": "Ngerulmud",
+    "aliases": [
+      "Melekeok"
+    ]
+  },
+  {
+    "code": "PAN",
+    "name": "Panama City",
+    "aliases": [
+      "Panama City"
+    ]
+  },
+  {
+    "code": "PNG",
+    "name": "Port Moresby",
+    "aliases": [
+      "Port Moresby"
+    ]
+  },
+  {
+    "code": "PRY",
+    "name": "Asuncion",
+    "aliases": [
+      "Asuncion"
+    ]
+  },
+  {
+    "code": "PER",
+    "name": "Lima",
+    "aliases": [
+      "Lima"
+    ]
+  },
+  {
+    "code": "PHL",
+    "name": "Manila",
+    "aliases": [
+      "Manila"
+    ]
+  },
+  {
+    "code": "POL",
+    "name": "Warszawa",
+    "aliases": [
+      "Warsaw"
+    ]
+  },
+  {
+    "code": "PRT",
+    "name": "Lissabon",
+    "aliases": [
+      "Lisbon",
+      "Lisboa"
+    ]
+  },
+  {
+    "code": "QAT",
+    "name": "Doha",
+    "aliases": [
+      "Doha"
+    ]
+  },
+  {
+    "code": "KOR",
+    "name": "Seoul",
+    "aliases": [
+      "Seoul"
+    ]
+  },
+  {
+    "code": "MDA",
+    "name": "Chișinău",
+    "aliases": [
+      "Kishinev",
+      "Chisinau"
+    ]
+  },
+  {
+    "code": "ROU",
+    "name": "Bukarest",
+    "aliases": [
+      "Bucharest",
+      "București"
+    ]
+  },
+  {
+    "code": "RUS",
+    "name": "Moskva",
+    "aliases": [
+      "Moscow",
+      "Moscou"
+    ]
+  },
+  {
+    "code": "RWA",
+    "name": "Kigali",
+    "aliases": [
+      "Kigali"
+    ]
+  },
+  {
+    "code": "KNA",
+    "name": "Basseterre",
+    "aliases": [
+      "Basseterre"
+    ]
+  },
+  {
+    "code": "LCA",
+    "name": "Castries",
+    "aliases": [
+      "Castries"
+    ]
+  },
+  {
+    "code": "VCT",
+    "name": "Kingstown",
+    "aliases": [
+      "Kingstown"
+    ]
+  },
+  {
+    "code": "WSM",
+    "name": "Apia",
+    "aliases": [
+      "Apia"
+    ]
+  },
+  {
+    "code": "SMR",
+    "name": "San Marino",
+    "aliases": [
+      "City of San Marino",
+      "San Marino"
+    ]
+  },
+  {
+    "code": "STP",
+    "name": "Sao Tome",
+    "aliases": [
+      "Sao Tome"
+    ]
+  },
+  {
+    "code": "SAU",
+    "name": "Riyadh",
+    "aliases": [
+      "Riyadh"
+    ]
+  },
+  {
+    "code": "SEN",
+    "name": "Dakar",
+    "aliases": [
+      "Dakar"
+    ]
+  },
+  {
+    "code": "SRB",
+    "name": "Beograd",
+    "aliases": [
+      "Belgrade"
+    ]
+  },
+  {
+    "code": "SYC",
+    "name": "Victoria",
+    "aliases": [
+      "Victoria"
+    ]
+  },
+  {
+    "code": "SLE",
+    "name": "Freetown",
+    "aliases": [
+      "Freetown"
+    ]
+  },
+  {
+    "code": "SGP",
+    "name": "Singapore",
+    "aliases": [
+      "Singapore"
+    ]
+  },
+  {
+    "code": "SVK",
+    "name": "Bratislava",
+    "aliases": [
+      "Bratislava"
+    ]
+  },
+  {
+    "code": "SVN",
+    "name": "Ljubljana",
+    "aliases": [
+      "Ljubljana"
+    ]
+  },
+  {
+    "code": "SLB",
+    "name": "Honiara",
+    "aliases": [
+      "Honiara"
+    ]
+  },
+  {
+    "code": "SOM",
+    "name": "Mogadishu",
+    "aliases": [
+      "Mogadishu"
+    ]
+  },
+  {
+    "code": "ZAF",
+    "name": "Pretoria",
+    "aliases": [
+      "Cape Town",
+      "Kapstaden",
+      "Bloemfontein",
+      "Pretoria"
+    ]
+  },
+  {
+    "code": "SSD",
+    "name": "Juba",
+    "aliases": [
+      "Juba"
+    ]
+  },
+  {
+    "code": "ESP",
+    "name": "Madrid",
+    "aliases": [
+      "Madrid"
+    ]
+  },
+  {
+    "code": "LKA",
+    "name": "Sri Jayawardenepura Kotte",
+    "aliases": [
+      "Colombo",
+      "Kotte"
+    ]
+  },
+  {
+    "code": "PSE",
+    "name": "Østjerusalem",
+    "aliases": [
+      "East Jerusalem",
+      "Jerusalem Øst",
+      "Ramallah"
+    ]
+  },
+  {
+    "code": "SDN",
+    "name": "Khartoum",
+    "aliases": [
+      "Khartoum"
+    ]
+  },
+  {
+    "code": "SUR",
+    "name": "Paramaribo",
+    "aliases": [
+      "Paramaribo"
+    ]
+  },
+  {
+    "code": "SWE",
+    "name": "Stockholm",
+    "aliases": [
+      "Stockholm"
+    ]
+  },
+  {
+    "code": "CHE",
+    "name": "Bern",
+    "aliases": [
+      "Berne",
+      "Bern"
+    ]
+  },
+  {
+    "code": "SYR",
+    "name": "Damascus",
+    "aliases": [
+      "Damascus"
+    ]
+  },
+  {
+    "code": "TJK",
+    "name": "Dushanbe",
+    "aliases": [
+      "Dushanbe"
+    ]
+  },
+  {
+    "code": "THA",
+    "name": "Bangkok",
+    "aliases": [
+      "Bangkok"
+    ]
+  },
+  {
+    "code": "TLS",
+    "name": "Dili",
+    "aliases": [
+      "Dili"
+    ]
+  },
+  {
+    "code": "TGO",
+    "name": "Lome",
+    "aliases": [
+      "Lome"
+    ]
+  },
+  {
+    "code": "TON",
+    "name": "Nuku'alofa",
+    "aliases": [
+      "Nuku'alofa"
+    ]
+  },
+  {
+    "code": "TTO",
+    "name": "Port of Spain",
+    "aliases": [
+      "Port of Spain"
+    ]
+  },
+  {
+    "code": "TUN",
+    "name": "Tunis",
+    "aliases": [
+      "Tunis"
+    ]
+  },
+  {
+    "code": "TUR",
+    "name": "Ankara",
+    "aliases": [
+      "Ankara"
+    ]
+  },
+  {
+    "code": "TKM",
+    "name": "Ashgabat",
+    "aliases": [
+      "Ashgabat"
+    ]
+  },
+  {
+    "code": "TUV",
+    "name": "Funafuti",
+    "aliases": [
+      "Funafuti"
+    ]
+  },
+  {
+    "code": "UGA",
+    "name": "Kampala",
+    "aliases": [
+      "Kampala"
+    ]
+  },
+  {
+    "code": "UKR",
+    "name": "Kyiv",
+    "aliases": [
+      "Kiev",
+      "Kijiv",
+      "Kyiv"
+    ]
+  },
+  {
+    "code": "ARE",
+    "name": "Abu Dhabi",
+    "aliases": [
+      "Abu Dhabi"
+    ]
+  },
+  {
+    "code": "GBR",
+    "name": "London",
+    "aliases": [
+      "London"
+    ]
+  },
+  {
+    "code": "TZA",
+    "name": "Dodoma",
+    "aliases": [
+      "Dodoma"
+    ]
+  },
+  {
+    "code": "USA",
+    "name": "Washington D.C.",
+    "aliases": [
+      "Washington",
+      "Washington DC"
+    ]
+  },
+  {
+    "code": "URY",
+    "name": "Montevideo",
+    "aliases": [
+      "Montevideo"
+    ]
+  },
+  {
+    "code": "UZB",
+    "name": "Tashkent",
+    "aliases": [
+      "Tashkent"
+    ]
+  },
+  {
+    "code": "VUT",
+    "name": "Port Vila",
+    "aliases": [
+      "Port Vila"
+    ]
+  },
+  {
+    "code": "VEN",
+    "name": "Caracas",
+    "aliases": [
+      "Caracas"
+    ]
+  },
+  {
+    "code": "VNM",
+    "name": "Hanoi",
+    "aliases": [
+      "Hanoi"
+    ]
+  },
+  {
+    "code": "YEM",
+    "name": "Sanaa",
+    "aliases": [
+      "Sanaa"
+    ]
+  },
+  {
+    "code": "ZMB",
+    "name": "Lusaka",
+    "aliases": [
+      "Lusaka"
+    ]
+  },
+  {
+    "code": "ZWE",
+    "name": "Harare",
+    "aliases": [
+      "Harare"
+    ]
+  }
+]

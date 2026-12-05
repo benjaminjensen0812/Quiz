@@ -90,3 +90,7 @@ De 20 ekstra Top 10-lister med lande, byer, naturområder og anlæg kræver [mig
 ### Name all countries
 
 Landespillet åbnes fra Name alle og kører lokalt i browseren uden Supabase. Verdensdelsinddelingen i `src/data/name-all-countries.json` følger FN's M49-regioner for de 193 FN-medlemslande samt Vatikanstaten og Palæstina; områder, der går på tværs af verdensdele, er kun med i én region. Data bygger på DataHubs landekoder, og eksisterende danske navne og aliaser genbruges. Kortpolygonerne kommer fra projektets eksisterende GeoJSON; meget små lande kan mangle en synlig polygon, men tæller stadig i spillet.
+
+### Name all capitals
+
+Hovedstadsspillet bruger samme verdensdele og kort som landespillet og kører lokalt uden Supabase. Svarene ligger i `src/data/name-all-capitals.json`: hovedstæder fra DataHubs landekodedatasæt, danske navne og aliaser fra projektets eksisterende hovedstadsspørgsmål samt enkelte præciseringer. Der er ét svar pr. land; alternative regeringssæder accepteres for lande med flere hovedstæder. Yaren bruges som Naurus administrative centrum. Palæstina vises med Østjerusalem, og Ramallah accepteres også.

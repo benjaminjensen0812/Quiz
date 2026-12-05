@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/quiz-ikon.png"><meta name="theme-color" content="#101416">
+  <title>Name all capitals · Quiz</title><script type="module" src="/src/name-countries.js"></script>
+</head>
+<body data-game="capitals">
+  <header class="site-header"><div class="shell header-inner"><a class="wordmark" href="/" aria-label="Quiz, forsiden"><img src="/quiz-logo.png" alt="Quiz" width="176" height="59"></a><a class="button button-outline" href="/name-alle/">Tilbage til Name alle</a></div></header>
+  <main class="shell countries-page">
+    <nav class="breadcrumbs" aria-label="Brødkrummesti"><a href="/">Kategorier</a><span aria-hidden="true">/</span><a href="/name-alle/">Name alle</a><span aria-hidden="true">/</span><span aria-current="page">Name all capitals</span></nav>
+    <div class="countries-heading"><div><p>NAME ALLE</p><h1>Name all capitals</h1></div><p>Nævn så mange hovedstæder du kan.</p></div>
+    <div class="countries-layout">
+      <section class="card countries-controls" aria-label="Spilindstillinger">
+        <div class="countries-stats"><div><span>Tid</span><strong id="elapsed">00:00</strong></div><div><span>Fundet</span><strong id="score">0 / 0</strong></div></div>
+        <p id="status" class="countries-status" role="status" aria-live="polite">Vælg verdensdele og start spillet.</p>
+        <form id="guess-form"><label for="guess">Skriv en hovedstad</label><div class="countries-input"><input id="guess" autocomplete="off" maxlength="80" placeholder="Skriv en hovedstad …" disabled><button class="button button-primary" disabled>Gæt</button></div></form>
+        <div class="countries-actions"><button id="start" class="button button-primary" type="button">Start spil</button><button id="give-up" class="button button-outline" type="button" hidden>Afslut og vis svar</button></div>
+        <fieldset id="regions" class="countries-regions"><legend>Vælg verdensdele</legend><p>Vælg én eller flere verdensdele.</p><div id="region-options"></div></fieldset>
+        <p class="countries-note">195 hovedstæder: én pr. FN-medlemsland samt Vatikanstaten og Palæstina. For Nauru bruges Yaren som administrativt centrum.</p>
+      </section>
+      <section class="countries-map-card" aria-label="Verdenskort"><div class="map-message" id="map-message" aria-live="polite"></div><div class="map-controls" aria-label="Kortets zoom"><button type="button" id="zoom-in" aria-label="Zoom ind">+</button><button type="button" id="zoom-out" aria-label="Zoom ud">−</button><button type="button" id="zoom-reset" aria-label="Vis hele kortet">⌂</button></div><svg id="world-map" viewBox="0 0 960 500" role="img" aria-label="Verdenskort med landene for de fundne hovedstæder"></svg><p class="map-hint">Landet farves, når du finder hovedstaden.</p></section>
+    </div>
+    <section class="card countries-results"><div><h2>Hovedstæderne</h2><p id="results-description">Start et spil for at se dine svar her.</p></div><div id="country-groups" class="country-groups"></div></section>
+  </main>
+</body>
+</html>

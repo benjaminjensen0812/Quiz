@@ -2,10 +2,17 @@ import './styles.css';
 import './name-countries.css';
 import { geoNaturalEarth1, geoPath } from 'd3-geo';
 import countries from './data/name-all-countries.json';
+import capitals from './data/name-all-capitals.json';
 
 const regions = { EU: 'Europa', AF: 'Afrika', AS: 'Asien', NA: 'Nordamerika', SA: 'Sydamerika', OC: 'Oceanien' };
 const displayNames = new Intl.DisplayNames(['da'], { type: 'region' });
-const entries = countries.map(country => ({ ...country, name: displayNames.of(country.iso) || country.aliases[0] }));
+const isCapitals = document.body.dataset.game === 'capitals';
+const capitalByCountry = new Map(capitals.map(capital => [capital.code, capital]));
+const entries = countries.map(country => {
+  const countryName = displayNames.of(country.iso) || country.aliases[0];
+  const capital = capitalByCountry.get(country.code);
+  return isCapitals ? { ...country, countryName, name: capital.name, aliases: capital.aliases } : { ...country, name: countryName };
+});
 const $ = selector => document.querySelector(selector);
 const options = $('#region-options'), regionsField = $('#regions'), guess = $('#guess'), form = $('#guess-form'), submit = form.querySelector('button'), status = $('#status'), score = $('#score'), elapsed = $('#elapsed'), start = $('#start'), giveUp = $('#give-up'), groups = $('#country-groups'), description = $('#results-description'), map = $('#world-map'), message = $('#map-message');
 let selected = [], found = new Set(), active = false, resultsRevealed = false, startedAt = 0, timer, paths = new Map(), projection, mapLayer, scale = 1, translate = [0, 0], messageTimer;
@@ -65,19 +72,19 @@ function updateResults(reveal=false) {
     heading.textContent=`${name} · ${remaining} mangler`;
     for (const country of regionCountries.toSorted((a,b)=>a.name.localeCompare(b.name,'da'))) {
       const item=document.createElement('li'); item.className=found.has(country.code)?'is-found':reveal?'is-missed':'is-hidden';
-      if (found.has(country.code)||reveal) item.textContent=country.name;
-      else item.setAttribute('aria-label','Land ikke fundet endnu');
+      if (found.has(country.code)||reveal) item.textContent=isCapitals ? `${country.name} · ${country.countryName}` : country.name;
+      else item.setAttribute('aria-label',isCapitals ? 'Hovedstad ikke fundet endnu' : 'Land ikke fundet endnu');
       list.append(item);
     }
     group.append(heading,list); groups.append(group);
   }
   score.textContent=`${found.size} / ${selected.length}`;
-  description.textContent=reveal?'De grønne lande fandt du. De røde nåede du ikke.':'Hver tom plads er et land, du mangler at finde.';
+  description.textContent=reveal ? (isCapitals ? 'De grønne hovedstæder fandt du. De røde nåede du ikke.' : 'De grønne lande fandt du. De røde nåede du ikke.') : (isCapitals ? 'Hver tom plads er en hovedstad, du mangler at finde.' : 'Hver tom plads er et land, du mangler at finde.');
   updateMap();
 }
 function finish(completed=false) {
   if (!active) return; drawTime(); active=false; clearInterval(timer); guess.disabled=true; submit.disabled=true; regionsField.disabled=false; start.hidden=false; start.textContent='Nyt spil'; giveUp.hidden=true;
-  status.textContent=completed?`Flot! Du fandt alle ${selected.length} lande.`:`Du fandt ${found.size} af ${selected.length} lande.`; updateResults(true);
+  status.textContent=completed ? `Flot! Du fandt alle ${selected.length} ${isCapitals ? 'hovedstæder' : 'lande'}.` : `Du fandt ${found.size} af ${selected.length} ${isCapitals ? 'hovedstæder' : 'lande'}.`; updateResults(true);
 }
 options.addEventListener('change',()=>{
   if (active) return;
@@ -90,13 +97,13 @@ selected=entries.filter(c=>chosenRegions().includes(c.region));
 updateResults();
 start.addEventListener('click',()=>{
   const chosen=chosenRegions(); if (!chosen.length) {status.textContent='Vælg mindst én verdensdel.';return;}
-  selected=entries.filter(c=>chosen.includes(c.region)); found=new Set(); active=true; startedAt=Date.now(); elapsed.textContent='00:00'; regionsField.disabled=true; start.hidden=true; giveUp.hidden=false; guess.disabled=false; submit.disabled=false; guess.value=''; status.textContent='Spillet er i gang. Skriv et land og tryk Enter.'; resetView(); updateResults(); guess.focus(); clearInterval(timer); timer=setInterval(drawTime,1000);
+  selected=entries.filter(c=>chosen.includes(c.region)); found=new Set(); active=true; startedAt=Date.now(); elapsed.textContent='00:00'; regionsField.disabled=true; start.hidden=true; giveUp.hidden=false; guess.disabled=false; submit.disabled=false; guess.value=''; status.textContent=isCapitals ? 'Spillet er i gang. Skriv en hovedstad og tryk Enter.' : 'Spillet er i gang. Skriv et land og tryk Enter.'; resetView(); updateResults(); guess.focus(); clearInterval(timer); timer=setInterval(drawTime,1000);
 });
 giveUp.addEventListener('click',()=>finish());
 form.addEventListener('submit',event=>{
   event.preventDefault(); if (!active) return; const text=guess.value.trim(); if (!text) return;
   const country=match(text);
-  if (!country) {status.textContent='Landet blev ikke genkendt. Prøv igen.';return;}
+  if (!country) {status.textContent=isCapitals ? 'Hovedstaden blev ikke genkendt. Prøv igen.' : 'Landet blev ikke genkendt. Prøv igen.';return;}
   if (!selected.some(c=>c.code===country.code)) {status.textContent=`${country.name} er ikke i de valgte verdensdele.`;return;}
   if (found.has(country.code)) {status.textContent=`${country.name} har du allerede fundet.`;return;}
   found.add(country.code); guess.value=''; status.textContent=`Rigtigt: ${country.name}!`; showMessage(country.name); updateResults(); focusCountry(country); if (found.size===selected.length) finish(true);
