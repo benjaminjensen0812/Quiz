@@ -1,5 +1,5 @@
 import Globe from 'globe.gl';
-import { geoContains } from 'd3-geo';
+import { geoContains, geoDistance, geoInterpolate } from 'd3-geo';
 
 let countriesPromise;
 
@@ -114,6 +114,14 @@ export function createGlobeMap(container, countries, onGuess) {
 
   return {
     placeAtCenter,
+    focusRoute(start, destination) {
+      const from = [start.lng, start.lat];
+      const to = [destination.lng, destination.lat];
+      const [lng, lat] = geoInterpolate(from, to)(0.5);
+      const distance = geoDistance(from, to);
+      const altitude = Math.min(3.05, Math.max(1.8, 1.3 + distance));
+      globe.pointOfView({ lat, lng, altitude }, 900);
+    },
     showRoute(steps, destination) {
       const colors = new Map(steps.map((step) => [step.code, step.color]));
       colors.set(destination.code, '#f2ca74');

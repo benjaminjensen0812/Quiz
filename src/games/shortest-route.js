@@ -37,12 +37,16 @@ function mountRoute(slot, { roomId, playerId, refresh, gameHeader }) {
   const feedback = slot.querySelector('.route-feedback');
   const list = slot.querySelector('.route-list');
   const result = slot.querySelector('.route-result');
-  let state, map, loadingMap, pending = false;
+  let state, map, loadingMap, focusedRound, pending = false;
 
   function draw() {
     if (!map || !state) return;
     const steps = state.steps.map((step) => ({ ...step, color: colors[Math.max(0, state.players.findIndex((player) => player.id === step.player_id)) % colors.length] }));
     map.showRoute(steps, { code: state.destination });
+    if (focusedRound !== state.round) {
+      map.focusRoute(steps[0], { lat: state.destination_lat, lng: state.destination_lng });
+      focusedRound = state.round;
+    }
   }
   function tick() {
     const available = state?.phase === 'guessing' && state.turn_player === playerId && !pending;
