@@ -17,12 +17,12 @@ export const routeRound = {
   penalty: (player) => `${player.name} fik tre fejl og mistede ét liv.`,
 };
 
-function mountRoute(slot, { roomId, playerId, refresh, gameHeader }) {
+function mountRoute(slot, { roomId, playerId, refresh, gameHeader, solo }) {
   slot.innerHTML = `
     <div class="rare-layout">
       <div class="globe-stage rare-globe-stage"><div class="globe-surface" tabindex="0" role="region" aria-label="Interaktiv globus"></div><p class="globe-loading" role="status">Indlæser globussen …</p></div>
       <div class="card rare-panel"><div class="rare-heading"></div>
-        <p>Forbind landene via landegrænser med færrest mulige mellemstop.</p>
+        <p>Forbind landene via landegrænser.</p>
         <p class="route-turn" role="status"></p>
         <form class="rare-form"><label for="route-answer">Næste land</label><div class="rare-input-row"><input id="route-answer" maxlength="64" autocomplete="off" list="route-suggestions" required><datalist id="route-suggestions"></datalist><button class="button button-primary">Indsend</button></div><p class="route-feedback" role="status"></p></form>
         <h3>Ruten</h3><ol class="route-list"></ol><p class="route-result"></p>
@@ -66,7 +66,7 @@ function mountRoute(slot, { roomId, playerId, refresh, gameHeader }) {
     pending = true; tick(); feedback.textContent = '';
     try {
       const response = await partyRpc('submit_route_country', { p_room_id: roomId, p_round: state.round, p_answer: input.value.trim() });
-      feedback.textContent = response.valid ? '' : 'Landet kan ikke bruges på en korteste rute. Prøv igen.';
+      feedback.textContent = response.valid ? '' : solo ? 'Vælg et nyt land, der deler grænse med det seneste land.' : 'Landet kan ikke bruges på en korteste rute. Prøv igen.';
       if (response.valid) input.value = '';
       await refresh();
     } catch (error) { feedback.textContent = partyError(error); }

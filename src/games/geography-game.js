@@ -133,7 +133,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       if (!active) {
         const el = document.createElement('div');
         roundContent.append(el);
-        const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh, gameHeader });
+        const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh, gameHeader, solo });
         active = { el, view, type: next.type };
         views.set(next.type, active);
       }
