@@ -1,0 +1,2165 @@
+[
+  {
+    "code": "AFG",
+    "iso": "AF",
+    "region": "AS",
+    "aliases": [
+      "Afghanistan"
+    ],
+    "lat": 34.1643,
+    "lng": 66.4966
+  },
+  {
+    "code": "ALB",
+    "iso": "AL",
+    "region": "EU",
+    "aliases": [
+      "Albanien",
+      "Albania",
+      "Tirana"
+    ],
+    "lat": 40.6549,
+    "lng": 20.1138
+  },
+  {
+    "code": "DZA",
+    "iso": "DZ",
+    "region": "AF",
+    "aliases": [
+      "Algeriet",
+      "Algeria"
+    ],
+    "lat": 27.3974,
+    "lng": 2.8082
+  },
+  {
+    "code": "AND",
+    "iso": "AD",
+    "region": "EU",
+    "aliases": [
+      "Andorra"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "AGO",
+    "iso": "AO",
+    "region": "AF",
+    "aliases": [
+      "Angola"
+    ],
+    "lat": -12.1828,
+    "lng": 17.9842
+  },
+  {
+    "code": "ATG",
+    "iso": "AG",
+    "region": "NA",
+    "aliases": [
+      "Antigua og Barbuda",
+      "Antigua & Barbuda",
+      "Antigua and Barbuda"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "ARG",
+    "iso": "AR",
+    "region": "SA",
+    "aliases": [
+      "Argentina"
+    ],
+    "lat": -33.5012,
+    "lng": -64.1733
+  },
+  {
+    "code": "ARM",
+    "iso": "AM",
+    "region": "AS",
+    "aliases": [
+      "Armenien",
+      "Armenia"
+    ],
+    "lat": 40.4591,
+    "lng": 44.8006
+  },
+  {
+    "code": "AUS",
+    "iso": "AU",
+    "region": "OC",
+    "aliases": [
+      "Australien",
+      "Australia"
+    ],
+    "lat": -24.1295,
+    "lng": 134.0497
+  },
+  {
+    "code": "AUT",
+    "iso": "AT",
+    "region": "EU",
+    "aliases": [
+      "Østrig",
+      "Austria",
+      "Wien"
+    ],
+    "lat": 47.5189,
+    "lng": 14.1305
+  },
+  {
+    "code": "AZE",
+    "iso": "AZ",
+    "region": "AS",
+    "aliases": [
+      "Aserbajdsjan",
+      "Azerbaijan"
+    ],
+    "lat": 40.4024,
+    "lng": 47.211
+  },
+  {
+    "code": "BHS",
+    "iso": "BS",
+    "region": "NA",
+    "aliases": [
+      "Bahamas",
+      "Bahamas (the)"
+    ],
+    "lat": 26.4018,
+    "lng": -77.1467
+  },
+  {
+    "code": "BHR",
+    "iso": "BH",
+    "region": "AS",
+    "aliases": [
+      "Bahrain"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "BGD",
+    "iso": "BD",
+    "region": "AS",
+    "aliases": [
+      "Bangladesh"
+    ],
+    "lat": 24.215,
+    "lng": 89.685
+  },
+  {
+    "code": "BRB",
+    "iso": "BB",
+    "region": "NA",
+    "aliases": [
+      "Barbados"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "BLR",
+    "iso": "BY",
+    "region": "EU",
+    "aliases": [
+      "Belarus",
+      "Minsk"
+    ],
+    "lat": 53.8219,
+    "lng": 28.4177
+  },
+  {
+    "code": "BEL",
+    "iso": "BE",
+    "region": "EU",
+    "aliases": [
+      "Belgien",
+      "Belgium",
+      "Bruxelles"
+    ],
+    "lat": 50.7854,
+    "lng": 4.8004
+  },
+  {
+    "code": "BLZ",
+    "iso": "BZ",
+    "region": "NA",
+    "aliases": [
+      "Belize"
+    ],
+    "lat": 17.2021,
+    "lng": -88.713
+  },
+  {
+    "code": "BEN",
+    "iso": "BJ",
+    "region": "AF",
+    "aliases": [
+      "Benin",
+      "Bénin"
+    ],
+    "lat": 10.3248,
+    "lng": 2.352
+  },
+  {
+    "code": "BTN",
+    "iso": "BT",
+    "region": "AS",
+    "aliases": [
+      "Bhutan"
+    ],
+    "lat": 27.5367,
+    "lng": 90.0403
+  },
+  {
+    "code": "BOL",
+    "iso": "BO",
+    "region": "SA",
+    "aliases": [
+      "Bolivia",
+      "Bolivia (Plurinational State of)"
+    ],
+    "lat": -16.666,
+    "lng": -64.5934
+  },
+  {
+    "code": "BIH",
+    "iso": "BA",
+    "region": "EU",
+    "aliases": [
+      "Bosnien-Hercegovina",
+      "Bosnia & Herzegovina",
+      "Sarajevo",
+      "Bosnia and Herzegovina"
+    ],
+    "lat": 44.0911,
+    "lng": 18.0684
+  },
+  {
+    "code": "BWA",
+    "iso": "BW",
+    "region": "AF",
+    "aliases": [
+      "Botswana"
+    ],
+    "lat": -22.1026,
+    "lng": 24.1792
+  },
+  {
+    "code": "BRA",
+    "iso": "BR",
+    "region": "SA",
+    "aliases": [
+      "Brasilien",
+      "Brazil"
+    ],
+    "lat": -12.0987,
+    "lng": -49.5594
+  },
+  {
+    "code": "BRN",
+    "iso": "BN",
+    "region": "AS",
+    "aliases": [
+      "Brunei",
+      "Brunei Darussalam"
+    ],
+    "lat": 4.4483,
+    "lng": 114.5519
+  },
+  {
+    "code": "BGR",
+    "iso": "BG",
+    "region": "EU",
+    "aliases": [
+      "Bulgarien",
+      "Bulgaria",
+      "Sofia"
+    ],
+    "lat": 42.5088,
+    "lng": 25.1571
+  },
+  {
+    "code": "BFA",
+    "iso": "BF",
+    "region": "AF",
+    "aliases": [
+      "Burkina Faso"
+    ],
+    "lat": 12.673,
+    "lng": -1.3639
+  },
+  {
+    "code": "BDI",
+    "iso": "BI",
+    "region": "AF",
+    "aliases": [
+      "Burundi"
+    ],
+    "lat": -3.3328,
+    "lng": 29.9171
+  },
+  {
+    "code": "CPV",
+    "iso": "CV",
+    "region": "AF",
+    "aliases": [
+      "Kap Verde",
+      "Cape Verde",
+      "Cabo Verde"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "KHM",
+    "iso": "KH",
+    "region": "AS",
+    "aliases": [
+      "Cambodja",
+      "Cambodia"
+    ],
+    "lat": 12.6476,
+    "lng": 104.5049
+  },
+  {
+    "code": "CMR",
+    "iso": "CM",
+    "region": "AF",
+    "aliases": [
+      "Cameroun",
+      "Cameroon"
+    ],
+    "lat": 4.585,
+    "lng": 12.4735
+  },
+  {
+    "code": "CAN",
+    "iso": "CA",
+    "region": "NA",
+    "aliases": [
+      "Canada"
+    ],
+    "lat": 60.3243,
+    "lng": -101.9107
+  },
+  {
+    "code": "CAF",
+    "iso": "CF",
+    "region": "AF",
+    "aliases": [
+      "Den Centralafrikanske Republik",
+      "Central African Republic",
+      "Central African Republic (the)"
+    ],
+    "lat": 6.9897,
+    "lng": 20.9069
+  },
+  {
+    "code": "TCD",
+    "iso": "TD",
+    "region": "AF",
+    "aliases": [
+      "Tchad",
+      "Chad"
+    ],
+    "lat": 15.143,
+    "lng": 18.645
+  },
+  {
+    "code": "CHL",
+    "iso": "CL",
+    "region": "SA",
+    "aliases": [
+      "Chile"
+    ],
+    "lat": -38.1518,
+    "lng": -72.3189
+  },
+  {
+    "code": "CHN",
+    "iso": "CN",
+    "region": "AS",
+    "aliases": [
+      "Kina",
+      "China"
+    ],
+    "lat": 32.4982,
+    "lng": 106.3373
+  },
+  {
+    "code": "COL",
+    "iso": "CO",
+    "region": "SA",
+    "aliases": [
+      "Colombia"
+    ],
+    "lat": 3.3731,
+    "lng": -73.1743
+  },
+  {
+    "code": "COM",
+    "iso": "KM",
+    "region": "AF",
+    "aliases": [
+      "Comorerne",
+      "Comoros (the)",
+      "Comoros"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "COG",
+    "iso": "CG",
+    "region": "AF",
+    "aliases": [
+      "Congo-Brazzaville",
+      "Congo (the)",
+      "Congo"
+    ],
+    "lat": 0.1423,
+    "lng": 15.9005
+  },
+  {
+    "code": "CRI",
+    "iso": "CR",
+    "region": "NA",
+    "aliases": [
+      "Costa Rica"
+    ],
+    "lat": 10.0651,
+    "lng": -84.0779
+  },
+  {
+    "code": "HRV",
+    "iso": "HR",
+    "region": "EU",
+    "aliases": [
+      "Kroatien",
+      "Croatia",
+      "Zagreb"
+    ],
+    "lat": 45.8058,
+    "lng": 16.3724
+  },
+  {
+    "code": "CUB",
+    "iso": "CU",
+    "region": "NA",
+    "aliases": [
+      "Cuba"
+    ],
+    "lat": 21.334,
+    "lng": -77.9759
+  },
+  {
+    "code": "CYP",
+    "iso": "CY",
+    "region": "EU",
+    "aliases": [
+      "Cypern",
+      "Cyprus"
+    ],
+    "lat": 34.9133,
+    "lng": 33.0842
+  },
+  {
+    "code": "CZE",
+    "iso": "CZ",
+    "region": "EU",
+    "aliases": [
+      "Tjekkiet",
+      "Czechia",
+      "Czech Republic",
+      "Den Tjekkiske Republik",
+      "Prag"
+    ],
+    "lat": 49.8824,
+    "lng": 15.3776
+  },
+  {
+    "code": "PRK",
+    "iso": "KP",
+    "region": "AS",
+    "aliases": [
+      "Nordkorea",
+      "North Korea",
+      "DPRK",
+      "Democratic People's Republic of Korea",
+      "Democratic People's Republic of Korea (the)"
+    ],
+    "lat": 39.8853,
+    "lng": 126.4445
+  },
+  {
+    "code": "COD",
+    "iso": "CD",
+    "region": "AF",
+    "aliases": [
+      "Congo-Kinshasa",
+      "Democratic Republic of the Congo (the)",
+      "Democratic Republic of the Congo"
+    ],
+    "lat": -1.8582,
+    "lng": 23.4588
+  },
+  {
+    "code": "DNK",
+    "iso": "DK",
+    "region": "EU",
+    "aliases": [
+      "Danmark",
+      "Kongeriget Danmark",
+      "Denmark",
+      "Kingdom of Denmark",
+      "København"
+    ],
+    "lat": 55.967,
+    "lng": 9.0182
+  },
+  {
+    "code": "DJI",
+    "iso": "DJ",
+    "region": "AF",
+    "aliases": [
+      "Djibouti"
+    ],
+    "lat": 11.9763,
+    "lng": 42.4988
+  },
+  {
+    "code": "DMA",
+    "iso": "DM",
+    "region": "NA",
+    "aliases": [
+      "Dominica"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "DOM",
+    "iso": "DO",
+    "region": "NA",
+    "aliases": [
+      "Den Dominikanske Republik",
+      "Dominican Republic",
+      "Dominikanske Republik",
+      "Dominican Republic (the)"
+    ],
+    "lat": 19.1041,
+    "lng": -70.654
+  },
+  {
+    "code": "ECU",
+    "iso": "EC",
+    "region": "SA",
+    "aliases": [
+      "Ecuador"
+    ],
+    "lat": -1.2591,
+    "lng": -78.1884
+  },
+  {
+    "code": "EGY",
+    "iso": "EG",
+    "region": "AF",
+    "aliases": [
+      "Egypten",
+      "Egypt"
+    ],
+    "lat": 26.1862,
+    "lng": 29.4458
+  },
+  {
+    "code": "SLV",
+    "iso": "SV",
+    "region": "NA",
+    "aliases": [
+      "El Salvador"
+    ],
+    "lat": 13.6854,
+    "lng": -88.8901
+  },
+  {
+    "code": "GNQ",
+    "iso": "GQ",
+    "region": "AF",
+    "aliases": [
+      "Ækvatorialguinea",
+      "Equatorial Guinea"
+    ],
+    "lat": 1.646,
+    "lng": 10.366
+  },
+  {
+    "code": "ERI",
+    "iso": "ER",
+    "region": "AF",
+    "aliases": [
+      "Eritrea"
+    ],
+    "lat": 15.7874,
+    "lng": 38.2856
+  },
+  {
+    "code": "EST",
+    "iso": "EE",
+    "region": "EU",
+    "aliases": [
+      "Estland",
+      "Estonia",
+      "Tallinn"
+    ],
+    "lat": 58.7249,
+    "lng": 25.8671
+  },
+  {
+    "code": "SWZ",
+    "iso": "SZ",
+    "region": "AF",
+    "aliases": [
+      "Eswatini",
+      "Swaziland"
+    ],
+    "lat": -26.5337,
+    "lng": 31.4673
+  },
+  {
+    "code": "ETH",
+    "iso": "ET",
+    "region": "AF",
+    "aliases": [
+      "Etiopien",
+      "Ethiopia"
+    ],
+    "lat": 8.0328,
+    "lng": 39.0886
+  },
+  {
+    "code": "FJI",
+    "iso": "FJ",
+    "region": "OC",
+    "aliases": [
+      "Fiji"
+    ],
+    "lat": -17.8261,
+    "lng": 177.9754
+  },
+  {
+    "code": "FIN",
+    "iso": "FI",
+    "region": "EU",
+    "aliases": [
+      "Finland",
+      "Helsinki"
+    ],
+    "lat": 63.2524,
+    "lng": 27.2764
+  },
+  {
+    "code": "FRA",
+    "iso": "FR",
+    "region": "EU",
+    "aliases": [
+      "Frankrig",
+      "France",
+      "Paris"
+    ],
+    "lat": 46.6961,
+    "lng": 2.5523
+  },
+  {
+    "code": "GAB",
+    "iso": "GA",
+    "region": "AF",
+    "aliases": [
+      "Gabon"
+    ],
+    "lat": -0.4377,
+    "lng": 11.8359
+  },
+  {
+    "code": "GMB",
+    "iso": "GM",
+    "region": "AF",
+    "aliases": [
+      "Gambia",
+      "The Gambia",
+      "Gambia (the)"
+    ],
+    "lat": 13.6417,
+    "lng": -14.9983
+  },
+  {
+    "code": "GEO",
+    "iso": "GE",
+    "region": "AS",
+    "aliases": [
+      "Georgien",
+      "Georgia"
+    ],
+    "lat": 41.8701,
+    "lng": 43.7357
+  },
+  {
+    "code": "DEU",
+    "iso": "DE",
+    "region": "EU",
+    "aliases": [
+      "Tyskland",
+      "Germany",
+      "Berlin"
+    ],
+    "lat": 50.9617,
+    "lng": 9.6783
+  },
+  {
+    "code": "GHA",
+    "iso": "GH",
+    "region": "AF",
+    "aliases": [
+      "Ghana"
+    ],
+    "lat": 7.7176,
+    "lng": -1.0369
+  },
+  {
+    "code": "GRC",
+    "iso": "GR",
+    "region": "EU",
+    "aliases": [
+      "Grækenland",
+      "Greece",
+      "Athen"
+    ],
+    "lat": 39.4928,
+    "lng": 21.7257
+  },
+  {
+    "code": "GRD",
+    "iso": "GD",
+    "region": "NA",
+    "aliases": [
+      "Grenada"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "GTM",
+    "iso": "GT",
+    "region": "NA",
+    "aliases": [
+      "Guatemala"
+    ],
+    "lat": 14.9821,
+    "lng": -90.4971
+  },
+  {
+    "code": "GIN",
+    "iso": "GN",
+    "region": "AF",
+    "aliases": [
+      "Guinea"
+    ],
+    "lat": 10.6185,
+    "lng": -10.0164
+  },
+  {
+    "code": "GNB",
+    "iso": "GW",
+    "region": "AF",
+    "aliases": [
+      "Guinea-Bissau"
+    ],
+    "lat": 12.1637,
+    "lng": -14.5241
+  },
+  {
+    "code": "GUY",
+    "iso": "GY",
+    "region": "SA",
+    "aliases": [
+      "Guyana"
+    ],
+    "lat": 5.1243,
+    "lng": -58.9426
+  },
+  {
+    "code": "HTI",
+    "iso": "HT",
+    "region": "NA",
+    "aliases": [
+      "Haiti"
+    ],
+    "lat": 19.2638,
+    "lng": -72.2241
+  },
+  {
+    "code": "VAT",
+    "iso": "VA",
+    "region": "EU",
+    "aliases": [
+      "Vatikanstaten",
+      "Vatican City",
+      "Holy See",
+      "Vatikanet",
+      "Holy See (the) *"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "HND",
+    "iso": "HN",
+    "region": "NA",
+    "aliases": [
+      "Honduras"
+    ],
+    "lat": 14.7948,
+    "lng": -86.8876
+  },
+  {
+    "code": "HUN",
+    "iso": "HU",
+    "region": "EU",
+    "aliases": [
+      "Ungarn",
+      "Hungary",
+      "Budapest"
+    ],
+    "lat": 47.0868,
+    "lng": 19.4479
+  },
+  {
+    "code": "ISL",
+    "iso": "IS",
+    "region": "EU",
+    "aliases": [
+      "Island",
+      "Iceland",
+      "Reykjavík"
+    ],
+    "lat": 64.7793,
+    "lng": -18.6737
+  },
+  {
+    "code": "IND",
+    "iso": "IN",
+    "region": "AS",
+    "aliases": [
+      "Indien",
+      "India"
+    ],
+    "lat": 22.6869,
+    "lng": 79.3581
+  },
+  {
+    "code": "IDN",
+    "iso": "ID",
+    "region": "AS",
+    "aliases": [
+      "Indonesien",
+      "Indonesia"
+    ],
+    "lat": -0.9544,
+    "lng": 101.8929
+  },
+  {
+    "code": "IRN",
+    "iso": "IR",
+    "region": "AS",
+    "aliases": [
+      "Iran",
+      "Iran (Islamic Republic of)"
+    ],
+    "lat": 32.1662,
+    "lng": 54.9315
+  },
+  {
+    "code": "IRQ",
+    "iso": "IQ",
+    "region": "AS",
+    "aliases": [
+      "Irak",
+      "Iraq"
+    ],
+    "lat": 33.094,
+    "lng": 43.2618
+  },
+  {
+    "code": "IRL",
+    "iso": "IE",
+    "region": "EU",
+    "aliases": [
+      "Irland",
+      "Ireland",
+      "Dublin"
+    ],
+    "lat": 53.0787,
+    "lng": -7.7986
+  },
+  {
+    "code": "ISR",
+    "iso": "IL",
+    "region": "AS",
+    "aliases": [
+      "Israel"
+    ],
+    "lat": 30.9111,
+    "lng": 34.8479
+  },
+  {
+    "code": "ITA",
+    "iso": "IT",
+    "region": "EU",
+    "aliases": [
+      "Italien",
+      "Italy",
+      "Rom"
+    ],
+    "lat": 44.7325,
+    "lng": 11.0769
+  },
+  {
+    "code": "CIV",
+    "iso": "CI",
+    "region": "AF",
+    "aliases": [
+      "Elfenbenskysten",
+      "Côte d’Ivoire",
+      "Ivory Coast",
+      "Cote d Ivoire"
+    ],
+    "lat": 7.4914,
+    "lng": -5.5686
+  },
+  {
+    "code": "JAM",
+    "iso": "JM",
+    "region": "NA",
+    "aliases": [
+      "Jamaica"
+    ],
+    "lat": 18.1371,
+    "lng": -77.3188
+  },
+  {
+    "code": "JPN",
+    "iso": "JP",
+    "region": "AS",
+    "aliases": [
+      "Japan"
+    ],
+    "lat": 36.1425,
+    "lng": 138.4422
+  },
+  {
+    "code": "JOR",
+    "iso": "JO",
+    "region": "AS",
+    "aliases": [
+      "Jordan"
+    ],
+    "lat": 30.805,
+    "lng": 36.376
+  },
+  {
+    "code": "KAZ",
+    "iso": "KZ",
+    "region": "AS",
+    "aliases": [
+      "Kasakhstan",
+      "Kazakhstan"
+    ],
+    "lat": 49.0541,
+    "lng": 68.6855
+  },
+  {
+    "code": "KEN",
+    "iso": "KE",
+    "region": "AF",
+    "aliases": [
+      "Kenya"
+    ],
+    "lat": 0.549,
+    "lng": 37.9076
+  },
+  {
+    "code": "KIR",
+    "iso": "KI",
+    "region": "OC",
+    "aliases": [
+      "Kiribati"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "KWT",
+    "iso": "KW",
+    "region": "AS",
+    "aliases": [
+      "Kuwait"
+    ],
+    "lat": 29.4136,
+    "lng": 47.314
+  },
+  {
+    "code": "KGZ",
+    "iso": "KG",
+    "region": "AS",
+    "aliases": [
+      "Kirgisistan",
+      "Kyrgyzstan"
+    ],
+    "lat": 41.6685,
+    "lng": 74.5326
+  },
+  {
+    "code": "LAO",
+    "iso": "LA",
+    "region": "AS",
+    "aliases": [
+      "Laos",
+      "Lao People's Democratic Republic (the)",
+      "Lao People's Democratic Republic"
+    ],
+    "lat": 19.4318,
+    "lng": 102.5339
+  },
+  {
+    "code": "LVA",
+    "iso": "LV",
+    "region": "EU",
+    "aliases": [
+      "Letland",
+      "Latvia",
+      "Riga"
+    ],
+    "lat": 57.0669,
+    "lng": 25.4587
+  },
+  {
+    "code": "LBN",
+    "iso": "LB",
+    "region": "AS",
+    "aliases": [
+      "Libanon",
+      "Lebanon"
+    ],
+    "lat": 34.1334,
+    "lng": 35.9929
+  },
+  {
+    "code": "LSO",
+    "iso": "LS",
+    "region": "AF",
+    "aliases": [
+      "Lesotho"
+    ],
+    "lat": -29.4802,
+    "lng": 28.2466
+  },
+  {
+    "code": "LBR",
+    "iso": "LR",
+    "region": "AF",
+    "aliases": [
+      "Liberia"
+    ],
+    "lat": 6.4472,
+    "lng": -9.4604
+  },
+  {
+    "code": "LBY",
+    "iso": "LY",
+    "region": "AF",
+    "aliases": [
+      "Libyen",
+      "Libya"
+    ],
+    "lat": 26.6389,
+    "lng": 18.011
+  },
+  {
+    "code": "LIE",
+    "iso": "LI",
+    "region": "EU",
+    "aliases": [
+      "Liechtenstein"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "LTU",
+    "iso": "LT",
+    "region": "EU",
+    "aliases": [
+      "Litauen",
+      "Lithuania",
+      "Vilnius"
+    ],
+    "lat": 55.1037,
+    "lng": 24.0899
+  },
+  {
+    "code": "LUX",
+    "iso": "LU",
+    "region": "EU",
+    "aliases": [
+      "Luxembourg"
+    ],
+    "lat": 49.7337,
+    "lng": 6.0776
+  },
+  {
+    "code": "MDG",
+    "iso": "MG",
+    "region": "AF",
+    "aliases": [
+      "Madagascar"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "MWI",
+    "iso": "MW",
+    "region": "AF",
+    "aliases": [
+      "Malawi"
+    ],
+    "lat": -13.3867,
+    "lng": 33.6081
+  },
+  {
+    "code": "MYS",
+    "iso": "MY",
+    "region": "AS",
+    "aliases": [
+      "Malaysia"
+    ],
+    "lat": 2.5287,
+    "lng": 113.8371
+  },
+  {
+    "code": "MDV",
+    "iso": "MV",
+    "region": "AS",
+    "aliases": [
+      "Maldiverne",
+      "Maldives",
+      "Malediverne"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "MLI",
+    "iso": "ML",
+    "region": "AF",
+    "aliases": [
+      "Mali"
+    ],
+    "lat": 18.6927,
+    "lng": -2.0385
+  },
+  {
+    "code": "MLT",
+    "iso": "MT",
+    "region": "EU",
+    "aliases": [
+      "Malta"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "MHL",
+    "iso": "MH",
+    "region": "OC",
+    "aliases": [
+      "Marshalløerne",
+      "Marshall Islands (the)",
+      "Marshall Islands"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "MRT",
+    "iso": "MR",
+    "region": "AF",
+    "aliases": [
+      "Mauretanien",
+      "Mauritania"
+    ],
+    "lat": 19.5871,
+    "lng": -9.7403
+  },
+  {
+    "code": "MUS",
+    "iso": "MU",
+    "region": "AF",
+    "aliases": [
+      "Mauritius"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "MEX",
+    "iso": "MX",
+    "region": "NA",
+    "aliases": [
+      "Mexico"
+    ],
+    "lat": 23.92,
+    "lng": -102.2894
+  },
+  {
+    "code": "FSM",
+    "iso": "FM",
+    "region": "OC",
+    "aliases": [
+      "Mikronesien",
+      "Micronesia (Federated States of)"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "MCO",
+    "iso": "MC",
+    "region": "EU",
+    "aliases": [
+      "Monaco"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "MNG",
+    "iso": "MN",
+    "region": "AS",
+    "aliases": [
+      "Mongoliet",
+      "Mongolia"
+    ],
+    "lat": 45.9975,
+    "lng": 104.1504
+  },
+  {
+    "code": "MNE",
+    "iso": "ME",
+    "region": "EU",
+    "aliases": [
+      "Montenegro",
+      "Podgorica"
+    ],
+    "lat": 42.8031,
+    "lng": 19.1437
+  },
+  {
+    "code": "MAR",
+    "iso": "MA",
+    "region": "AF",
+    "aliases": [
+      "Marokko",
+      "Morocco"
+    ],
+    "lat": 31.6507,
+    "lng": -7.1873
+  },
+  {
+    "code": "MOZ",
+    "iso": "MZ",
+    "region": "AF",
+    "aliases": [
+      "Mozambique"
+    ],
+    "lat": -13.9432,
+    "lng": 37.8379
+  },
+  {
+    "code": "MMR",
+    "iso": "MM",
+    "region": "AS",
+    "aliases": [
+      "Myanmar (Burma)",
+      "Burma",
+      "Myanmar"
+    ],
+    "lat": 21.5739,
+    "lng": 95.8045
+  },
+  {
+    "code": "NAM",
+    "iso": "NA",
+    "region": "AF",
+    "aliases": [
+      "Namibia"
+    ],
+    "lat": -20.5753,
+    "lng": 17.1082
+  },
+  {
+    "code": "NRU",
+    "iso": "NR",
+    "region": "OC",
+    "aliases": [
+      "Nauru"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "NPL",
+    "iso": "NP",
+    "region": "AS",
+    "aliases": [
+      "Nepal"
+    ],
+    "lat": 28.2979,
+    "lng": 83.6399
+  },
+  {
+    "code": "NLD",
+    "iso": "NL",
+    "region": "EU",
+    "aliases": [
+      "Nederlandene",
+      "Netherlands",
+      "Holland",
+      "The Netherlands",
+      "Amsterdam",
+      "Netherlands (the)"
+    ],
+    "lat": 52.4222,
+    "lng": 5.6114
+  },
+  {
+    "code": "NZL",
+    "iso": "NZ",
+    "region": "OC",
+    "aliases": [
+      "New Zealand"
+    ],
+    "lat": -41.5516,
+    "lng": 172.9508
+  },
+  {
+    "code": "NIC",
+    "iso": "NI",
+    "region": "NA",
+    "aliases": [
+      "Nicaragua"
+    ],
+    "lat": 12.6707,
+    "lng": -85.0693
+  },
+  {
+    "code": "NER",
+    "iso": "NE",
+    "region": "AF",
+    "aliases": [
+      "Niger",
+      "Niger (the)"
+    ],
+    "lat": 17.4462,
+    "lng": 9.5044
+  },
+  {
+    "code": "NGA",
+    "iso": "NG",
+    "region": "AF",
+    "aliases": [
+      "Nigeria"
+    ],
+    "lat": 9.4398,
+    "lng": 7.5032
+  },
+  {
+    "code": "MKD",
+    "iso": "MK",
+    "region": "EU",
+    "aliases": [
+      "Nordmakedonien",
+      "North Macedonia",
+      "Skopje"
+    ],
+    "lat": 41.5582,
+    "lng": 21.5558
+  },
+  {
+    "code": "NOR",
+    "iso": "NO",
+    "region": "EU",
+    "aliases": [
+      "Norge",
+      "Norway",
+      "Oslo"
+    ],
+    "lat": 61.3571,
+    "lng": 9.68
+  },
+  {
+    "code": "OMN",
+    "iso": "OM",
+    "region": "AS",
+    "aliases": [
+      "Oman"
+    ],
+    "lat": 22.1204,
+    "lng": 57.3366
+  },
+  {
+    "code": "PAK",
+    "iso": "PK",
+    "region": "AS",
+    "aliases": [
+      "Pakistan"
+    ],
+    "lat": 29.3284,
+    "lng": 68.5456
+  },
+  {
+    "code": "PLW",
+    "iso": "PW",
+    "region": "OC",
+    "aliases": [
+      "Palau"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "PAN",
+    "iso": "PA",
+    "region": "NA",
+    "aliases": [
+      "Panama"
+    ],
+    "lat": 8.722,
+    "lng": -80.3521
+  },
+  {
+    "code": "PNG",
+    "iso": "PG",
+    "region": "OC",
+    "aliases": [
+      "Papua Ny Guinea",
+      "Papua New Guinea"
+    ],
+    "lat": -5.6953,
+    "lng": 143.9102
+  },
+  {
+    "code": "PRY",
+    "iso": "PY",
+    "region": "SA",
+    "aliases": [
+      "Paraguay"
+    ],
+    "lat": -21.6745,
+    "lng": -60.1464
+  },
+  {
+    "code": "PER",
+    "iso": "PE",
+    "region": "SA",
+    "aliases": [
+      "Peru"
+    ],
+    "lat": -12.9767,
+    "lng": -72.9002
+  },
+  {
+    "code": "PHL",
+    "iso": "PH",
+    "region": "AS",
+    "aliases": [
+      "Filippinerne",
+      "Philippines",
+      "Philippines (the)"
+    ],
+    "lat": 11.198,
+    "lng": 122.465
+  },
+  {
+    "code": "POL",
+    "iso": "PL",
+    "region": "EU",
+    "aliases": [
+      "Polen",
+      "Poland",
+      "Warszawa"
+    ],
+    "lat": 51.9903,
+    "lng": 19.4905
+  },
+  {
+    "code": "PRT",
+    "iso": "PT",
+    "region": "EU",
+    "aliases": [
+      "Portugal",
+      "Lissabon"
+    ],
+    "lat": 39.6067,
+    "lng": -8.2718
+  },
+  {
+    "code": "QAT",
+    "iso": "QA",
+    "region": "AS",
+    "aliases": [
+      "Qatar"
+    ],
+    "lat": 25.2374,
+    "lng": 51.1435
+  },
+  {
+    "code": "KOR",
+    "iso": "KR",
+    "region": "AS",
+    "aliases": [
+      "Sydkorea",
+      "South Korea",
+      "Republic of Korea",
+      "Republic of Korea (the)"
+    ],
+    "lat": 36.3849,
+    "lng": 128.1295
+  },
+  {
+    "code": "MDA",
+    "iso": "MD",
+    "region": "EU",
+    "aliases": [
+      "Moldova",
+      "Republikken Moldova",
+      "Moldavien",
+      "Chișinău",
+      "Republic of Moldova (the)",
+      "Republic of Moldova"
+    ],
+    "lat": 47.435,
+    "lng": 28.4879
+  },
+  {
+    "code": "ROU",
+    "iso": "RO",
+    "region": "EU",
+    "aliases": [
+      "Rumænien",
+      "Romania",
+      "Bukarest"
+    ],
+    "lat": 45.7332,
+    "lng": 24.9726
+  },
+  {
+    "code": "RUS",
+    "iso": "RU",
+    "region": "EU",
+    "aliases": [
+      "Rusland",
+      "Russia",
+      "Den Russiske Føderation",
+      "Russian Federation",
+      "Moskva",
+      "Russian Federation (the)"
+    ],
+    "lat": 58.2494,
+    "lng": 44.6865
+  },
+  {
+    "code": "RWA",
+    "iso": "RW",
+    "region": "AF",
+    "aliases": [
+      "Rwanda"
+    ],
+    "lat": -1.8972,
+    "lng": 30.1039
+  },
+  {
+    "code": "KNA",
+    "iso": "KN",
+    "region": "NA",
+    "aliases": [
+      "Saint Kitts og Nevis",
+      "St. Kitts & Nevis",
+      "St Kitts og Nevis",
+      "Saint Kitts and Nevis",
+      "St Kitts and Nevis"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "LCA",
+    "iso": "LC",
+    "region": "NA",
+    "aliases": [
+      "Saint Lucia",
+      "St. Lucia",
+      "St Lucia",
+      "Sankt Lucia"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "VCT",
+    "iso": "VC",
+    "region": "NA",
+    "aliases": [
+      "Saint Vincent og Grenadinerne",
+      "St. Vincent & Grenadines",
+      "St Vincent og Grenadinerne",
+      "St Vincent and the Grenadines",
+      "Saint Vincent and the Grenadines"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "WSM",
+    "iso": "WS",
+    "region": "OC",
+    "aliases": [
+      "Samoa"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "SMR",
+    "iso": "SM",
+    "region": "EU",
+    "aliases": [
+      "San Marino"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "STP",
+    "iso": "ST",
+    "region": "AF",
+    "aliases": [
+      "São Tomé og Príncipe",
+      "Sao Tome and Principe"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "SAU",
+    "iso": "SA",
+    "region": "AS",
+    "aliases": [
+      "Saudi-Arabien",
+      "Saudi Arabia"
+    ],
+    "lat": 23.8069,
+    "lng": 44.6996
+  },
+  {
+    "code": "SEN",
+    "iso": "SN",
+    "region": "AF",
+    "aliases": [
+      "Senegal"
+    ],
+    "lat": 15.1381,
+    "lng": -14.7786
+  },
+  {
+    "code": "SRB",
+    "iso": "RS",
+    "region": "EU",
+    "aliases": [
+      "Serbien",
+      "Serbia",
+      "Beograd"
+    ],
+    "lat": 44.1899,
+    "lng": 20.788
+  },
+  {
+    "code": "SYC",
+    "iso": "SC",
+    "region": "AF",
+    "aliases": [
+      "Seychellerne",
+      "Seychelles"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "SLE",
+    "iso": "SL",
+    "region": "AF",
+    "aliases": [
+      "Sierra Leone"
+    ],
+    "lat": 8.6174,
+    "lng": -11.7637
+  },
+  {
+    "code": "SGP",
+    "iso": "SG",
+    "region": "AS",
+    "aliases": [
+      "Singapore"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "SVK",
+    "iso": "SK",
+    "region": "EU",
+    "aliases": [
+      "Slovakiet",
+      "Slovakia",
+      "Bratislava"
+    ],
+    "lat": 48.734,
+    "lng": 19.0499
+  },
+  {
+    "code": "SVN",
+    "iso": "SI",
+    "region": "EU",
+    "aliases": [
+      "Slovenien",
+      "Slovenia",
+      "Ljubljana"
+    ],
+    "lat": 46.0608,
+    "lng": 14.9153
+  },
+  {
+    "code": "SLB",
+    "iso": "SB",
+    "region": "OC",
+    "aliases": [
+      "Salomonøerne",
+      "Solomon Islands"
+    ],
+    "lat": -8.0295,
+    "lng": 159.1705
+  },
+  {
+    "code": "SOM",
+    "iso": "SO",
+    "region": "AF",
+    "aliases": [
+      "Somalia"
+    ],
+    "lat": 3.5689,
+    "lng": 45.1924
+  },
+  {
+    "code": "ZAF",
+    "iso": "ZA",
+    "region": "AF",
+    "aliases": [
+      "Sydafrika",
+      "South Africa"
+    ],
+    "lat": -29.7088,
+    "lng": 23.6657
+  },
+  {
+    "code": "SSD",
+    "iso": "SS",
+    "region": "AF",
+    "aliases": [
+      "Sydsudan",
+      "South Sudan"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "ESP",
+    "iso": "ES",
+    "region": "EU",
+    "aliases": [
+      "Spanien",
+      "Spain",
+      "Madrid"
+    ],
+    "lat": 40.091,
+    "lng": -3.4647
+  },
+  {
+    "code": "LKA",
+    "iso": "LK",
+    "region": "AS",
+    "aliases": [
+      "Sri Lanka",
+      "Ceylon"
+    ],
+    "lat": 7.5811,
+    "lng": 80.7048
+  },
+  {
+    "code": "PSE",
+    "iso": "PS",
+    "region": "AS",
+    "aliases": [
+      "Palæstina",
+      "Palestinian Territories",
+      "De palæstinensiske områder",
+      "Palestine",
+      "Staten Palæstina",
+      "State of Palestine",
+      "State of Palestine (the) *"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "SDN",
+    "iso": "SD",
+    "region": "AF",
+    "aliases": [
+      "Sudan",
+      "Sudan (the)"
+    ],
+    "lat": 16.3307,
+    "lng": 29.2607
+  },
+  {
+    "code": "SUR",
+    "iso": "SR",
+    "region": "SA",
+    "aliases": [
+      "Surinam",
+      "Suriname"
+    ],
+    "lat": 4.144,
+    "lng": -55.9109
+  },
+  {
+    "code": "SWE",
+    "iso": "SE",
+    "region": "EU",
+    "aliases": [
+      "Sverige",
+      "Sweden",
+      "Stockholm"
+    ],
+    "lat": 65.8592,
+    "lng": 19.0171
+  },
+  {
+    "code": "CHE",
+    "iso": "CH",
+    "region": "EU",
+    "aliases": [
+      "Schweiz",
+      "Switzerland",
+      "Bern"
+    ],
+    "lat": 46.7191,
+    "lng": 7.464
+  },
+  {
+    "code": "SYR",
+    "iso": "SY",
+    "region": "AS",
+    "aliases": [
+      "Syrien",
+      "Syria",
+      "Syrian Arab Republic (the)",
+      "Syrian Arab Republic"
+    ],
+    "lat": 35.0066,
+    "lng": 38.2778
+  },
+  {
+    "code": "TJK",
+    "iso": "TJ",
+    "region": "AS",
+    "aliases": [
+      "Tadsjikistan",
+      "Tajikistan"
+    ],
+    "lat": 38.1998,
+    "lng": 72.5873
+  },
+  {
+    "code": "THA",
+    "iso": "TH",
+    "region": "AS",
+    "aliases": [
+      "Thailand"
+    ],
+    "lat": 15.4597,
+    "lng": 101.0732
+  },
+  {
+    "code": "TLS",
+    "iso": "TL",
+    "region": "OC",
+    "aliases": [
+      "Østtimor",
+      "Timor-Leste",
+      "East Timor",
+      "Timor Leste"
+    ],
+    "lat": -8.8037,
+    "lng": 125.8547
+  },
+  {
+    "code": "TGO",
+    "iso": "TG",
+    "region": "AF",
+    "aliases": [
+      "Togo"
+    ],
+    "lat": 8.8072,
+    "lng": 1.0581
+  },
+  {
+    "code": "TON",
+    "iso": "TO",
+    "region": "OC",
+    "aliases": [
+      "Tonga"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "TTO",
+    "iso": "TT",
+    "region": "NA",
+    "aliases": [
+      "Trinidad og Tobago",
+      "Trinidad & Tobago",
+      "Trinidad and Tobago"
+    ],
+    "lat": 10.4283,
+    "lng": -61.3305
+  },
+  {
+    "code": "TUN",
+    "iso": "TN",
+    "region": "AF",
+    "aliases": [
+      "Tunesien",
+      "Tunisia"
+    ],
+    "lat": 33.6873,
+    "lng": 9.0079
+  },
+  {
+    "code": "TUR",
+    "iso": "TR",
+    "region": "AS",
+    "aliases": [
+      "Tyrkiet",
+      "Türkiye",
+      "Turkey"
+    ],
+    "lat": 39.3454,
+    "lng": 34.5083
+  },
+  {
+    "code": "TKM",
+    "iso": "TM",
+    "region": "AS",
+    "aliases": [
+      "Turkmenistan"
+    ],
+    "lat": 39.8552,
+    "lng": 58.6766
+  },
+  {
+    "code": "TUV",
+    "iso": "TV",
+    "region": "OC",
+    "aliases": [
+      "Tuvalu"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "UGA",
+    "iso": "UG",
+    "region": "AF",
+    "aliases": [
+      "Uganda"
+    ],
+    "lat": 1.9726,
+    "lng": 32.9486
+  },
+  {
+    "code": "UKR",
+    "iso": "UA",
+    "region": "EU",
+    "aliases": [
+      "Ukraine",
+      "Kyiv"
+    ],
+    "lat": 49.7247,
+    "lng": 32.1409
+  },
+  {
+    "code": "ARE",
+    "iso": "AE",
+    "region": "AS",
+    "aliases": [
+      "De Forenede Arabiske Emirater",
+      "United Arab Emirates",
+      "UAE",
+      "De Forenede Emirater",
+      "United Arab Emirates (the)"
+    ],
+    "lat": 23.4663,
+    "lng": 54.5473
+  },
+  {
+    "code": "GBR",
+    "iso": "GB",
+    "region": "EU",
+    "aliases": [
+      "Storbritannien",
+      "United Kingdom",
+      "UK",
+      "Great Britain",
+      "Det Forenede Kongerige",
+      "London",
+      "United Kingdom of Great Britain and Northern Ireland (the)",
+      "United Kingdom of Great Britain and Northern Ireland"
+    ],
+    "lat": 54.4027,
+    "lng": -2.1163
+  },
+  {
+    "code": "TZA",
+    "iso": "TZ",
+    "region": "AF",
+    "aliases": [
+      "United Republic of Tanzania (the)",
+      "United Republic of Tanzania"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "code": "USA",
+    "iso": "US",
+    "region": "NA",
+    "aliases": [
+      "USA",
+      "United States",
+      "Amerikas Forenede Stater",
+      "United States of America",
+      "US",
+      "United States of America (the)"
+    ],
+    "lat": 39.5385,
+    "lng": -97.4826
+  },
+  {
+    "code": "URY",
+    "iso": "UY",
+    "region": "SA",
+    "aliases": [
+      "Uruguay"
+    ],
+    "lat": -32.9611,
+    "lng": -55.9669
+  },
+  {
+    "code": "UZB",
+    "iso": "UZ",
+    "region": "AS",
+    "aliases": [
+      "Usbekistan",
+      "Uzbekistan"
+    ],
+    "lat": 41.6936,
+    "lng": 64.0054
+  },
+  {
+    "code": "VUT",
+    "iso": "VU",
+    "region": "OC",
+    "aliases": [
+      "Vanuatu"
+    ],
+    "lat": -15.3715,
+    "lng": 166.9088
+  },
+  {
+    "code": "VEN",
+    "iso": "VE",
+    "region": "SA",
+    "aliases": [
+      "Venezuela",
+      "Venezuela (Bolivarian Republic of)"
+    ],
+    "lat": 7.1825,
+    "lng": -64.5994
+  },
+  {
+    "code": "VNM",
+    "iso": "VN",
+    "region": "AS",
+    "aliases": [
+      "Vietnam",
+      "Viet Nam"
+    ],
+    "lat": 21.7154,
+    "lng": 105.3873
+  },
+  {
+    "code": "YEM",
+    "iso": "YE",
+    "region": "AS",
+    "aliases": [
+      "Yemen"
+    ],
+    "lat": 15.3282,
+    "lng": 45.8744
+  },
+  {
+    "code": "ZMB",
+    "iso": "ZM",
+    "region": "AF",
+    "aliases": [
+      "Zambia"
+    ],
+    "lat": -14.6608,
+    "lng": 26.3953
+  },
+  {
+    "code": "ZWE",
+    "iso": "ZW",
+    "region": "AF",
+    "aliases": [
+      "Zimbabwe"
+    ],
+    "lat": -18.9116,
+    "lng": 29.9254
+  }
+]

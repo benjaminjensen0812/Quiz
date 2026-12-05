@@ -86,3 +86,7 @@ Databasetesten [top10.sql](supabase/tests/top10.sql) opretter midlertidige rum o
 Tilfældige geografispørgsmål kræver [migrationen til tilfældige træk](supabase/migrations/20261205150000_random_geography_questions.sql) efter de øvrige migrationer. Hver runde trækker blandt de valgte typer og den aktuelle spørgsmålspulje, så et spørgsmål også kan dukke op igen kort efter.
 
 De 20 ekstra Top 10-lister med lande, byer, naturområder og anlæg kræver [migrationen til de ekstra lister](supabase/migrations/20261205160000_extra_top10_questions.sql), efter de foregående migrationer. Kilder, facit og aliaser findes i [top10-extra-questions.json](src/data/top10-extra-questions.json). Listerne indgår automatisk i den eksisterende tilfældige Top 10-pulje i singleplayer og party. Steder, som ikke er lande, vises som tekstsvar uden markering på globussen.
+
+### Name all countries
+
+Landespillet åbnes fra Name alle og kører lokalt i browseren uden Supabase. Verdensdelsinddelingen i `src/data/name-all-countries.json` følger FN's M49-regioner for de 193 FN-medlemslande samt Vatikanstaten og Palæstina; områder, der går på tværs af verdensdele, er kun med i én region. Data bygger på DataHubs landekoder, og eksisterende danske navne og aliaser genbruges. Kortpolygonerne kommer fra projektets eksisterende GeoJSON; meget små lande kan mangle en synlig polygon, men tæller stadig i spillet.
