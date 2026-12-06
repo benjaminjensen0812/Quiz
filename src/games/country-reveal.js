@@ -1,6 +1,7 @@
 import { partyError, partyRpc } from '../supabase.js';
 import { geoMercator, geoPath } from 'd3-geo';
 import answerNames from '../data/answer-names.json';
+import { setupAnswerSuggestions } from './answer-suggestions.js';
 import './rare-answer.css';
 import './country-reveal.css';
 
@@ -18,7 +19,7 @@ export const countryRevealRound={
     slot.innerHTML=`<div class="rare-layout country-reveal-layout"><div class="country-outline-stage"><svg viewBox="0 0 640 480" role="img" aria-label="Omrids af et ukendt land"><path></path></svg><p class="country-outline-loading" role="status">Indlæser omridset …</p></div><div class="card rare-panel"><div class="rare-heading"></div><p class="country-reveal-step"></p><ol class="country-reveal-clues"></ol><form class="rare-form country-reveal-form"><label for="country-reveal-answer">Skriv et land</label><div class="rare-input-row"><input id="country-reveal-answer" maxlength="64" autocomplete="off" list="country-reveal-options" required><datalist id="country-reveal-options"></datalist><button class="button button-primary">Indsend svar</button></div></form><p class="country-reveal-feedback" role="status" aria-live="polite"></p><div class="country-reveal-result" hidden><img alt="" width="96" height="64"><strong></strong></div></div></div>`;
     slot.querySelector('.rare-heading').append(gameHeader);
     const path=slot.querySelector('path'),loading=slot.querySelector('.country-outline-loading'),step=slot.querySelector('.country-reveal-step'),clues=slot.querySelector('.country-reveal-clues'),form=slot.querySelector('form'),input=slot.querySelector('input'),submit=form.querySelector('button'),feedback=slot.querySelector('.country-reveal-feedback'),result=slot.querySelector('.country-reveal-result'),flag=result.querySelector('img');
-    slot.querySelector('datalist').replaceChildren(...answerNames.countries.map(name=>{const option=document.createElement('option');option.value=name;return option;}));
+    setupAnswerSuggestions(input, answerNames.countries);
     let state,pending=false,renderedCode;
     function tick(){const me=state?.players.find(p=>p.id===playerId);const available=state?.phase==='guessing' && me?.lives>0 && !me.locked && !pending;input.disabled=!available;submit.disabled=!available || !input.value.trim();}
     input.addEventListener('input',tick);

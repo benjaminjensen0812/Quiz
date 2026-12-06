@@ -134,12 +134,12 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
     suggestions.hidden = options.length === 0;
     input.setAttribute('aria-expanded', String(options.length > 0));
   }
-  function choose(index) {
+  function choose(index, submit = true) {
     input.value = options[index];
     suggestions.hidden = true;
     input.setAttribute('aria-expanded', 'false');
     tick();
-    form.requestSubmit();
+    if (submit) form.requestSubmit();
   }
   input.addEventListener('keydown', (event) => {
     if (suggestions.hidden) return;
@@ -147,8 +147,8 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
       event.preventDefault();
       selectedIndex = (selectedIndex + (event.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length;
       [...suggestions.children].forEach((option, index) => option.setAttribute('aria-selected', String(index === selectedIndex)));
-    } else if (event.key === 'Enter' || event.key === 'Tab') {
-      event.preventDefault(); choose(selectedIndex);
+    } else if (event.key === 'Enter' || (event.key === 'Tab' && !event.shiftKey)) {
+      event.preventDefault(); choose(selectedIndex, event.key === 'Enter');
     } else if (event.key === 'Escape') {
       suggestions.hidden = true; input.setAttribute('aria-expanded', 'false');
     }

@@ -2,7 +2,8 @@
 .rare-form { display: grid; gap: .7rem; }
 .rare-form p { margin: 0; }
 .rare-form label { font-size: .88rem; font-weight: 650; }
-.rare-input-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; }
+.rare-input-row { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; }
+.input-suggestions { position: absolute; z-index: 4; top: calc(100% + .25rem); left: 0; width: 100%; }
 #rare-status:empty { display: none; }
 #rare-status { color: var(--accent); min-height: 1.25em; }
 #rare-status[data-error="true"] { color: var(--error); }

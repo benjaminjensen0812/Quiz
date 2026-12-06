@@ -1,6 +1,7 @@
 import { partyError, partyRpc } from '../supabase.js';
 import './rare-answer.css';
 import answerNames from '../data/answer-names.json';
+import { setupAnswerSuggestions } from './answer-suggestions.js';
 
 const colors = ['#7cbbe4', '#ef917b'];
 
@@ -34,11 +35,7 @@ function mountRoute(slot, { roomId, playerId, refresh, gameHeader, solo }) {
   const turn = slot.querySelector('.route-turn');
   const form = slot.querySelector('form');
   const input = slot.querySelector('input');
-  slot.querySelector('#route-suggestions').replaceChildren(...answerNames.countries.map((name) => {
-    const option = document.createElement('option');
-    option.value = name;
-    return option;
-  }));
+  setupAnswerSuggestions(input, answerNames.countries);
   const button = form.querySelector('button');
   const feedback = slot.querySelector('.route-feedback');
   const list = slot.querySelector('.route-list');

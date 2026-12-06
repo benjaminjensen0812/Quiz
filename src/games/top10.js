@@ -1,5 +1,6 @@
 import { partyError, partyRpc } from '../supabase.js';
 import answerNames from '../data/answer-names.json';
+import { setupAnswerSuggestions } from './answer-suggestions.js';
 import './rare-answer.css';
 
 const colors = ['#7cbbe4', '#ef917b'];
@@ -17,7 +18,7 @@ export const top10Round = {
     slot.innerHTML = `<div class="rare-layout"><div class="globe-stage rare-globe-stage"><div class="globe-surface" tabindex="0" role="region" aria-label="Interaktiv globus"></div><p class="globe-loading" role="status">Indlæser globussen …</p></div><div class="card rare-panel top10-panel"><button type="button" class="top10-sound" aria-label="Slå lyd fra" title="Slå lyd fra" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="12" width="4" height="7" rx="2"/><rect x="17" y="12" width="4" height="7" rx="2"/><path class="top10-sound-slash" d="M4 4l16 16"/></svg></button><div class="rare-heading"></div><p class="top10-turn" role="status"></p><form class="rare-form"><label for="top10-answer">Skriv dit svar</label><div class="rare-input-row"><input id="top10-answer" maxlength="140" autocomplete="off" list="top10-suggestions" required><datalist id="top10-suggestions"></datalist><button class="button button-primary">Indsend</button></div></form><p class="top10-feedback" role="status"></p><button type="button" class="button button-outline top10-reveal" hidden>Vis facit</button><ol class="top10-list"></ol></div></div>`;
     slot.querySelector('.rare-heading').append(gameHeader);
     const surface=slot.querySelector('.globe-surface'), loading=slot.querySelector('.globe-loading'), turn=slot.querySelector('.top10-turn'), form=slot.querySelector('form'), input=slot.querySelector('input'), button=form.querySelector('button'), feedback=slot.querySelector('.top10-feedback'), list=slot.querySelector('.top10-list'), reveal=slot.querySelector('.top10-reveal');
-    slot.querySelector('datalist').replaceChildren(...answerNames.countries.map(name => { const option=document.createElement('option'); option.value=name; return option; }));
+    setupAnswerSuggestions(input, answerNames.countries);
     let state, map, loadingMap, pending=false, previousCodes=new Set();
     let sound, soundEnabled=true, animating=false, animationToken=0;
     const soundButton=slot.querySelector('.top10-sound');
