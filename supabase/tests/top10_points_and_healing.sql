@@ -8,6 +8,7 @@ begin
  perform set_config('request.jwt.claim.sub',guest::text,true); perform public.join_party('geografi',invite,'Gæst');
  perform set_config('request.jwt.claim.sub',third::text,true); perform public.join_party('geografi',invite,'Tredje');
  perform set_config('request.jwt.claim.sub',host::text,true); perform public.start_geography_game(room);
+ update private.top10_rounds set question_id='befolkning-verdensbanken-2023' where room_id=room;
  select q.answers,q.id into answers,question from private.top10_rounds r join private.top10_questions q on q.id=r.question_id where r.room_id=room;
  update private.globe_players set lives=3 where room_id=room and player_id=host;
  update private.top10_rounds set found=jsonb_build_object(answers[1],host,answers[2],host,answers[3],host),turn_player=host where room_id=room;
