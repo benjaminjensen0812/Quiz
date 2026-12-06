@@ -1,0 +1,206 @@
+{
+  "source": "https://www.worldometers.info/geography/largest-countries-in-the-world/",
+  "scope": "20 største selvstændige lande målt på samlet areal; territorier udeladt",
+  "countries": [
+    {
+      "code": "RUS",
+      "iso": "ru",
+      "clues": [
+        "Ligger i Europa og Asien",
+        "Landet strækker sig over flere tidszoner",
+        "Har grænse til Norge",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "CAN",
+      "iso": "ca",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har store områder med skov og tundra",
+        "Har landegrænse til USA",
+        "Hovedstaden begynder med O"
+      ]
+    },
+    {
+      "code": "CHN",
+      "iso": "cn",
+      "clues": [
+        "Ligger i Asien",
+        "Landet har store ørkenområder",
+        "Har landegrænse til Mongoliet",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "USA",
+      "iso": "us",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Landet består af 50 delstater",
+        "Har landegrænse til Canada",
+        "Hovedstaden begynder med W"
+      ]
+    },
+    {
+      "code": "BRA",
+      "iso": "br",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Portugisisk er officielt sprog",
+        "Har landegrænse til Colombia",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "AUS",
+      "iso": "au",
+      "clues": [
+        "Ligger i Oceanien",
+        "Landet er også et kontinent",
+        "Har kyst ved Det Indiske Ocean",
+        "Hovedstaden begynder med C"
+      ]
+    },
+    {
+      "code": "IND",
+      "iso": "in",
+      "clues": [
+        "Ligger i Asien",
+        "Landet ligger på et stort subkontinent",
+        "Har landegrænse til Nepal",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "ARG",
+      "iso": "ar",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Landet strækker sig langt mod syd",
+        "Har landegrænse til Chile",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "KAZ",
+      "iso": "kz",
+      "clues": [
+        "Ligger i Centralasien",
+        "Landet har ingen kyst til verdenshavene",
+        "Har landegrænse til Rusland",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "DZA",
+      "iso": "dz",
+      "clues": [
+        "Ligger i Afrika",
+        "En stor del af landet ligger i Sahara",
+        "Har kyst ved Middelhavet",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "COD",
+      "iso": "cd",
+      "clues": [
+        "Ligger i Afrika",
+        "Ækvator passerer gennem landet",
+        "Har kyst ved Atlanterhavet",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "SAU",
+      "iso": "sa",
+      "clues": [
+        "Ligger i Asien",
+        "Arabisk er officielt sprog",
+        "Har kyst ved Det Røde Hav",
+        "Hovedstaden begynder med R"
+      ]
+    },
+    {
+      "code": "MEX",
+      "iso": "mx",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Spansk er hovedsprog",
+        "Har landegrænse til USA",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "IDN",
+      "iso": "id",
+      "clues": [
+        "Ligger i Asien",
+        "Landet består af mange øer",
+        "Har landegrænse til Papua Ny Guinea",
+        "Hovedstaden begynder med J"
+      ]
+    },
+    {
+      "code": "SDN",
+      "iso": "sd",
+      "clues": [
+        "Ligger i Afrika",
+        "Nilen løber gennem landet",
+        "Har kyst ved Det Røde Hav",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "LBY",
+      "iso": "ly",
+      "clues": [
+        "Ligger i Afrika",
+        "En stor del af landet ligger i Sahara",
+        "Har kyst ved Middelhavet",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "IRN",
+      "iso": "ir",
+      "clues": [
+        "Ligger i Asien",
+        "Persisk er officielt sprog",
+        "Har kyst ved Det Kaspiske Hav",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "MNG",
+      "iso": "mn",
+      "clues": [
+        "Ligger i Asien",
+        "Landet har store steppeområder",
+        "Har landegrænse til Kina",
+        "Hovedstaden begynder med U"
+      ]
+    },
+    {
+      "code": "PER",
+      "iso": "pe",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Andesbjergene strækker sig gennem landet",
+        "Har kyst ved Stillehavet",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "TCD",
+      "iso": "td",
+      "clues": [
+        "Ligger i Afrika",
+        "Landet har ingen kyst til havet",
+        "Har landegrænse til Niger",
+        "Hovedstaden begynder med N"
+      ]
+    }
+  ]
+}

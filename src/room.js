@@ -6,6 +6,7 @@ const geographyFormats = [
   ['globe', 'Find landet'], ['rare-answer', 'Rare Answer'],
   ['shortest-route', 'Korteste rute'], ['top10', 'Geografi Top 10'],
   ['geoconnections', 'Geoforbindelser'], ['flag-reveal', 'Gæt flaget'],
+  ['country-reveal', 'Landet afsløres'],
 ];
 
 export async function showRoom({ content, category, roomId, setupMessage }) {

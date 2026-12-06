@@ -5,9 +5,10 @@ import { routeRound } from './shortest-route.js';
 import { top10Round } from './top10.js';
 import { connectionsRound } from './geoconnections.js';
 import { flagRevealRound } from './flag-reveal.js';
+import { countryRevealRound } from './country-reveal.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, solo = false }) {
   const isHost = playerId === hostId;
@@ -371,6 +372,12 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
 }
 
 function resultText(state, format) {
+  if (state.type === 'country-reveal') {
+    const correct=state.players.filter(player=>player.correct);
+    const winner=state.players.find(player=>player.id===state.winner_id);
+    const message=correct.length ? `${correct.map(player=>player.name).join(' og ')} gættede rigtigt.` : 'Ingen gættede rigtigt. Ingen mistede liv.';
+    return winner ? `${winner.name} vinder spillet! ${message}` : message;
+  }
   if (state.type === 'flag-reveal') {
     const roundWinner=state.players.find(player=>player.id===state.round_winner);
     const winner=state.players.find(player=>player.id===state.winner_id);

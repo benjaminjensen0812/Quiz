@@ -108,3 +108,9 @@ Kør [flagspillets migration](supabase/migrations/20261206100000_flag_reveal.sql
 Giv op i flagspillet kræver også [migrationen til Giv op](supabase/migrations/20261206110000_flag_give_up.sql). I singleplayer vises facit med det samme. I party forlader en spiller den aktuelle flagrunde ved at stemme; de øvrige spiller videre. Når alle har stemt, vises facit, og ingen mister liv.
 
 Værten kan vælge partyets geografispiltyper i lobbyen, før spillet starter. Det kræver [migrationen til valg af partyspil](supabase/migrations/20261206120000_party_format_selection.sql) efter de øvrige migrationer; alle deltagere ser værtens valg, og mindst én type skal være valgt.
+
+### Landet afsløres
+
+Kør [migrationen til Landet afsløres](supabase/migrations/20261206130000_country_reveal.sql) efter de øvrige migrationer i Supabase SQL Editor. Vælg typen i singleplayer eller lad værten vælge den i party-lobbyen. Den vises automatisk som valgt i nye partyer; i et allerede oprettet party kan værten aktivere den i lobbyen.
+
+De 20 lande og deres fire ledetråde ligger i [country-reveal-questions.json](src/data/country-reveal-questions.json); den aktive version af ledetrådene ligger i `private.country_reveal_questions` i Supabase. Når ledetråde ændres, opdatér JSON-filen og lav en ny SQL-migration med `update private.country_reveal_questions set clues = array[...] where code = '...'`, og kør migrationen i SQL Editor. Landene er de 20 største selvstændige stater målt på samlet land- og indlandsareal efter [Worldometers arealopgørelse](https://www.worldometers.info/geography/largest-countries-in-the-world/), med territorier udeladt. Eksisterende GeoJSON leverer omridsene.
