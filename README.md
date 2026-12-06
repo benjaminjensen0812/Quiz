@@ -111,6 +111,10 @@ Giv op i flagspillet kræver også [migrationen til Giv op](supabase/migrations/
 
 Værten kan vælge partyets geografispiltyper i lobbyen, før spillet starter. Det kræver [migrationen til valg af partyspil](supabase/migrations/20261206120000_party_format_selection.sql) efter de øvrige migrationer; alle deltagere ser værtens valg, og mindst én type skal være valgt.
 
+### Rare Answer: bogstaver i landenavne
+
+Kør [bogstavmigrationen](supabase/migrations/20261206170000_rare_country_letters.sql) efter de øvrige migrationer i Supabase SQL Editor. Den tilføjer spørgsmål om, hvilke bogstaver danske landenavne indeholder, begynder eller slutter med. Svarlisten bygger på landenes danske navne i `private.rare_countries`; eksisterende aliaser genkendes, når man svarer. Spørgsmålene bruges i både singleplayer og party.
+
 ### Landet afsløres
 
 Kør [migrationen til Landet afsløres](supabase/migrations/20261206130000_country_reveal.sql) efter de øvrige migrationer i Supabase SQL Editor. Vælg typen i singleplayer eller lad værten vælge den i party-lobbyen. Den vises automatisk som valgt i nye partyer; i et allerede oprettet party kan værten aktivere den i lobbyen.
