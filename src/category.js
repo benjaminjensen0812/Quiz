@@ -64,6 +64,7 @@ function showCategory() {
             <label class="party-format"><input type="checkbox" name="format" value="flag-reveal" checked><span>Gæt flaget</span></label>
             <label class="party-format"><input type="checkbox" name="format" value="country-reveal" checked><span>Landet afsløres</span></label>
             <label class="party-format"><input type="checkbox" name="format" value="geography-dart" checked><span>Geografidart</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="scrambled" checked><span>Scrambled</span></label>
           </fieldset>
           <button type="submit" class="button button-primary">Start singleplayer</button>
           <p id="solo-start-status" role="status"></p>

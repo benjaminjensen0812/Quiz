@@ -1,0 +1,12 @@
+.scrambled-panel { max-width: 46rem; margin-inline: auto; padding: clamp(1.25rem, 3vw, 2.25rem); }
+.scrambled-panel .globe-game-header { display: grid; grid-template-columns: 1fr; }
+.scrambled-panel #geography-question { font-size: clamp(1.8rem, 4vw, 3rem); }
+.scrambled-intro { color: var(--muted); line-height: 1.5; }
+.scrambled-letters { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(.3rem, 1vw, .55rem); margin: clamp(1.75rem, 5vw, 3rem) 0; }
+.scrambled-letters span { display: grid; place-items: center; min-width: clamp(2.2rem, 7vw, 3.25rem); height: clamp(2.75rem, 8vw, 4rem); padding: 0 .4rem; border: 1px solid #4d7063; border-radius: .55rem; background: #20342d; color: #d7eee3; font-size: clamp(1.35rem, 4vw, 2rem); font-weight: 750; line-height: 1; }
+.scrambled-form { max-width: 36rem; margin-inline: auto; }
+.scrambled-feedback { max-width: 36rem; min-height: 1.5rem; margin: .55rem auto 0; color: var(--error); }
+.scrambled-result { text-align: center; margin-top: 1.5rem; }
+.scrambled-result span { display: block; color: var(--muted); }
+.scrambled-result strong { display: block; margin: .25rem 0; font-size: clamp(1.8rem, 4vw, 2.5rem); }
+.scrambled-result p { color: var(--muted); }

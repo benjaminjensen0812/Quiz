@@ -9,6 +9,7 @@ const geographyFormats = [
   ['geoconnections', 'Geoforbindelser'], ['flag-reveal', 'Gæt flaget'],
   ['country-reveal', 'Landet afsløres'],
   ['geography-dart', 'Geografidart'],
+  ['scrambled', 'Scrambled'],
 ];
 
 export async function showRoom({ content, category, roomId, setupMessage }) {
