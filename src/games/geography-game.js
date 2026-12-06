@@ -11,7 +11,7 @@ import './globe-game.css';
 
 const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound, 'geography-dart': geographyDartRound };
 
-export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, solo = false }) {
+export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, onReset = () => {}, solo = false }) {
   const isHost = playerId === hostId;
   slot.innerHTML = `
     <section class="card globe-lobby" aria-labelledby="geography-lobby-title">
@@ -30,6 +30,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
           <p class="globe-round"></p>
           <h2 id="geography-question"></h2>
           <button class="button button-primary" type="button" id="geography-return-lobby" hidden>Tilbage til party</button>
+          <button class="button button-primary" type="button" id="geography-return-all" hidden>Send alle tilbage til lobbyen</button>
         </div>
         <div class="globe-clock">
           <span class="globe-clock-label">Tid tilbage</span>
@@ -56,6 +57,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   const scoreboard = slot.querySelector('.globe-scoreboard');
   if (solo) scoreboard.querySelector('h3').textContent = 'Dit svar';
   const returnLobby = slot.querySelector('#geography-return-lobby');
+  const returnAll = slot.querySelector('#geography-return-all');
   const returnGame = slot.querySelector('#geography-return-game');
   let viewingLobby = false;
   const board = slot.querySelector('.globe-game');
@@ -147,7 +149,8 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       if (next.type !== 'globe') active.el.querySelector('.rare-heading').append(gameHeader);
     }
 
-    returnLobby.hidden = next.phase !== 'finished' && viewer()?.lives > 0;
+    returnLobby.hidden = solo || (isHost && next.phase === 'finished') || (next.phase !== 'finished' && viewer()?.lives > 0);
+    returnAll.hidden = solo || !isHost || next.phase !== 'finished';
 
     if (changed) {
       const guessing = next.phase === 'guessing';
@@ -197,6 +200,17 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         clockOffset = Date.parse(next.server_now) + Math.min((now - began) / 2, 1000) - now;
         render(next);
       } else {
+        if (state) {
+          state = undefined;
+          active?.view.hide?.();
+          if (active) active.el.hidden = true;
+          active = undefined;
+          viewingLobby = false;
+          board.hidden = true;
+          returnGame.hidden = true;
+          lobby.hidden = false;
+          onReset();
+        }
         updateLobby();
         if (!wasReady) globeRound.preload().catch(() => {});
       }
@@ -286,6 +300,19 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     board.hidden = true;
     returnGame.hidden = false;
     onLobby();
+  });
+
+  returnAll.addEventListener('click', async () => {
+    if (!isHost || solo || state?.phase !== 'finished' || returnAll.disabled) return;
+    returnAll.disabled = true;
+    try {
+      await partyRpc('host_return_geography_lobby', { p_room_id: roomId, p_round: state.round });
+      await refresh();
+    } catch (error) {
+      setText(connection, partyError(error));
+    } finally {
+      returnAll.disabled = false;
+    }
   });
 
   returnGame.addEventListener('click', () => {

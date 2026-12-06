@@ -107,6 +107,13 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
       summary.textContent = 'Du kan vende tilbage til spillet herfra.';
       summary.closest('.room-header').classList.remove('is-playing');
     },
+    onReset() {
+      roomGrid.hidden = false;
+      summary.hidden = false;
+      summary.textContent = 'I er tilbage i lobbyen og kan starte et nyt spil.';
+      summary.closest('.room-header').classList.remove('is-playing');
+      refresh();
+    },
     onPlaying() {
       roomGrid.hidden = true;
       summary.hidden = true;

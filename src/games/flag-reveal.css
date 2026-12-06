@@ -6,6 +6,6 @@
 .flag-cover { fill: #263638; }
 .flag-answer { margin-top: 1.2rem; }
 .flag-answer label { display: block; margin-bottom: .5rem; font-weight: 650; }
-.flag-answer > div { display: flex; gap: .5rem; }
+.flag-answer > div { position: relative; display: flex; gap: .5rem; }
 .flag-answer input { min-width: 0; flex: 1; }
 .flag-feedback { min-height: 1.5rem; color: var(--accent); margin-top: .75rem; }

@@ -62,6 +62,8 @@ Spørgsmålet om Det Kaspiske Hav bruger de fem kystlande i FN’s miljøprogram
 
 Kør også [migrationen til udløb af ventende partier](supabase/migrations/20261206160000_expire_waiting_parties.sql). Ventende partier udløber én time efter oprettelsen: de forsvinder fra listen og tager ikke imod nye spillere. Allerede startede spil afbrydes ikke, og eksisterende deltagere kan vende tilbage. Udløbne rum slettes ikke automatisk fra databasen.
 
+For at lade værten sende alle tilbage til samme lobby efter et afsluttet spil skal [lobby-migrationen](supabase/migrations/20261206190000_host_return_to_lobby.sql) køres i SQL Editor efter de tidligere migrationer. Deltagerne og invitationskoden bevares, og værten kan starte et nyt spil.
+
 Landegrafen i `src/data/land-borders.json` bruges til Korteste rute. Den indeholder lande med polygoner på globussen. Grønlands landegrænser registreres under Danmark og Fransk Guyanas under Frankrig, herunder grænserne Danmark–Canada, Frankrig–Brasilien og Frankrig–Surinam. Datasættet er afledt af [GeoDataSource Country Borders](https://www.geodatasource.com) under CC BY-SA 4.0, med landekoder fra [DataHub Country Codes](https://github.com/datasets/country-codes).
 
 Korteste rute kræver migrationerne `20261205060000_route_graph.sql` og `20261205070000_shortest_route_game.sql` i denne rækkefølge. Runderne trækkes automatisk i både singleplayer og party. I party skiftes spillerne til at indtaste nabolande, og tre fejl fra samme spiller afslutter runden med ét mistet liv. Singleplayer fortsætter uden livstab. Ruter beregnes blandt de lande, som findes på globussen.

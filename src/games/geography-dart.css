@@ -10,3 +10,15 @@
 .dart-picks button { min-height: 2rem; padding: .3rem .6rem; }
 .dart-summary, .dart-results p { color: var(--muted); }
 .dart-results { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 15rem),1fr)); gap: 1.25rem; }
+.dart-progress { margin-top: 1.75rem; padding: 1.15rem; border: 1px solid #3b574e; border-radius: .75rem; background: #192b27; }
+.dart-progress-heading, .dart-progress-labels { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .4rem 1rem; }
+.dart-progress-heading { color: var(--text); font-weight: 650; }
+.dart-progress-heading strong { color: var(--accent); font-size: .9rem; text-align: right; }
+.dart-progress-track { position: relative; height: 1rem; margin: .85rem 0 .65rem; border-radius: 999px; background: #30453f; }
+.dart-progress-fill { height: 100%; width: 0; border-radius: inherit; background: #9ed1bd; transition: width .45s ease; }
+.dart-progress-marker { position: absolute; top: -.25rem; right: 0; width: .2rem; height: 1.5rem; border-radius: .2rem; background: #e2f5eb; }
+.dart-progress-labels { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
+.dart-progress.is-over { border-color: #9a5d58; background: #302221; }
+.dart-progress.is-over .dart-progress-fill { background: #e69086; }
+.dart-progress.is-over .dart-progress-heading strong { color: var(--error); }
+@media (prefers-reduced-motion: reduce) { .dart-progress-fill { transition: none; } }
