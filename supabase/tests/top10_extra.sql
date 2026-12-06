@@ -25,7 +25,7 @@ begin
  perform set_config('request.jwt.claim.sub',guest::text,true); perform public.join_party('geografi',invite,'Gæst');
  perform set_config('request.jwt.claim.sub',host::text,true); perform public.start_geography_game(party);
  update private.geography_games set selected_formats=array['top10'] where room_id=party;
- perform private.open_geography_round(party,2);
+ perform private.open_geography_round(party,2); update private.top10_rounds set turn_player=host where room_id=party and round_number=2;
  update private.top10_rounds set question_id='geografi-ekstra-20' where room_id=party and round_number=2;
  result:=public.submit_top10_answer(party,2,'HND'); if result->>'status'<>'correct' then raise exception 'airport alias rejected'; end if;
  perform set_config('request.jwt.claim.sub',guest::text,true);

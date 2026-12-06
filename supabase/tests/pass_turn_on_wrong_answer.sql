@@ -24,7 +24,7 @@ begin
     if fmt='top10' and (select deadline from public.party_games where room_id=room)<clock_timestamp()+interval '29 seconds' then raise exception 'Top 10 turn timer did not reset';end if;
    end if;
   end loop;
-  if (select lives from private.globe_players where room_id=room and player_id=host)<>4 or (select phase from public.party_games where room_id=room)<>'results' then raise exception '% did not end after the third error',fmt;end if;
+  if (select lives from private.globe_players where room_id=room and player_id=actor)<>4 or (select phase from public.party_games where room_id=room)<>'results' then raise exception '% did not end after the third error',fmt;end if;
   perform set_config('request.jwt.claim.sub',host::text,true); perform public.start_solo_geography_selected(solo,array[fmt]);
   if fmt='top10' then result:=public.submit_top10_answer(solo,1,'xyz ugyldigt svar');
   else result:=public.submit_route_country(solo,1,'xyz ugyldigt svar'); end if;

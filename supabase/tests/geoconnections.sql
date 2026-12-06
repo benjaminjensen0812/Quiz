@@ -61,7 +61,7 @@ begin
  perform set_config('request.jwt.claim.sub',c::text,true);perform public.join_party('geografi',invite,'C');
  perform set_config('request.jwt.claim.sub',a::text,true);perform public.start_geography_game(room);
  update private.geography_games set selected_formats=array['top10'] where room_id=room;perform private.open_geography_round(room,2);
- update private.top10_rounds set question_id='areal-stoerst' where room_id=room and round_number=2;
+ update private.top10_rounds set question_id='areal-stoerst',turn_player=a where room_id=room and round_number=2;
  perform public.submit_top10_answer(room,2,'Rusland');
  if (public.get_geography_game(room)->>'turn_player')::uuid<>b then raise exception 'top10 failed a->b';end if;
  perform set_config('request.jwt.claim.sub',b::text,true);perform public.submit_top10_answer(room,2,'Canada');
