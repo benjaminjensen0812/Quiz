@@ -168,28 +168,45 @@ p[data-error="true"] { color: var(--error); }
 }
 
 .party-entry { width: min(100%, 48rem); margin: 2rem auto 4rem; }
-.party-entry h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 1rem 0 1.4rem; }
+.party-entry h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 1rem 0 .35rem; letter-spacing: -.04em; }
+.party-entry-intro { color: var(--muted); line-height: 1.55; margin-bottom: 1.6rem; }
 .party-back { color: var(--muted); text-decoration: none; }
+.party-back:hover { color: var(--text); }
 .party-entry-card, .party-join { padding: clamp(1.2rem, 4vw, 2rem); border-radius: 1rem; }
+.party-section-heading { display: flex; align-items: flex-start; gap: .9rem; margin-bottom: 1.65rem; }
+.party-section-number { display: grid; place-items: center; flex: 0 0 2.5rem; height: 2.5rem; border: 1px solid #47685d; border-radius: .65rem; color: var(--accent); font-size: .75rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.party-section-heading h2 { font-size: 1.15rem; line-height: 1.2; }
+.party-section-heading p, .party-join-copy p { margin: .25rem 0 0; color: var(--muted); font-size: .88rem; line-height: 1.4; }
 .party-name-label { display: block; font-weight: 650; margin-bottom: .5rem; }
 .party-name-row { display: flex; gap: .6rem; }
 .party-name-row input { flex: 1; min-width: 0; }
-.party-name-row button { min-width: 3.2rem; font-size: 1.5rem; }
-.party-visibility { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; border: 0; padding: 0; margin: 1.2rem 0; }
-.party-visibility legend { font-weight: 650; margin-bottom: .55rem; }
-.party-visibility label { display: flex; align-items: center; gap: .4rem; }
-.party-visibility input { width: auto; accent-color: var(--accent); }
-.party-create { width: 100%; font-size: 1.05rem; }
+.party-name-row button { min-width: 3.2rem; padding-inline: .85rem; }
+.party-name-row svg, .party-visibility-icon svg { display: block; width: 1.25rem; height: 1.25rem; }
+.party-visibility { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; border: 0; padding: 0; margin: 1.5rem 0; }
+.party-visibility legend { font-weight: 650; margin-bottom: .65rem; }
+.party-visibility-option { position: relative; display: flex; align-items: center; gap: .75rem; min-width: 0; min-height: 5rem; padding: .8rem; border: 1px solid var(--border); border-radius: .7rem; background: #141c1c; cursor: pointer; transition: border-color .16s ease, background .16s ease; }
+.party-visibility-option:hover { border-color: #709889; }
+.party-visibility-option:has(input:checked) { border-color: #87bca7; background: #20352e; }
+.party-visibility-option:has(input:focus-visible) { outline: 2px solid var(--accent-hover); outline-offset: 3px; }
+.party-visibility-option input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.party-visibility-icon { display: grid; place-items: center; flex: 0 0 2.35rem; height: 2.35rem; border-radius: .55rem; background: #263331; color: var(--muted); }
+.party-visibility-option:has(input:checked) .party-visibility-icon { background: #345b4d; color: #d3f0e2; }
+.party-visibility-copy { display: grid; gap: .18rem; min-width: 0; }
+.party-visibility-copy strong { font-size: .95rem; }
+.party-visibility-copy small { color: var(--muted); font-size: .78rem; line-height: 1.3; }
+.party-create { width: 100%; font-size: 1.05rem; gap: .65rem; }
 .party-entry-card > p { text-align: center; color: var(--muted); margin: .9rem 0 0; }
 .party-join { margin-top: 1rem; display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; }
-.party-join label { flex: 1 1 12rem; font-weight: 650; }
+.party-join-copy { flex: 1 1 12rem; }
+.party-join label { font-weight: 650; }
 .party-join input { flex: 1 1 12rem; min-width: 0; }
 .party-entry-status { color: var(--error); margin: .5rem 0; }
 .open-parties { margin-top: 2rem; }
 .open-parties-status { color: var(--muted); }
 .open-parties-list { padding: 0; list-style: none; }
 .open-parties-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--border); padding: .8rem 0; overflow-wrap: anywhere; }
-@media (max-width: 28rem) { .party-join button { width: 100%; } }
+@media (max-width: 28rem) { .party-visibility { grid-template-columns: 1fr; } .party-join button { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .party-visibility-option { transition: none; } }
 
 .solo-setup { margin-top: 1.4rem; }
 .solo-formats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; border: 0; padding: 0; margin: 1rem 0; }

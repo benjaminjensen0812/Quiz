@@ -98,17 +98,19 @@ async function showPartyPage() {
     <section class="party-entry">
       <a class="party-back" href="${category.path}">← Tilbage til geografi</a>
       <h1>Spil sammen</h1>
+      <p class="party-entry-intro">Saml dine venner til en quiz, eller find et åbent party.</p>
       <section class="card party-entry-card">
+        <div class="party-section-heading"><span class="party-section-number" aria-hidden="true">01</span><div><h2>Opret et party</h2><p>Vælg et navn og bestem, hvem der kan være med.</p></div></div>
         <label class="party-name-label" for="party-name">Dit navn</label>
-        <div class="party-name-row"><input id="party-name" maxlength="32" autocomplete="nickname" required><button type="button" class="button button-outline" id="random-name" aria-label="Generér et nyt navn" title="Generér et nyt navn">⚄</button></div>
+        <div class="party-name-row"><input id="party-name" maxlength="32" autocomplete="nickname" required><button type="button" class="button button-outline" id="random-name" aria-label="Generér et nyt navn" title="Generér et nyt navn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r=".9" fill="currentColor"/><circle cx="16" cy="8" r=".9" fill="currentColor"/><circle cx="12" cy="12" r=".9" fill="currentColor"/><circle cx="8" cy="16" r=".9" fill="currentColor"/><circle cx="16" cy="16" r=".9" fill="currentColor"/></svg></button></div>
         <fieldset class="party-visibility"><legend>Hvem kan deltage?</legend>
-          <label><input type="radio" name="visibility" value="private" checked> Privat med invitation</label>
-          <label><input type="radio" name="visibility" value="public"> Åbent for alle</label>
+          <label class="party-visibility-option"><input type="radio" name="visibility" value="private" checked><span class="party-visibility-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v2"/></svg></span><span class="party-visibility-copy"><strong>Privat</strong><small>Kun med kode eller link</small></span></label>
+          <label class="party-visibility-option"><input type="radio" name="visibility" value="public"><span class="party-visibility-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 2.5 4 5.5 4 9s-1 6.5-4 9c-3-2.5-4-5.5-4-9s1-6.5 4-9Z"/></svg></span><span class="party-visibility-copy"><strong>Åbent</strong><small>Synligt for alle på listen</small></span></label>
         </fieldset>
-        <button type="button" class="button button-primary party-create" id="party-create">Opret party</button>
-        <p>Del invitationskoden eller linket med en ven.</p>
+        <button type="button" class="button button-primary party-create" id="party-create">Opret party <span aria-hidden="true">→</span></button>
+        <p>Du kan altid invitere med kode eller link.</p>
       </section>
-      <form class="card party-join" id="party-join"><label for="party-code">Har du en invitationskode?</label><input id="party-code" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB12-CD34-EF56" required><button class="button button-outline" type="submit">Deltag</button></form>
+      <form class="card party-join" id="party-join"><div class="party-join-copy"><label for="party-code">Deltag med kode</label><p>Har du fået en invitation?</p></div><input id="party-code" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB12-CD34-EF56" required><button class="button button-outline" type="submit">Deltag</button></form>
       <p class="party-entry-status" role="status"></p>
       <section class="open-parties"><h2>Åbne partier</h2><p class="open-parties-status" role="status">Indlæser åbne partier …</p><ul class="open-parties-list"></ul></section>
     </section>`;
