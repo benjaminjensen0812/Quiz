@@ -1,6 +1,6 @@
 {
-  "source": "https://www.worldometers.info/geography/largest-countries-in-the-world/",
-  "scope": "20 største selvstændige lande målt på samlet areal; territorier udeladt",
+  "source": "De oprindelige 20: https://www.worldometers.info/geography/largest-countries-in-the-world/; øvrige lande: projektets landedata og land-borders.json",
+  "scope": "120 selvstændige lande",
   "countries": [
     {
       "code": "RUS",
@@ -200,6 +200,1006 @@
         "Landet har ingen kyst til havet",
         "Har landegrænse til Niger",
         "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "AFG",
+      "iso": "af",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Kina",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "ALB",
+      "iso": "al",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Grækenland",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "AGO",
+      "iso": "ao",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Congo-Kinshasa",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "ARM",
+      "iso": "am",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Aserbajdsjan",
+        "Hovedstaden begynder med Y"
+      ]
+    },
+    {
+      "code": "AUT",
+      "iso": "at",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Schweiz",
+        "Hovedstaden begynder med W"
+      ]
+    },
+    {
+      "code": "AZE",
+      "iso": "az",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Armenien",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "BGD",
+      "iso": "bd",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Indien",
+        "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "BLR",
+      "iso": "by",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Litauen",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "BEL",
+      "iso": "be",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Tyskland",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "BLZ",
+      "iso": "bz",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Guatemala",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "BEN",
+      "iso": "bj",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Burkina Faso",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "BTN",
+      "iso": "bt",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Kina",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "BOL",
+      "iso": "bo",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Argentina",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "BIH",
+      "iso": "ba",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Kroatien",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "BWA",
+      "iso": "bw",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Namibia",
+        "Hovedstaden begynder med G"
+      ]
+    },
+    {
+      "code": "BRN",
+      "iso": "bn",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Malaysia",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "BGR",
+      "iso": "bg",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Grækenland",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "BFA",
+      "iso": "bf",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Benin",
+        "Hovedstaden begynder med O"
+      ]
+    },
+    {
+      "code": "BDI",
+      "iso": "bi",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Congo-Kinshasa",
+        "Hovedstaden begynder med G"
+      ]
+    },
+    {
+      "code": "KHM",
+      "iso": "kh",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Laos",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "CMR",
+      "iso": "cm",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Den Centralafrikanske Republik",
+        "Hovedstaden begynder med Y"
+      ]
+    },
+    {
+      "code": "CAF",
+      "iso": "cf",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Cameroun",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "CHL",
+      "iso": "cl",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Argentina",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "COL",
+      "iso": "co",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Brasilien",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "COG",
+      "iso": "cg",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Angola",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "CRI",
+      "iso": "cr",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Nicaragua",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "HRV",
+      "iso": "hr",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Bosnien-Hercegovina",
+        "Hovedstaden begynder med Z"
+      ]
+    },
+    {
+      "code": "CZE",
+      "iso": "cz",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Østrig",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "PRK",
+      "iso": "kp",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Kina",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "DNK",
+      "iso": "dk",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Canada",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "DJI",
+      "iso": "dj",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Eritrea",
+        "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "DOM",
+      "iso": "do",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Haiti",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "ECU",
+      "iso": "ec",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Colombia",
+        "Hovedstaden begynder med Q"
+      ]
+    },
+    {
+      "code": "EGY",
+      "iso": "eg",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Israel",
+        "Hovedstaden begynder med C"
+      ]
+    },
+    {
+      "code": "SLV",
+      "iso": "sv",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Guatemala",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "GNQ",
+      "iso": "gq",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Cameroun",
+        "Hovedstaden begynder med C"
+      ]
+    },
+    {
+      "code": "ERI",
+      "iso": "er",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Djibouti",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "EST",
+      "iso": "ee",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Letland",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "SWZ",
+      "iso": "sz",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Mozambique",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "ETH",
+      "iso": "et",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Djibouti",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "FIN",
+      "iso": "fi",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Norge",
+        "Hovedstaden begynder med H"
+      ]
+    },
+    {
+      "code": "FRA",
+      "iso": "fr",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Belgien",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "GAB",
+      "iso": "ga",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Cameroun",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "GMB",
+      "iso": "gm",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Senegal",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "GEO",
+      "iso": "ge",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Armenien",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "DEU",
+      "iso": "de",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Østrig",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "GHA",
+      "iso": "gh",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Burkina Faso",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "GRC",
+      "iso": "gr",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Albanien",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "GTM",
+      "iso": "gt",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Belize",
+        "Hovedstaden begynder med G"
+      ]
+    },
+    {
+      "code": "GIN",
+      "iso": "gn",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Elfenbenskysten",
+        "Hovedstaden begynder med C"
+      ]
+    },
+    {
+      "code": "GNB",
+      "iso": "gw",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Guinea",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "GUY",
+      "iso": "gy",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Brasilien",
+        "Hovedstaden begynder med G"
+      ]
+    },
+    {
+      "code": "HTI",
+      "iso": "ht",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Den Dominikanske Republik",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "HND",
+      "iso": "hn",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Guatemala",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "HUN",
+      "iso": "hu",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Østrig",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "IRQ",
+      "iso": "iq",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Iran",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "IRL",
+      "iso": "ie",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Storbritannien",
+        "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "ISR",
+      "iso": "il",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Egypten",
+        "Hovedstaden begynder med J"
+      ]
+    },
+    {
+      "code": "ITA",
+      "iso": "it",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Østrig",
+        "Hovedstaden begynder med R"
+      ]
+    },
+    {
+      "code": "CIV",
+      "iso": "ci",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Burkina Faso",
+        "Hovedstaden begynder med Y"
+      ]
+    },
+    {
+      "code": "JOR",
+      "iso": "jo",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Irak",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "KEN",
+      "iso": "ke",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Etiopien",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "KWT",
+      "iso": "kw",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Irak",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "KGZ",
+      "iso": "kg",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Kina",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "LAO",
+      "iso": "la",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Kina",
+        "Hovedstaden begynder med V"
+      ]
+    },
+    {
+      "code": "LVA",
+      "iso": "lv",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Belarus",
+        "Hovedstaden begynder med R"
+      ]
+    },
+    {
+      "code": "LBN",
+      "iso": "lb",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Israel",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "LSO",
+      "iso": "ls",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Sydafrika",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "LBR",
+      "iso": "lr",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Elfenbenskysten",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "LTU",
+      "iso": "lt",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Belarus",
+        "Hovedstaden begynder med V"
+      ]
+    },
+    {
+      "code": "LUX",
+      "iso": "lu",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Belgien",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "MWI",
+      "iso": "mw",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Mozambique",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "MYS",
+      "iso": "my",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Brunei",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "MLI",
+      "iso": "ml",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Burkina Faso",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "MRT",
+      "iso": "mr",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Algeriet",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "MNE",
+      "iso": "me",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Albanien",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "MAR",
+      "iso": "ma",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Algeriet",
+        "Hovedstaden begynder med R"
+      ]
+    },
+    {
+      "code": "MOZ",
+      "iso": "mz",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Malawi",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "MMR",
+      "iso": "mm",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Bangladesh",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "NAM",
+      "iso": "na",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Angola",
+        "Hovedstaden begynder med W"
+      ]
+    },
+    {
+      "code": "NPL",
+      "iso": "np",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Kina",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "NLD",
+      "iso": "nl",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Belgien",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "NIC",
+      "iso": "ni",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Costa Rica",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "NER",
+      "iso": "ne",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Benin",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "NGA",
+      "iso": "ng",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Benin",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "MKD",
+      "iso": "mk",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Albanien",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "NOR",
+      "iso": "no",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Finland",
+        "Hovedstaden begynder med O"
+      ]
+    },
+    {
+      "code": "OMN",
+      "iso": "om",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til De Forenede Arabiske Emirater",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "PAK",
+      "iso": "pk",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Afghanistan",
+        "Hovedstaden begynder med I"
+      ]
+    },
+    {
+      "code": "PAN",
+      "iso": "pa",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Colombia",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "PNG",
+      "iso": "pg",
+      "clues": [
+        "Ligger i Oceanien",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Indonesien",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "PRY",
+      "iso": "py",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Argentina",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "POL",
+      "iso": "pl",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Belarus",
+        "Hovedstaden begynder med W"
+      ]
+    },
+    {
+      "code": "PRT",
+      "iso": "pt",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Spanien",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "QAT",
+      "iso": "qa",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Saudi-Arabien",
+        "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "KOR",
+      "iso": "kr",
+      "clues": [
+        "Ligger i Asien",
+        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til Nordkorea",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "MDA",
+      "iso": "md",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til Rumænien",
+        "Hovedstaden begynder med C"
+      ]
+    },
+    {
+      "code": "ROU",
+      "iso": "ro",
+      "clues": [
+        "Ligger i Europa",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Bulgarien",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "RWA",
+      "iso": "rw",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Burundi",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "SEN",
+      "iso": "sn",
+      "clues": [
+        "Ligger i Afrika",
+        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til Guinea",
+        "Hovedstaden begynder med D"
       ]
     }
   ]
