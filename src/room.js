@@ -1,5 +1,6 @@
 import { partyError, partyRpc, partySession, readParty, supabase } from './supabase.js';
 import { mountGeographyGame } from './games/geography-game.js';
+import { playFormatSound } from './format-sound.js';
 
 const partyGames = { geography: mountGeographyGame };
 const geographyFormats = [
@@ -125,10 +126,11 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
     formatsOptions.querySelectorAll('input').forEach(input=>{input.checked=chosen.includes(input.value);input.disabled=!isHost || Boolean(game?.started);});
     formatsCount.textContent = `${chosen.length} af ${geographyFormats.length} valgt`;
   }
-  formatsOptions.addEventListener('change', async () => {
+  formatsOptions.addEventListener('change', async (event) => {
     if (!isHost || formatsPending) return;
     const chosen = [...formatsOptions.querySelectorAll('input:checked')].map(input=>input.value);
     if (!chosen.length) { formatsStatus.textContent='Vælg mindst ét spil.'; renderFormats(room); return; }
+    playFormatSound(event.target.checked);
     formatsPending=true; game?.setConfigurationPending(true); formatsOptions.disabled=true; formatsStatus.textContent='Gemmer …';
     try {
       await partyRpc('set_geography_party_formats',{p_room_id:roomId,p_formats:chosen});

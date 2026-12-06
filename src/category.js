@@ -2,6 +2,7 @@ import './styles.css';
 import { categories } from './categories.js';
 import { partyError, partyRpc, partySession, readParty, supabase } from './supabase.js';
 import { showRoom } from './room.js';
+import { playFormatSound } from './format-sound.js';
 
 const category = categories.find(({ id }) => id === document.body.dataset.category);
 const content = document.querySelector('#category-content');
@@ -83,7 +84,10 @@ function showCategory() {
     const inputs = soloForm.querySelectorAll('input[name="format"]');
     content.querySelector('#solo-formats-count').textContent = `${soloForm.querySelectorAll('input[name="format"]:checked').length} af ${inputs.length} valgt`;
   };
-  soloForm.addEventListener('change', updateSoloCount);
+  soloForm.addEventListener('change', (event) => {
+    if (event.target.name === 'format') playFormatSound(event.target.checked);
+    updateSoloCount();
+  });
   soloForm.addEventListener('submit', startSolo);
   updateSoloCount();
 }
