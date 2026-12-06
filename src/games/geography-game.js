@@ -372,7 +372,7 @@ function resultText(state, format) {
   if (state.type === 'flag-reveal') {
     const roundWinner=state.players.find(player=>player.id===state.round_winner);
     const winner=state.players.find(player=>player.id===state.winner_id);
-    return `${roundWinner?.name ?? 'En spiller'} gættede flaget.${winner ? ` ${winner.name} vinder spillet!` : ''}`;
+    return `${roundWinner ? `${roundWinner.name} gættede flaget.` : 'Alle gav op. Ingen mistede liv.'}${winner ? ` ${winner.name} vinder spillet!` : ''}`;
   }
   if (state.type === 'geoconnections') {
     const winner = state.players.find(player => player.id === state.winner_id);
