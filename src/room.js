@@ -8,6 +8,7 @@ const geographyFormats = [
   ['shortest-route', 'Korteste rute'], ['top10', 'Geografi Top 10'],
   ['geoconnections', 'Geoforbindelser'], ['flag-reveal', 'Gæt flaget'],
   ['country-reveal', 'Landet afsløres'],
+  ['geography-dart', 'Geografidart'],
 ];
 
 export async function showRoom({ content, category, roomId, setupMessage }) {

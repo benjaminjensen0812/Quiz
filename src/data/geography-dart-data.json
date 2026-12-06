@@ -1,0 +1,5654 @@
+{
+  "source": "World Bank SP.POP.TOTL, 2023",
+  "source_url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2023&format=json&per_page=500",
+  "countries": [
+    {
+      "code": "AFG",
+      "region": "AS",
+      "population": 41454761
+    },
+    {
+      "code": "ALB",
+      "region": "EU",
+      "population": 2411658
+    },
+    {
+      "code": "DZA",
+      "region": "AF",
+      "population": 46164219
+    },
+    {
+      "code": "AND",
+      "region": "EU",
+      "population": 80856
+    },
+    {
+      "code": "AGO",
+      "region": "AF",
+      "population": 36749906
+    },
+    {
+      "code": "ATG",
+      "region": "NA",
+      "population": 93316
+    },
+    {
+      "code": "ARG",
+      "region": "SA",
+      "population": 45538401
+    },
+    {
+      "code": "ARM",
+      "region": "AS",
+      "population": 2964300
+    },
+    {
+      "code": "AUS",
+      "region": "OC",
+      "population": 26659922
+    },
+    {
+      "code": "AUT",
+      "region": "EU",
+      "population": 9131761
+    },
+    {
+      "code": "AZE",
+      "region": "AS",
+      "population": 10153958
+    },
+    {
+      "code": "BHS",
+      "region": "NA",
+      "population": 399440
+    },
+    {
+      "code": "BHR",
+      "region": "AS",
+      "population": 1577059
+    },
+    {
+      "code": "BGD",
+      "region": "AS",
+      "population": 171466990
+    },
+    {
+      "code": "BRB",
+      "region": "NA",
+      "population": 282336
+    },
+    {
+      "code": "BLR",
+      "region": "EU",
+      "population": 9178298
+    },
+    {
+      "code": "BEL",
+      "region": "EU",
+      "population": 11779946
+    },
+    {
+      "code": "BLZ",
+      "region": "NA",
+      "population": 411106
+    },
+    {
+      "code": "BEN",
+      "region": "AF",
+      "population": 14111034
+    },
+    {
+      "code": "BTN",
+      "region": "AS",
+      "population": 786385
+    },
+    {
+      "code": "BOL",
+      "region": "SA",
+      "population": 12244159
+    },
+    {
+      "code": "BIH",
+      "region": "EU",
+      "population": 3185073
+    },
+    {
+      "code": "BWA",
+      "region": "AF",
+      "population": 2480244
+    },
+    {
+      "code": "BRA",
+      "region": "SA",
+      "population": 211140729
+    },
+    {
+      "code": "BRN",
+      "region": "AS",
+      "population": 458949
+    },
+    {
+      "code": "BGR",
+      "region": "EU",
+      "population": 6446596
+    },
+    {
+      "code": "BFA",
+      "region": "AF",
+      "population": 23025776
+    },
+    {
+      "code": "BDI",
+      "region": "AF",
+      "population": 13689450
+    },
+    {
+      "code": "CPV",
+      "region": "AF",
+      "population": 522331
+    },
+    {
+      "code": "KHM",
+      "region": "AS",
+      "population": 17423880
+    },
+    {
+      "code": "CMR",
+      "region": "AF",
+      "population": 28372687
+    },
+    {
+      "code": "CAN",
+      "region": "NA",
+      "population": 40049088
+    },
+    {
+      "code": "CAF",
+      "region": "AF",
+      "population": 5152421
+    },
+    {
+      "code": "TCD",
+      "region": "AF",
+      "population": 19319064
+    },
+    {
+      "code": "CHL",
+      "region": "SA",
+      "population": 19658835
+    },
+    {
+      "code": "CHN",
+      "region": "AS",
+      "population": 1410710000
+    },
+    {
+      "code": "COL",
+      "region": "SA",
+      "population": 52321152
+    },
+    {
+      "code": "COM",
+      "region": "AF",
+      "population": 850387
+    },
+    {
+      "code": "COG",
+      "region": "AF",
+      "population": 6182885
+    },
+    {
+      "code": "CRI",
+      "region": "NA",
+      "population": 5105525
+    },
+    {
+      "code": "HRV",
+      "region": "EU",
+      "population": 3859686
+    },
+    {
+      "code": "CUB",
+      "region": "NA",
+      "population": 11019931
+    },
+    {
+      "code": "CYP",
+      "region": "EU",
+      "population": 1344976
+    },
+    {
+      "code": "CZE",
+      "region": "EU",
+      "population": 10864042
+    },
+    {
+      "code": "PRK",
+      "region": "AS",
+      "population": 26418204
+    },
+    {
+      "code": "COD",
+      "region": "AF",
+      "population": 105789731
+    },
+    {
+      "code": "DNK",
+      "region": "EU",
+      "population": 5946952
+    },
+    {
+      "code": "DJI",
+      "region": "AF",
+      "population": 1152944
+    },
+    {
+      "code": "DMA",
+      "region": "NA",
+      "population": 66510
+    },
+    {
+      "code": "DOM",
+      "region": "NA",
+      "population": 11331265
+    },
+    {
+      "code": "ECU",
+      "region": "SA",
+      "population": 17980083
+    },
+    {
+      "code": "EGY",
+      "region": "AF",
+      "population": 114535772
+    },
+    {
+      "code": "SLV",
+      "region": "NA",
+      "population": 6309624
+    },
+    {
+      "code": "GNQ",
+      "region": "AF",
+      "population": 1847549
+    },
+    {
+      "code": "ERI",
+      "region": "AF",
+      "population": 3470390
+    },
+    {
+      "code": "EST",
+      "region": "EU",
+      "population": 1370286
+    },
+    {
+      "code": "SWZ",
+      "region": "AF",
+      "population": 1230506
+    },
+    {
+      "code": "ETH",
+      "region": "AF",
+      "population": 128691692
+    },
+    {
+      "code": "FJI",
+      "region": "OC",
+      "population": 924145
+    },
+    {
+      "code": "FIN",
+      "region": "EU",
+      "population": 5583911
+    },
+    {
+      "code": "FRA",
+      "region": "EU",
+      "population": 68372286
+    },
+    {
+      "code": "GAB",
+      "region": "AF",
+      "population": 2484789
+    },
+    {
+      "code": "GMB",
+      "region": "AF",
+      "population": 2697845
+    },
+    {
+      "code": "GEO",
+      "region": "AS",
+      "population": 3715483
+    },
+    {
+      "code": "DEU",
+      "region": "EU",
+      "population": 83287273
+    },
+    {
+      "code": "GHA",
+      "region": "AF",
+      "population": 33787914
+    },
+    {
+      "code": "GRC",
+      "region": "EU",
+      "population": 10407351
+    },
+    {
+      "code": "GRD",
+      "region": "NA",
+      "population": 117081
+    },
+    {
+      "code": "GTM",
+      "region": "NA",
+      "population": 18124838
+    },
+    {
+      "code": "GIN",
+      "region": "AF",
+      "population": 14405468
+    },
+    {
+      "code": "GNB",
+      "region": "AF",
+      "population": 2153339
+    },
+    {
+      "code": "GUY",
+      "region": "SA",
+      "population": 826353
+    },
+    {
+      "code": "HTI",
+      "region": "NA",
+      "population": 11637398
+    },
+    {
+      "code": "HND",
+      "region": "NA",
+      "population": 10644851
+    },
+    {
+      "code": "HUN",
+      "region": "EU",
+      "population": 9592186
+    },
+    {
+      "code": "ISL",
+      "region": "EU",
+      "population": 385663
+    },
+    {
+      "code": "IND",
+      "region": "AS",
+      "population": 1438069596
+    },
+    {
+      "code": "IDN",
+      "region": "AS",
+      "population": 281190067
+    },
+    {
+      "code": "IRN",
+      "region": "AS",
+      "population": 90608707
+    },
+    {
+      "code": "IRQ",
+      "region": "AS",
+      "population": 45074049
+    },
+    {
+      "code": "IRL",
+      "region": "EU",
+      "population": 5311538
+    },
+    {
+      "code": "ISR",
+      "region": "AS",
+      "population": 9849000
+    },
+    {
+      "code": "ITA",
+      "region": "EU",
+      "population": 58984216
+    },
+    {
+      "code": "CIV",
+      "region": "AF",
+      "population": 31165654
+    },
+    {
+      "code": "JAM",
+      "region": "NA",
+      "population": 2839786
+    },
+    {
+      "code": "JPN",
+      "region": "AS",
+      "population": 124516650
+    },
+    {
+      "code": "JOR",
+      "region": "AS",
+      "population": 11439213
+    },
+    {
+      "code": "KAZ",
+      "region": "AS",
+      "population": 20330104
+    },
+    {
+      "code": "KEN",
+      "region": "AF",
+      "population": 55339003
+    },
+    {
+      "code": "KIR",
+      "region": "OC",
+      "population": 132530
+    },
+    {
+      "code": "KWT",
+      "region": "AS",
+      "population": 4853420
+    },
+    {
+      "code": "KGZ",
+      "region": "AS",
+      "population": 7099750
+    },
+    {
+      "code": "LAO",
+      "region": "AS",
+      "population": 7664993
+    },
+    {
+      "code": "LVA",
+      "region": "EU",
+      "population": 1883710
+    },
+    {
+      "code": "LBN",
+      "region": "AS",
+      "population": 5773493
+    },
+    {
+      "code": "LSO",
+      "region": "AF",
+      "population": 2311472
+    },
+    {
+      "code": "LBR",
+      "region": "AF",
+      "population": 5493031
+    },
+    {
+      "code": "LBY",
+      "region": "AF",
+      "population": 7305659
+    },
+    {
+      "code": "LIE",
+      "region": "EU",
+      "population": 39846
+    },
+    {
+      "code": "LTU",
+      "region": "EU",
+      "population": 2871585
+    },
+    {
+      "code": "LUX",
+      "region": "EU",
+      "population": 666430
+    },
+    {
+      "code": "MDG",
+      "region": "AF",
+      "population": 31195932
+    },
+    {
+      "code": "MWI",
+      "region": "AF",
+      "population": 21104482
+    },
+    {
+      "code": "MYS",
+      "region": "AS",
+      "population": 35126298
+    },
+    {
+      "code": "MDV",
+      "region": "AS",
+      "population": 525994
+    },
+    {
+      "code": "MLI",
+      "region": "AF",
+      "population": 23769127
+    },
+    {
+      "code": "MLT",
+      "region": "EU",
+      "population": 552747
+    },
+    {
+      "code": "MHL",
+      "region": "OC",
+      "population": 38827
+    },
+    {
+      "code": "MRT",
+      "region": "AF",
+      "population": 5022441
+    },
+    {
+      "code": "MUS",
+      "region": "AF",
+      "population": 1248647
+    },
+    {
+      "code": "MEX",
+      "region": "NA",
+      "population": 129739759
+    },
+    {
+      "code": "FSM",
+      "region": "OC",
+      "population": 112630
+    },
+    {
+      "code": "MCO",
+      "region": "EU",
+      "population": 38956
+    },
+    {
+      "code": "MNG",
+      "region": "AS",
+      "population": 3481145
+    },
+    {
+      "code": "MNE",
+      "region": "EU",
+      "population": 623529
+    },
+    {
+      "code": "MAR",
+      "region": "AF",
+      "population": 37712505
+    },
+    {
+      "code": "MOZ",
+      "region": "AF",
+      "population": 33635160
+    },
+    {
+      "code": "MMR",
+      "region": "AS",
+      "population": 54133798
+    },
+    {
+      "code": "NAM",
+      "region": "AF",
+      "population": 2963095
+    },
+    {
+      "code": "NRU",
+      "region": "OC",
+      "population": 11875
+    },
+    {
+      "code": "NPL",
+      "region": "AS",
+      "population": 29694614
+    },
+    {
+      "code": "NLD",
+      "region": "EU",
+      "population": 17877117
+    },
+    {
+      "code": "NZL",
+      "region": "OC",
+      "population": 5200000
+    },
+    {
+      "code": "NIC",
+      "region": "NA",
+      "population": 6823613
+    },
+    {
+      "code": "NER",
+      "region": "AF",
+      "population": 26159867
+    },
+    {
+      "code": "NGA",
+      "region": "AF",
+      "population": 227882945
+    },
+    {
+      "code": "MKD",
+      "region": "EU",
+      "population": 1827816
+    },
+    {
+      "code": "NOR",
+      "region": "EU",
+      "population": 5519601
+    },
+    {
+      "code": "OMN",
+      "region": "AS",
+      "population": 5049269
+    },
+    {
+      "code": "PAK",
+      "region": "AS",
+      "population": 247504495
+    },
+    {
+      "code": "PLW",
+      "region": "OC",
+      "population": 17727
+    },
+    {
+      "code": "PAN",
+      "region": "NA",
+      "population": 4458759
+    },
+    {
+      "code": "PNG",
+      "region": "OC",
+      "population": 10389635
+    },
+    {
+      "code": "PRY",
+      "region": "SA",
+      "population": 6844146
+    },
+    {
+      "code": "PER",
+      "region": "SA",
+      "population": 33845617
+    },
+    {
+      "code": "PHL",
+      "region": "AS",
+      "population": 114891199
+    },
+    {
+      "code": "POL",
+      "region": "EU",
+      "population": 36687353
+    },
+    {
+      "code": "PRT",
+      "region": "EU",
+      "population": 10578174
+    },
+    {
+      "code": "QAT",
+      "region": "AS",
+      "population": 2656032
+    },
+    {
+      "code": "KOR",
+      "region": "AS",
+      "population": 51712619
+    },
+    {
+      "code": "MDA",
+      "region": "EU",
+      "population": 2457783
+    },
+    {
+      "code": "ROU",
+      "region": "EU",
+      "population": 19061062
+    },
+    {
+      "code": "RUS",
+      "region": "EU",
+      "population": 143826130
+    },
+    {
+      "code": "RWA",
+      "region": "AF",
+      "population": 13954471
+    },
+    {
+      "code": "KNA",
+      "region": "NA",
+      "population": 46758
+    },
+    {
+      "code": "LCA",
+      "region": "NA",
+      "population": 179285
+    },
+    {
+      "code": "VCT",
+      "region": "NA",
+      "population": 101323
+    },
+    {
+      "code": "WSM",
+      "region": "OC",
+      "population": 216663
+    },
+    {
+      "code": "SMR",
+      "region": "EU",
+      "population": 33860
+    },
+    {
+      "code": "STP",
+      "region": "AF",
+      "population": 230871
+    },
+    {
+      "code": "SAU",
+      "region": "AS",
+      "population": 33702731
+    },
+    {
+      "code": "SEN",
+      "region": "AF",
+      "population": 18077573
+    },
+    {
+      "code": "SRB",
+      "region": "EU",
+      "population": 6623183
+    },
+    {
+      "code": "SYC",
+      "region": "AF",
+      "population": 119773
+    },
+    {
+      "code": "SLE",
+      "region": "AF",
+      "population": 8460512
+    },
+    {
+      "code": "SGP",
+      "region": "AS",
+      "population": 5917648
+    },
+    {
+      "code": "SVK",
+      "region": "EU",
+      "population": 5426740
+    },
+    {
+      "code": "SVN",
+      "region": "EU",
+      "population": 2120461
+    },
+    {
+      "code": "SLB",
+      "region": "OC",
+      "population": 800005
+    },
+    {
+      "code": "SOM",
+      "region": "AF",
+      "population": 18358615
+    },
+    {
+      "code": "ZAF",
+      "region": "AF",
+      "population": 63212384
+    },
+    {
+      "code": "SSD",
+      "region": "AF",
+      "population": 11483374
+    },
+    {
+      "code": "ESP",
+      "region": "EU",
+      "population": 48352528
+    },
+    {
+      "code": "LKA",
+      "region": "AS",
+      "population": 22037000
+    },
+    {
+      "code": "PSE",
+      "region": "AS",
+      "population": 5165775
+    },
+    {
+      "code": "SDN",
+      "region": "AF",
+      "population": 50042791
+    },
+    {
+      "code": "SUR",
+      "region": "SA",
+      "population": 628886
+    },
+    {
+      "code": "SWE",
+      "region": "EU",
+      "population": 10536632
+    },
+    {
+      "code": "CHE",
+      "region": "EU",
+      "population": 8888822
+    },
+    {
+      "code": "SYR",
+      "region": "AS",
+      "population": 23594623
+    },
+    {
+      "code": "TJK",
+      "region": "AS",
+      "population": 10389799
+    },
+    {
+      "code": "THA",
+      "region": "AS",
+      "population": 71702435
+    },
+    {
+      "code": "TLS",
+      "region": "OC",
+      "population": 1384286
+    },
+    {
+      "code": "TGO",
+      "region": "AF",
+      "population": 8223850
+    },
+    {
+      "code": "TON",
+      "region": "OC",
+      "population": 104597
+    },
+    {
+      "code": "TTO",
+      "region": "NA",
+      "population": 1367510
+    },
+    {
+      "code": "TUN",
+      "region": "AF",
+      "population": 12200431
+    },
+    {
+      "code": "TUR",
+      "region": "AS",
+      "population": 85325965
+    },
+    {
+      "code": "TKM",
+      "region": "AS",
+      "population": 7364438
+    },
+    {
+      "code": "TUV",
+      "region": "OC",
+      "population": 9816
+    },
+    {
+      "code": "UGA",
+      "region": "AF",
+      "population": 48656601
+    },
+    {
+      "code": "UKR",
+      "region": "EU",
+      "population": 37732836
+    },
+    {
+      "code": "ARE",
+      "region": "AS",
+      "population": 10483751
+    },
+    {
+      "code": "GBR",
+      "region": "EU",
+      "population": 68526000
+    },
+    {
+      "code": "TZA",
+      "region": "AF",
+      "population": 66617606
+    },
+    {
+      "code": "USA",
+      "region": "NA",
+      "population": 336755052
+    },
+    {
+      "code": "URY",
+      "region": "SA",
+      "population": 3388081
+    },
+    {
+      "code": "UZB",
+      "region": "AS",
+      "population": 35652307
+    },
+    {
+      "code": "VUT",
+      "region": "OC",
+      "population": 320409
+    },
+    {
+      "code": "VEN",
+      "region": "SA",
+      "population": 28300854
+    },
+    {
+      "code": "VNM",
+      "region": "AS",
+      "population": 100352192
+    },
+    {
+      "code": "YEM",
+      "region": "AS",
+      "population": 39390799
+    },
+    {
+      "code": "ZMB",
+      "region": "AF",
+      "population": 20723965
+    },
+    {
+      "code": "ZWE",
+      "region": "AF",
+      "population": 16340822
+    }
+  ],
+  "goals": [
+    {
+      "region": "WORLD",
+      "target": 10000000
+    },
+    {
+      "region": "WORLD",
+      "target": 11000000
+    },
+    {
+      "region": "WORLD",
+      "target": 12000000
+    },
+    {
+      "region": "WORLD",
+      "target": 13000000
+    },
+    {
+      "region": "WORLD",
+      "target": 14000000
+    },
+    {
+      "region": "WORLD",
+      "target": 15000000
+    },
+    {
+      "region": "WORLD",
+      "target": 16000000
+    },
+    {
+      "region": "WORLD",
+      "target": 17000000
+    },
+    {
+      "region": "WORLD",
+      "target": 18000000
+    },
+    {
+      "region": "WORLD",
+      "target": 19000000
+    },
+    {
+      "region": "WORLD",
+      "target": 20000000
+    },
+    {
+      "region": "WORLD",
+      "target": 21000000
+    },
+    {
+      "region": "WORLD",
+      "target": 22000000
+    },
+    {
+      "region": "WORLD",
+      "target": 23000000
+    },
+    {
+      "region": "WORLD",
+      "target": 24000000
+    },
+    {
+      "region": "WORLD",
+      "target": 25000000
+    },
+    {
+      "region": "WORLD",
+      "target": 26000000
+    },
+    {
+      "region": "WORLD",
+      "target": 27000000
+    },
+    {
+      "region": "WORLD",
+      "target": 28000000
+    },
+    {
+      "region": "WORLD",
+      "target": 29000000
+    },
+    {
+      "region": "WORLD",
+      "target": 30000000
+    },
+    {
+      "region": "WORLD",
+      "target": 31000000
+    },
+    {
+      "region": "WORLD",
+      "target": 32000000
+    },
+    {
+      "region": "WORLD",
+      "target": 33000000
+    },
+    {
+      "region": "WORLD",
+      "target": 34000000
+    },
+    {
+      "region": "WORLD",
+      "target": 35000000
+    },
+    {
+      "region": "WORLD",
+      "target": 36000000
+    },
+    {
+      "region": "WORLD",
+      "target": 37000000
+    },
+    {
+      "region": "WORLD",
+      "target": 38000000
+    },
+    {
+      "region": "WORLD",
+      "target": 39000000
+    },
+    {
+      "region": "WORLD",
+      "target": 40000000
+    },
+    {
+      "region": "WORLD",
+      "target": 41000000
+    },
+    {
+      "region": "WORLD",
+      "target": 42000000
+    },
+    {
+      "region": "WORLD",
+      "target": 43000000
+    },
+    {
+      "region": "WORLD",
+      "target": 44000000
+    },
+    {
+      "region": "WORLD",
+      "target": 45000000
+    },
+    {
+      "region": "WORLD",
+      "target": 46000000
+    },
+    {
+      "region": "WORLD",
+      "target": 47000000
+    },
+    {
+      "region": "WORLD",
+      "target": 48000000
+    },
+    {
+      "region": "WORLD",
+      "target": 49000000
+    },
+    {
+      "region": "WORLD",
+      "target": 50000000
+    },
+    {
+      "region": "WORLD",
+      "target": 51000000
+    },
+    {
+      "region": "WORLD",
+      "target": 52000000
+    },
+    {
+      "region": "WORLD",
+      "target": 53000000
+    },
+    {
+      "region": "WORLD",
+      "target": 54000000
+    },
+    {
+      "region": "WORLD",
+      "target": 55000000
+    },
+    {
+      "region": "WORLD",
+      "target": 56000000
+    },
+    {
+      "region": "WORLD",
+      "target": 57000000
+    },
+    {
+      "region": "WORLD",
+      "target": 58000000
+    },
+    {
+      "region": "WORLD",
+      "target": 59000000
+    },
+    {
+      "region": "WORLD",
+      "target": 60000000
+    },
+    {
+      "region": "WORLD",
+      "target": 61000000
+    },
+    {
+      "region": "WORLD",
+      "target": 62000000
+    },
+    {
+      "region": "WORLD",
+      "target": 63000000
+    },
+    {
+      "region": "WORLD",
+      "target": 64000000
+    },
+    {
+      "region": "WORLD",
+      "target": 65000000
+    },
+    {
+      "region": "WORLD",
+      "target": 66000000
+    },
+    {
+      "region": "WORLD",
+      "target": 67000000
+    },
+    {
+      "region": "WORLD",
+      "target": 68000000
+    },
+    {
+      "region": "WORLD",
+      "target": 69000000
+    },
+    {
+      "region": "WORLD",
+      "target": 70000000
+    },
+    {
+      "region": "WORLD",
+      "target": 71000000
+    },
+    {
+      "region": "WORLD",
+      "target": 72000000
+    },
+    {
+      "region": "WORLD",
+      "target": 73000000
+    },
+    {
+      "region": "WORLD",
+      "target": 74000000
+    },
+    {
+      "region": "WORLD",
+      "target": 75000000
+    },
+    {
+      "region": "WORLD",
+      "target": 76000000
+    },
+    {
+      "region": "WORLD",
+      "target": 77000000
+    },
+    {
+      "region": "WORLD",
+      "target": 78000000
+    },
+    {
+      "region": "WORLD",
+      "target": 79000000
+    },
+    {
+      "region": "WORLD",
+      "target": 80000000
+    },
+    {
+      "region": "WORLD",
+      "target": 81000000
+    },
+    {
+      "region": "WORLD",
+      "target": 82000000
+    },
+    {
+      "region": "WORLD",
+      "target": 83000000
+    },
+    {
+      "region": "WORLD",
+      "target": 84000000
+    },
+    {
+      "region": "WORLD",
+      "target": 85000000
+    },
+    {
+      "region": "WORLD",
+      "target": 86000000
+    },
+    {
+      "region": "WORLD",
+      "target": 87000000
+    },
+    {
+      "region": "WORLD",
+      "target": 88000000
+    },
+    {
+      "region": "WORLD",
+      "target": 89000000
+    },
+    {
+      "region": "WORLD",
+      "target": 90000000
+    },
+    {
+      "region": "WORLD",
+      "target": 91000000
+    },
+    {
+      "region": "WORLD",
+      "target": 92000000
+    },
+    {
+      "region": "WORLD",
+      "target": 93000000
+    },
+    {
+      "region": "WORLD",
+      "target": 94000000
+    },
+    {
+      "region": "WORLD",
+      "target": 95000000
+    },
+    {
+      "region": "WORLD",
+      "target": 96000000
+    },
+    {
+      "region": "WORLD",
+      "target": 97000000
+    },
+    {
+      "region": "WORLD",
+      "target": 98000000
+    },
+    {
+      "region": "WORLD",
+      "target": 99000000
+    },
+    {
+      "region": "WORLD",
+      "target": 100000000
+    },
+    {
+      "region": "WORLD",
+      "target": 105000000
+    },
+    {
+      "region": "WORLD",
+      "target": 110000000
+    },
+    {
+      "region": "WORLD",
+      "target": 115000000
+    },
+    {
+      "region": "WORLD",
+      "target": 120000000
+    },
+    {
+      "region": "WORLD",
+      "target": 125000000
+    },
+    {
+      "region": "WORLD",
+      "target": 130000000
+    },
+    {
+      "region": "WORLD",
+      "target": 135000000
+    },
+    {
+      "region": "WORLD",
+      "target": 140000000
+    },
+    {
+      "region": "WORLD",
+      "target": 145000000
+    },
+    {
+      "region": "WORLD",
+      "target": 150000000
+    },
+    {
+      "region": "WORLD",
+      "target": 155000000
+    },
+    {
+      "region": "WORLD",
+      "target": 160000000
+    },
+    {
+      "region": "WORLD",
+      "target": 165000000
+    },
+    {
+      "region": "WORLD",
+      "target": 170000000
+    },
+    {
+      "region": "WORLD",
+      "target": 175000000
+    },
+    {
+      "region": "WORLD",
+      "target": 180000000
+    },
+    {
+      "region": "WORLD",
+      "target": 185000000
+    },
+    {
+      "region": "WORLD",
+      "target": 190000000
+    },
+    {
+      "region": "WORLD",
+      "target": 195000000
+    },
+    {
+      "region": "WORLD",
+      "target": 200000000
+    },
+    {
+      "region": "WORLD",
+      "target": 205000000
+    },
+    {
+      "region": "WORLD",
+      "target": 210000000
+    },
+    {
+      "region": "WORLD",
+      "target": 215000000
+    },
+    {
+      "region": "WORLD",
+      "target": 220000000
+    },
+    {
+      "region": "WORLD",
+      "target": 225000000
+    },
+    {
+      "region": "WORLD",
+      "target": 230000000
+    },
+    {
+      "region": "WORLD",
+      "target": 235000000
+    },
+    {
+      "region": "WORLD",
+      "target": 240000000
+    },
+    {
+      "region": "WORLD",
+      "target": 245000000
+    },
+    {
+      "region": "WORLD",
+      "target": 250000000
+    },
+    {
+      "region": "WORLD",
+      "target": 255000000
+    },
+    {
+      "region": "WORLD",
+      "target": 260000000
+    },
+    {
+      "region": "WORLD",
+      "target": 265000000
+    },
+    {
+      "region": "WORLD",
+      "target": 270000000
+    },
+    {
+      "region": "WORLD",
+      "target": 275000000
+    },
+    {
+      "region": "WORLD",
+      "target": 280000000
+    },
+    {
+      "region": "WORLD",
+      "target": 285000000
+    },
+    {
+      "region": "WORLD",
+      "target": 290000000
+    },
+    {
+      "region": "WORLD",
+      "target": 295000000
+    },
+    {
+      "region": "WORLD",
+      "target": 300000000
+    },
+    {
+      "region": "WORLD",
+      "target": 305000000
+    },
+    {
+      "region": "WORLD",
+      "target": 310000000
+    },
+    {
+      "region": "WORLD",
+      "target": 315000000
+    },
+    {
+      "region": "WORLD",
+      "target": 320000000
+    },
+    {
+      "region": "WORLD",
+      "target": 325000000
+    },
+    {
+      "region": "WORLD",
+      "target": 330000000
+    },
+    {
+      "region": "WORLD",
+      "target": 335000000
+    },
+    {
+      "region": "WORLD",
+      "target": 340000000
+    },
+    {
+      "region": "WORLD",
+      "target": 345000000
+    },
+    {
+      "region": "WORLD",
+      "target": 350000000
+    },
+    {
+      "region": "WORLD",
+      "target": 355000000
+    },
+    {
+      "region": "WORLD",
+      "target": 360000000
+    },
+    {
+      "region": "WORLD",
+      "target": 365000000
+    },
+    {
+      "region": "WORLD",
+      "target": 370000000
+    },
+    {
+      "region": "WORLD",
+      "target": 375000000
+    },
+    {
+      "region": "WORLD",
+      "target": 380000000
+    },
+    {
+      "region": "WORLD",
+      "target": 385000000
+    },
+    {
+      "region": "WORLD",
+      "target": 390000000
+    },
+    {
+      "region": "WORLD",
+      "target": 395000000
+    },
+    {
+      "region": "WORLD",
+      "target": 400000000
+    },
+    {
+      "region": "WORLD",
+      "target": 405000000
+    },
+    {
+      "region": "WORLD",
+      "target": 410000000
+    },
+    {
+      "region": "WORLD",
+      "target": 415000000
+    },
+    {
+      "region": "WORLD",
+      "target": 420000000
+    },
+    {
+      "region": "WORLD",
+      "target": 425000000
+    },
+    {
+      "region": "WORLD",
+      "target": 430000000
+    },
+    {
+      "region": "WORLD",
+      "target": 435000000
+    },
+    {
+      "region": "WORLD",
+      "target": 440000000
+    },
+    {
+      "region": "WORLD",
+      "target": 445000000
+    },
+    {
+      "region": "WORLD",
+      "target": 450000000
+    },
+    {
+      "region": "WORLD",
+      "target": 455000000
+    },
+    {
+      "region": "WORLD",
+      "target": 460000000
+    },
+    {
+      "region": "WORLD",
+      "target": 465000000
+    },
+    {
+      "region": "WORLD",
+      "target": 470000000
+    },
+    {
+      "region": "WORLD",
+      "target": 475000000
+    },
+    {
+      "region": "WORLD",
+      "target": 480000000
+    },
+    {
+      "region": "WORLD",
+      "target": 485000000
+    },
+    {
+      "region": "WORLD",
+      "target": 490000000
+    },
+    {
+      "region": "WORLD",
+      "target": 495000000
+    },
+    {
+      "region": "WORLD",
+      "target": 500000000
+    },
+    {
+      "region": "WORLD",
+      "target": 550000000
+    },
+    {
+      "region": "WORLD",
+      "target": 600000000
+    },
+    {
+      "region": "WORLD",
+      "target": 650000000
+    },
+    {
+      "region": "WORLD",
+      "target": 700000000
+    },
+    {
+      "region": "WORLD",
+      "target": 750000000
+    },
+    {
+      "region": "WORLD",
+      "target": 800000000
+    },
+    {
+      "region": "WORLD",
+      "target": 850000000
+    },
+    {
+      "region": "WORLD",
+      "target": 900000000
+    },
+    {
+      "region": "WORLD",
+      "target": 950000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1000000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1050000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1100000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1150000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1200000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1450000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1500000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1550000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1600000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1650000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1700000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1750000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1800000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1850000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1900000000
+    },
+    {
+      "region": "WORLD",
+      "target": 1950000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2000000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2050000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2100000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2150000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2200000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2250000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2300000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2350000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2400000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2550000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2650000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2850000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2900000000
+    },
+    {
+      "region": "WORLD",
+      "target": 2950000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3000000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3050000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3100000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3150000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3200000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3250000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3300000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3350000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3400000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3500000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3550000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3650000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3750000000
+    },
+    {
+      "region": "WORLD",
+      "target": 3950000000
+    },
+    {
+      "region": "AF",
+      "target": 10000000
+    },
+    {
+      "region": "AF",
+      "target": 11000000
+    },
+    {
+      "region": "AF",
+      "target": 12000000
+    },
+    {
+      "region": "AF",
+      "target": 13000000
+    },
+    {
+      "region": "AF",
+      "target": 14000000
+    },
+    {
+      "region": "AF",
+      "target": 15000000
+    },
+    {
+      "region": "AF",
+      "target": 16000000
+    },
+    {
+      "region": "AF",
+      "target": 17000000
+    },
+    {
+      "region": "AF",
+      "target": 18000000
+    },
+    {
+      "region": "AF",
+      "target": 19000000
+    },
+    {
+      "region": "AF",
+      "target": 20000000
+    },
+    {
+      "region": "AF",
+      "target": 21000000
+    },
+    {
+      "region": "AF",
+      "target": 22000000
+    },
+    {
+      "region": "AF",
+      "target": 23000000
+    },
+    {
+      "region": "AF",
+      "target": 24000000
+    },
+    {
+      "region": "AF",
+      "target": 25000000
+    },
+    {
+      "region": "AF",
+      "target": 26000000
+    },
+    {
+      "region": "AF",
+      "target": 27000000
+    },
+    {
+      "region": "AF",
+      "target": 28000000
+    },
+    {
+      "region": "AF",
+      "target": 29000000
+    },
+    {
+      "region": "AF",
+      "target": 30000000
+    },
+    {
+      "region": "AF",
+      "target": 31000000
+    },
+    {
+      "region": "AF",
+      "target": 32000000
+    },
+    {
+      "region": "AF",
+      "target": 33000000
+    },
+    {
+      "region": "AF",
+      "target": 34000000
+    },
+    {
+      "region": "AF",
+      "target": 35000000
+    },
+    {
+      "region": "AF",
+      "target": 36000000
+    },
+    {
+      "region": "AF",
+      "target": 37000000
+    },
+    {
+      "region": "AF",
+      "target": 38000000
+    },
+    {
+      "region": "AF",
+      "target": 39000000
+    },
+    {
+      "region": "AF",
+      "target": 40000000
+    },
+    {
+      "region": "AF",
+      "target": 41000000
+    },
+    {
+      "region": "AF",
+      "target": 42000000
+    },
+    {
+      "region": "AF",
+      "target": 43000000
+    },
+    {
+      "region": "AF",
+      "target": 44000000
+    },
+    {
+      "region": "AF",
+      "target": 45000000
+    },
+    {
+      "region": "AF",
+      "target": 46000000
+    },
+    {
+      "region": "AF",
+      "target": 47000000
+    },
+    {
+      "region": "AF",
+      "target": 48000000
+    },
+    {
+      "region": "AF",
+      "target": 49000000
+    },
+    {
+      "region": "AF",
+      "target": 50000000
+    },
+    {
+      "region": "AF",
+      "target": 51000000
+    },
+    {
+      "region": "AF",
+      "target": 52000000
+    },
+    {
+      "region": "AF",
+      "target": 53000000
+    },
+    {
+      "region": "AF",
+      "target": 54000000
+    },
+    {
+      "region": "AF",
+      "target": 55000000
+    },
+    {
+      "region": "AF",
+      "target": 56000000
+    },
+    {
+      "region": "AF",
+      "target": 57000000
+    },
+    {
+      "region": "AF",
+      "target": 58000000
+    },
+    {
+      "region": "AF",
+      "target": 59000000
+    },
+    {
+      "region": "AF",
+      "target": 60000000
+    },
+    {
+      "region": "AF",
+      "target": 61000000
+    },
+    {
+      "region": "AF",
+      "target": 62000000
+    },
+    {
+      "region": "AF",
+      "target": 63000000
+    },
+    {
+      "region": "AF",
+      "target": 64000000
+    },
+    {
+      "region": "AF",
+      "target": 65000000
+    },
+    {
+      "region": "AF",
+      "target": 66000000
+    },
+    {
+      "region": "AF",
+      "target": 67000000
+    },
+    {
+      "region": "AF",
+      "target": 68000000
+    },
+    {
+      "region": "AF",
+      "target": 69000000
+    },
+    {
+      "region": "AF",
+      "target": 70000000
+    },
+    {
+      "region": "AF",
+      "target": 71000000
+    },
+    {
+      "region": "AF",
+      "target": 72000000
+    },
+    {
+      "region": "AF",
+      "target": 73000000
+    },
+    {
+      "region": "AF",
+      "target": 74000000
+    },
+    {
+      "region": "AF",
+      "target": 75000000
+    },
+    {
+      "region": "AF",
+      "target": 76000000
+    },
+    {
+      "region": "AF",
+      "target": 77000000
+    },
+    {
+      "region": "AF",
+      "target": 78000000
+    },
+    {
+      "region": "AF",
+      "target": 79000000
+    },
+    {
+      "region": "AF",
+      "target": 80000000
+    },
+    {
+      "region": "AF",
+      "target": 81000000
+    },
+    {
+      "region": "AF",
+      "target": 82000000
+    },
+    {
+      "region": "AF",
+      "target": 83000000
+    },
+    {
+      "region": "AF",
+      "target": 84000000
+    },
+    {
+      "region": "AF",
+      "target": 85000000
+    },
+    {
+      "region": "AF",
+      "target": 86000000
+    },
+    {
+      "region": "AF",
+      "target": 87000000
+    },
+    {
+      "region": "AF",
+      "target": 88000000
+    },
+    {
+      "region": "AF",
+      "target": 89000000
+    },
+    {
+      "region": "AF",
+      "target": 90000000
+    },
+    {
+      "region": "AF",
+      "target": 91000000
+    },
+    {
+      "region": "AF",
+      "target": 92000000
+    },
+    {
+      "region": "AF",
+      "target": 93000000
+    },
+    {
+      "region": "AF",
+      "target": 94000000
+    },
+    {
+      "region": "AF",
+      "target": 95000000
+    },
+    {
+      "region": "AF",
+      "target": 96000000
+    },
+    {
+      "region": "AF",
+      "target": 97000000
+    },
+    {
+      "region": "AF",
+      "target": 98000000
+    },
+    {
+      "region": "AF",
+      "target": 99000000
+    },
+    {
+      "region": "AF",
+      "target": 100000000
+    },
+    {
+      "region": "AF",
+      "target": 105000000
+    },
+    {
+      "region": "AF",
+      "target": 110000000
+    },
+    {
+      "region": "AF",
+      "target": 115000000
+    },
+    {
+      "region": "AF",
+      "target": 120000000
+    },
+    {
+      "region": "AF",
+      "target": 125000000
+    },
+    {
+      "region": "AF",
+      "target": 130000000
+    },
+    {
+      "region": "AF",
+      "target": 135000000
+    },
+    {
+      "region": "AF",
+      "target": 140000000
+    },
+    {
+      "region": "AF",
+      "target": 145000000
+    },
+    {
+      "region": "AF",
+      "target": 150000000
+    },
+    {
+      "region": "AF",
+      "target": 155000000
+    },
+    {
+      "region": "AF",
+      "target": 160000000
+    },
+    {
+      "region": "AF",
+      "target": 165000000
+    },
+    {
+      "region": "AF",
+      "target": 170000000
+    },
+    {
+      "region": "AF",
+      "target": 175000000
+    },
+    {
+      "region": "AF",
+      "target": 180000000
+    },
+    {
+      "region": "AF",
+      "target": 185000000
+    },
+    {
+      "region": "AF",
+      "target": 190000000
+    },
+    {
+      "region": "AF",
+      "target": 195000000
+    },
+    {
+      "region": "AF",
+      "target": 200000000
+    },
+    {
+      "region": "AF",
+      "target": 205000000
+    },
+    {
+      "region": "AF",
+      "target": 210000000
+    },
+    {
+      "region": "AF",
+      "target": 215000000
+    },
+    {
+      "region": "AF",
+      "target": 220000000
+    },
+    {
+      "region": "AF",
+      "target": 225000000
+    },
+    {
+      "region": "AF",
+      "target": 230000000
+    },
+    {
+      "region": "AF",
+      "target": 235000000
+    },
+    {
+      "region": "AF",
+      "target": 240000000
+    },
+    {
+      "region": "AF",
+      "target": 245000000
+    },
+    {
+      "region": "AF",
+      "target": 250000000
+    },
+    {
+      "region": "AF",
+      "target": 255000000
+    },
+    {
+      "region": "AF",
+      "target": 260000000
+    },
+    {
+      "region": "AF",
+      "target": 265000000
+    },
+    {
+      "region": "AF",
+      "target": 270000000
+    },
+    {
+      "region": "AF",
+      "target": 275000000
+    },
+    {
+      "region": "AF",
+      "target": 280000000
+    },
+    {
+      "region": "AF",
+      "target": 285000000
+    },
+    {
+      "region": "AF",
+      "target": 290000000
+    },
+    {
+      "region": "AF",
+      "target": 295000000
+    },
+    {
+      "region": "AF",
+      "target": 300000000
+    },
+    {
+      "region": "AF",
+      "target": 305000000
+    },
+    {
+      "region": "AF",
+      "target": 310000000
+    },
+    {
+      "region": "AF",
+      "target": 315000000
+    },
+    {
+      "region": "AF",
+      "target": 320000000
+    },
+    {
+      "region": "AF",
+      "target": 325000000
+    },
+    {
+      "region": "AF",
+      "target": 330000000
+    },
+    {
+      "region": "AF",
+      "target": 335000000
+    },
+    {
+      "region": "AF",
+      "target": 340000000
+    },
+    {
+      "region": "AF",
+      "target": 345000000
+    },
+    {
+      "region": "AF",
+      "target": 350000000
+    },
+    {
+      "region": "AF",
+      "target": 355000000
+    },
+    {
+      "region": "AF",
+      "target": 360000000
+    },
+    {
+      "region": "AF",
+      "target": 365000000
+    },
+    {
+      "region": "AF",
+      "target": 370000000
+    },
+    {
+      "region": "AF",
+      "target": 375000000
+    },
+    {
+      "region": "AF",
+      "target": 380000000
+    },
+    {
+      "region": "AF",
+      "target": 385000000
+    },
+    {
+      "region": "AF",
+      "target": 390000000
+    },
+    {
+      "region": "AF",
+      "target": 395000000
+    },
+    {
+      "region": "AF",
+      "target": 400000000
+    },
+    {
+      "region": "AF",
+      "target": 405000000
+    },
+    {
+      "region": "AF",
+      "target": 410000000
+    },
+    {
+      "region": "AF",
+      "target": 415000000
+    },
+    {
+      "region": "AF",
+      "target": 420000000
+    },
+    {
+      "region": "AF",
+      "target": 425000000
+    },
+    {
+      "region": "AF",
+      "target": 430000000
+    },
+    {
+      "region": "AF",
+      "target": 435000000
+    },
+    {
+      "region": "AF",
+      "target": 440000000
+    },
+    {
+      "region": "AF",
+      "target": 445000000
+    },
+    {
+      "region": "AF",
+      "target": 450000000
+    },
+    {
+      "region": "AF",
+      "target": 455000000
+    },
+    {
+      "region": "AF",
+      "target": 460000000
+    },
+    {
+      "region": "AF",
+      "target": 465000000
+    },
+    {
+      "region": "AF",
+      "target": 470000000
+    },
+    {
+      "region": "AF",
+      "target": 475000000
+    },
+    {
+      "region": "AF",
+      "target": 480000000
+    },
+    {
+      "region": "AF",
+      "target": 485000000
+    },
+    {
+      "region": "AF",
+      "target": 490000000
+    },
+    {
+      "region": "AF",
+      "target": 495000000
+    },
+    {
+      "region": "AF",
+      "target": 500000000
+    },
+    {
+      "region": "AF",
+      "target": 550000000
+    },
+    {
+      "region": "AF",
+      "target": 600000000
+    },
+    {
+      "region": "AF",
+      "target": 650000000
+    },
+    {
+      "region": "AF",
+      "target": 700000000
+    },
+    {
+      "region": "AF",
+      "target": 750000000
+    },
+    {
+      "region": "AF",
+      "target": 800000000
+    },
+    {
+      "region": "AF",
+      "target": 850000000
+    },
+    {
+      "region": "AF",
+      "target": 900000000
+    },
+    {
+      "region": "AF",
+      "target": 950000000
+    },
+    {
+      "region": "AF",
+      "target": 1000000000
+    },
+    {
+      "region": "AF",
+      "target": 1050000000
+    },
+    {
+      "region": "AF",
+      "target": 1100000000
+    },
+    {
+      "region": "AF",
+      "target": 1150000000
+    },
+    {
+      "region": "AF",
+      "target": 1200000000
+    },
+    {
+      "region": "AF",
+      "target": 1250000000
+    },
+    {
+      "region": "AF",
+      "target": 1300000000
+    },
+    {
+      "region": "AF",
+      "target": 1350000000
+    },
+    {
+      "region": "AF",
+      "target": 1400000000
+    },
+    {
+      "region": "AF",
+      "target": 1450000000
+    },
+    {
+      "region": "AF",
+      "target": 1500000000
+    },
+    {
+      "region": "AS",
+      "target": 10000000
+    },
+    {
+      "region": "AS",
+      "target": 11000000
+    },
+    {
+      "region": "AS",
+      "target": 12000000
+    },
+    {
+      "region": "AS",
+      "target": 13000000
+    },
+    {
+      "region": "AS",
+      "target": 14000000
+    },
+    {
+      "region": "AS",
+      "target": 15000000
+    },
+    {
+      "region": "AS",
+      "target": 16000000
+    },
+    {
+      "region": "AS",
+      "target": 17000000
+    },
+    {
+      "region": "AS",
+      "target": 18000000
+    },
+    {
+      "region": "AS",
+      "target": 19000000
+    },
+    {
+      "region": "AS",
+      "target": 20000000
+    },
+    {
+      "region": "AS",
+      "target": 21000000
+    },
+    {
+      "region": "AS",
+      "target": 22000000
+    },
+    {
+      "region": "AS",
+      "target": 23000000
+    },
+    {
+      "region": "AS",
+      "target": 24000000
+    },
+    {
+      "region": "AS",
+      "target": 25000000
+    },
+    {
+      "region": "AS",
+      "target": 26000000
+    },
+    {
+      "region": "AS",
+      "target": 27000000
+    },
+    {
+      "region": "AS",
+      "target": 28000000
+    },
+    {
+      "region": "AS",
+      "target": 29000000
+    },
+    {
+      "region": "AS",
+      "target": 30000000
+    },
+    {
+      "region": "AS",
+      "target": 31000000
+    },
+    {
+      "region": "AS",
+      "target": 32000000
+    },
+    {
+      "region": "AS",
+      "target": 33000000
+    },
+    {
+      "region": "AS",
+      "target": 34000000
+    },
+    {
+      "region": "AS",
+      "target": 35000000
+    },
+    {
+      "region": "AS",
+      "target": 36000000
+    },
+    {
+      "region": "AS",
+      "target": 37000000
+    },
+    {
+      "region": "AS",
+      "target": 38000000
+    },
+    {
+      "region": "AS",
+      "target": 39000000
+    },
+    {
+      "region": "AS",
+      "target": 40000000
+    },
+    {
+      "region": "AS",
+      "target": 41000000
+    },
+    {
+      "region": "AS",
+      "target": 42000000
+    },
+    {
+      "region": "AS",
+      "target": 43000000
+    },
+    {
+      "region": "AS",
+      "target": 44000000
+    },
+    {
+      "region": "AS",
+      "target": 45000000
+    },
+    {
+      "region": "AS",
+      "target": 46000000
+    },
+    {
+      "region": "AS",
+      "target": 47000000
+    },
+    {
+      "region": "AS",
+      "target": 48000000
+    },
+    {
+      "region": "AS",
+      "target": 49000000
+    },
+    {
+      "region": "AS",
+      "target": 50000000
+    },
+    {
+      "region": "AS",
+      "target": 51000000
+    },
+    {
+      "region": "AS",
+      "target": 52000000
+    },
+    {
+      "region": "AS",
+      "target": 53000000
+    },
+    {
+      "region": "AS",
+      "target": 54000000
+    },
+    {
+      "region": "AS",
+      "target": 55000000
+    },
+    {
+      "region": "AS",
+      "target": 56000000
+    },
+    {
+      "region": "AS",
+      "target": 57000000
+    },
+    {
+      "region": "AS",
+      "target": 58000000
+    },
+    {
+      "region": "AS",
+      "target": 59000000
+    },
+    {
+      "region": "AS",
+      "target": 60000000
+    },
+    {
+      "region": "AS",
+      "target": 61000000
+    },
+    {
+      "region": "AS",
+      "target": 62000000
+    },
+    {
+      "region": "AS",
+      "target": 63000000
+    },
+    {
+      "region": "AS",
+      "target": 64000000
+    },
+    {
+      "region": "AS",
+      "target": 65000000
+    },
+    {
+      "region": "AS",
+      "target": 66000000
+    },
+    {
+      "region": "AS",
+      "target": 67000000
+    },
+    {
+      "region": "AS",
+      "target": 68000000
+    },
+    {
+      "region": "AS",
+      "target": 69000000
+    },
+    {
+      "region": "AS",
+      "target": 70000000
+    },
+    {
+      "region": "AS",
+      "target": 71000000
+    },
+    {
+      "region": "AS",
+      "target": 72000000
+    },
+    {
+      "region": "AS",
+      "target": 73000000
+    },
+    {
+      "region": "AS",
+      "target": 74000000
+    },
+    {
+      "region": "AS",
+      "target": 75000000
+    },
+    {
+      "region": "AS",
+      "target": 76000000
+    },
+    {
+      "region": "AS",
+      "target": 77000000
+    },
+    {
+      "region": "AS",
+      "target": 78000000
+    },
+    {
+      "region": "AS",
+      "target": 79000000
+    },
+    {
+      "region": "AS",
+      "target": 80000000
+    },
+    {
+      "region": "AS",
+      "target": 81000000
+    },
+    {
+      "region": "AS",
+      "target": 82000000
+    },
+    {
+      "region": "AS",
+      "target": 83000000
+    },
+    {
+      "region": "AS",
+      "target": 84000000
+    },
+    {
+      "region": "AS",
+      "target": 85000000
+    },
+    {
+      "region": "AS",
+      "target": 86000000
+    },
+    {
+      "region": "AS",
+      "target": 87000000
+    },
+    {
+      "region": "AS",
+      "target": 88000000
+    },
+    {
+      "region": "AS",
+      "target": 89000000
+    },
+    {
+      "region": "AS",
+      "target": 90000000
+    },
+    {
+      "region": "AS",
+      "target": 91000000
+    },
+    {
+      "region": "AS",
+      "target": 92000000
+    },
+    {
+      "region": "AS",
+      "target": 93000000
+    },
+    {
+      "region": "AS",
+      "target": 94000000
+    },
+    {
+      "region": "AS",
+      "target": 95000000
+    },
+    {
+      "region": "AS",
+      "target": 96000000
+    },
+    {
+      "region": "AS",
+      "target": 97000000
+    },
+    {
+      "region": "AS",
+      "target": 98000000
+    },
+    {
+      "region": "AS",
+      "target": 99000000
+    },
+    {
+      "region": "AS",
+      "target": 100000000
+    },
+    {
+      "region": "AS",
+      "target": 105000000
+    },
+    {
+      "region": "AS",
+      "target": 110000000
+    },
+    {
+      "region": "AS",
+      "target": 115000000
+    },
+    {
+      "region": "AS",
+      "target": 120000000
+    },
+    {
+      "region": "AS",
+      "target": 125000000
+    },
+    {
+      "region": "AS",
+      "target": 130000000
+    },
+    {
+      "region": "AS",
+      "target": 135000000
+    },
+    {
+      "region": "AS",
+      "target": 140000000
+    },
+    {
+      "region": "AS",
+      "target": 145000000
+    },
+    {
+      "region": "AS",
+      "target": 150000000
+    },
+    {
+      "region": "AS",
+      "target": 155000000
+    },
+    {
+      "region": "AS",
+      "target": 160000000
+    },
+    {
+      "region": "AS",
+      "target": 165000000
+    },
+    {
+      "region": "AS",
+      "target": 170000000
+    },
+    {
+      "region": "AS",
+      "target": 175000000
+    },
+    {
+      "region": "AS",
+      "target": 180000000
+    },
+    {
+      "region": "AS",
+      "target": 185000000
+    },
+    {
+      "region": "AS",
+      "target": 190000000
+    },
+    {
+      "region": "AS",
+      "target": 195000000
+    },
+    {
+      "region": "AS",
+      "target": 200000000
+    },
+    {
+      "region": "AS",
+      "target": 205000000
+    },
+    {
+      "region": "AS",
+      "target": 210000000
+    },
+    {
+      "region": "AS",
+      "target": 215000000
+    },
+    {
+      "region": "AS",
+      "target": 220000000
+    },
+    {
+      "region": "AS",
+      "target": 225000000
+    },
+    {
+      "region": "AS",
+      "target": 230000000
+    },
+    {
+      "region": "AS",
+      "target": 235000000
+    },
+    {
+      "region": "AS",
+      "target": 240000000
+    },
+    {
+      "region": "AS",
+      "target": 245000000
+    },
+    {
+      "region": "AS",
+      "target": 250000000
+    },
+    {
+      "region": "AS",
+      "target": 255000000
+    },
+    {
+      "region": "AS",
+      "target": 260000000
+    },
+    {
+      "region": "AS",
+      "target": 265000000
+    },
+    {
+      "region": "AS",
+      "target": 270000000
+    },
+    {
+      "region": "AS",
+      "target": 275000000
+    },
+    {
+      "region": "AS",
+      "target": 280000000
+    },
+    {
+      "region": "AS",
+      "target": 285000000
+    },
+    {
+      "region": "AS",
+      "target": 290000000
+    },
+    {
+      "region": "AS",
+      "target": 295000000
+    },
+    {
+      "region": "AS",
+      "target": 300000000
+    },
+    {
+      "region": "AS",
+      "target": 305000000
+    },
+    {
+      "region": "AS",
+      "target": 310000000
+    },
+    {
+      "region": "AS",
+      "target": 315000000
+    },
+    {
+      "region": "AS",
+      "target": 320000000
+    },
+    {
+      "region": "AS",
+      "target": 325000000
+    },
+    {
+      "region": "AS",
+      "target": 330000000
+    },
+    {
+      "region": "AS",
+      "target": 335000000
+    },
+    {
+      "region": "AS",
+      "target": 340000000
+    },
+    {
+      "region": "AS",
+      "target": 345000000
+    },
+    {
+      "region": "AS",
+      "target": 350000000
+    },
+    {
+      "region": "AS",
+      "target": 355000000
+    },
+    {
+      "region": "AS",
+      "target": 360000000
+    },
+    {
+      "region": "AS",
+      "target": 365000000
+    },
+    {
+      "region": "AS",
+      "target": 370000000
+    },
+    {
+      "region": "AS",
+      "target": 375000000
+    },
+    {
+      "region": "AS",
+      "target": 380000000
+    },
+    {
+      "region": "AS",
+      "target": 385000000
+    },
+    {
+      "region": "AS",
+      "target": 390000000
+    },
+    {
+      "region": "AS",
+      "target": 395000000
+    },
+    {
+      "region": "AS",
+      "target": 400000000
+    },
+    {
+      "region": "AS",
+      "target": 405000000
+    },
+    {
+      "region": "AS",
+      "target": 410000000
+    },
+    {
+      "region": "AS",
+      "target": 415000000
+    },
+    {
+      "region": "AS",
+      "target": 420000000
+    },
+    {
+      "region": "AS",
+      "target": 425000000
+    },
+    {
+      "region": "AS",
+      "target": 430000000
+    },
+    {
+      "region": "AS",
+      "target": 435000000
+    },
+    {
+      "region": "AS",
+      "target": 440000000
+    },
+    {
+      "region": "AS",
+      "target": 445000000
+    },
+    {
+      "region": "AS",
+      "target": 450000000
+    },
+    {
+      "region": "AS",
+      "target": 455000000
+    },
+    {
+      "region": "AS",
+      "target": 460000000
+    },
+    {
+      "region": "AS",
+      "target": 465000000
+    },
+    {
+      "region": "AS",
+      "target": 470000000
+    },
+    {
+      "region": "AS",
+      "target": 475000000
+    },
+    {
+      "region": "AS",
+      "target": 480000000
+    },
+    {
+      "region": "AS",
+      "target": 485000000
+    },
+    {
+      "region": "AS",
+      "target": 490000000
+    },
+    {
+      "region": "AS",
+      "target": 495000000
+    },
+    {
+      "region": "AS",
+      "target": 500000000
+    },
+    {
+      "region": "AS",
+      "target": 550000000
+    },
+    {
+      "region": "AS",
+      "target": 600000000
+    },
+    {
+      "region": "AS",
+      "target": 650000000
+    },
+    {
+      "region": "AS",
+      "target": 700000000
+    },
+    {
+      "region": "AS",
+      "target": 750000000
+    },
+    {
+      "region": "AS",
+      "target": 800000000
+    },
+    {
+      "region": "AS",
+      "target": 850000000
+    },
+    {
+      "region": "AS",
+      "target": 900000000
+    },
+    {
+      "region": "AS",
+      "target": 950000000
+    },
+    {
+      "region": "AS",
+      "target": 1000000000
+    },
+    {
+      "region": "AS",
+      "target": 1050000000
+    },
+    {
+      "region": "AS",
+      "target": 1100000000
+    },
+    {
+      "region": "AS",
+      "target": 1150000000
+    },
+    {
+      "region": "AS",
+      "target": 1200000000
+    },
+    {
+      "region": "AS",
+      "target": 1250000000
+    },
+    {
+      "region": "AS",
+      "target": 1300000000
+    },
+    {
+      "region": "AS",
+      "target": 1450000000
+    },
+    {
+      "region": "AS",
+      "target": 1500000000
+    },
+    {
+      "region": "AS",
+      "target": 1550000000
+    },
+    {
+      "region": "AS",
+      "target": 1600000000
+    },
+    {
+      "region": "AS",
+      "target": 1650000000
+    },
+    {
+      "region": "AS",
+      "target": 1700000000
+    },
+    {
+      "region": "AS",
+      "target": 1750000000
+    },
+    {
+      "region": "AS",
+      "target": 1800000000
+    },
+    {
+      "region": "AS",
+      "target": 1850000000
+    },
+    {
+      "region": "AS",
+      "target": 1900000000
+    },
+    {
+      "region": "AS",
+      "target": 1950000000
+    },
+    {
+      "region": "AS",
+      "target": 2000000000
+    },
+    {
+      "region": "AS",
+      "target": 2050000000
+    },
+    {
+      "region": "AS",
+      "target": 2100000000
+    },
+    {
+      "region": "AS",
+      "target": 2150000000
+    },
+    {
+      "region": "AS",
+      "target": 2200000000
+    },
+    {
+      "region": "AS",
+      "target": 2250000000
+    },
+    {
+      "region": "AS",
+      "target": 2300000000
+    },
+    {
+      "region": "AS",
+      "target": 2350000000
+    },
+    {
+      "region": "AS",
+      "target": 2400000000
+    },
+    {
+      "region": "AS",
+      "target": 2450000000
+    },
+    {
+      "region": "AS",
+      "target": 2500000000
+    },
+    {
+      "region": "AS",
+      "target": 2550000000
+    },
+    {
+      "region": "AS",
+      "target": 2600000000
+    },
+    {
+      "region": "AS",
+      "target": 2850000000
+    },
+    {
+      "region": "AS",
+      "target": 2900000000
+    },
+    {
+      "region": "AS",
+      "target": 2950000000
+    },
+    {
+      "region": "AS",
+      "target": 3000000000
+    },
+    {
+      "region": "AS",
+      "target": 3050000000
+    },
+    {
+      "region": "AS",
+      "target": 3100000000
+    },
+    {
+      "region": "AS",
+      "target": 3150000000
+    },
+    {
+      "region": "AS",
+      "target": 3200000000
+    },
+    {
+      "region": "AS",
+      "target": 3250000000
+    },
+    {
+      "region": "AS",
+      "target": 3300000000
+    },
+    {
+      "region": "AS",
+      "target": 3350000000
+    },
+    {
+      "region": "AS",
+      "target": 3400000000
+    },
+    {
+      "region": "AS",
+      "target": 3450000000
+    },
+    {
+      "region": "AS",
+      "target": 3500000000
+    },
+    {
+      "region": "AS",
+      "target": 3550000000
+    },
+    {
+      "region": "AS",
+      "target": 3600000000
+    },
+    {
+      "region": "AS",
+      "target": 3650000000
+    },
+    {
+      "region": "AS",
+      "target": 3700000000
+    },
+    {
+      "region": "AS",
+      "target": 3750000000
+    },
+    {
+      "region": "AS",
+      "target": 3800000000
+    },
+    {
+      "region": "AS",
+      "target": 3850000000
+    },
+    {
+      "region": "AS",
+      "target": 3900000000
+    },
+    {
+      "region": "AS",
+      "target": 3950000000
+    },
+    {
+      "region": "AS",
+      "target": 4000000000
+    },
+    {
+      "region": "EU",
+      "target": 10000000
+    },
+    {
+      "region": "EU",
+      "target": 11000000
+    },
+    {
+      "region": "EU",
+      "target": 12000000
+    },
+    {
+      "region": "EU",
+      "target": 13000000
+    },
+    {
+      "region": "EU",
+      "target": 14000000
+    },
+    {
+      "region": "EU",
+      "target": 15000000
+    },
+    {
+      "region": "EU",
+      "target": 16000000
+    },
+    {
+      "region": "EU",
+      "target": 17000000
+    },
+    {
+      "region": "EU",
+      "target": 18000000
+    },
+    {
+      "region": "EU",
+      "target": 19000000
+    },
+    {
+      "region": "EU",
+      "target": 20000000
+    },
+    {
+      "region": "EU",
+      "target": 21000000
+    },
+    {
+      "region": "EU",
+      "target": 22000000
+    },
+    {
+      "region": "EU",
+      "target": 23000000
+    },
+    {
+      "region": "EU",
+      "target": 24000000
+    },
+    {
+      "region": "EU",
+      "target": 25000000
+    },
+    {
+      "region": "EU",
+      "target": 26000000
+    },
+    {
+      "region": "EU",
+      "target": 27000000
+    },
+    {
+      "region": "EU",
+      "target": 28000000
+    },
+    {
+      "region": "EU",
+      "target": 29000000
+    },
+    {
+      "region": "EU",
+      "target": 30000000
+    },
+    {
+      "region": "EU",
+      "target": 31000000
+    },
+    {
+      "region": "EU",
+      "target": 32000000
+    },
+    {
+      "region": "EU",
+      "target": 33000000
+    },
+    {
+      "region": "EU",
+      "target": 34000000
+    },
+    {
+      "region": "EU",
+      "target": 35000000
+    },
+    {
+      "region": "EU",
+      "target": 36000000
+    },
+    {
+      "region": "EU",
+      "target": 37000000
+    },
+    {
+      "region": "EU",
+      "target": 38000000
+    },
+    {
+      "region": "EU",
+      "target": 39000000
+    },
+    {
+      "region": "EU",
+      "target": 40000000
+    },
+    {
+      "region": "EU",
+      "target": 41000000
+    },
+    {
+      "region": "EU",
+      "target": 42000000
+    },
+    {
+      "region": "EU",
+      "target": 43000000
+    },
+    {
+      "region": "EU",
+      "target": 44000000
+    },
+    {
+      "region": "EU",
+      "target": 45000000
+    },
+    {
+      "region": "EU",
+      "target": 46000000
+    },
+    {
+      "region": "EU",
+      "target": 47000000
+    },
+    {
+      "region": "EU",
+      "target": 48000000
+    },
+    {
+      "region": "EU",
+      "target": 49000000
+    },
+    {
+      "region": "EU",
+      "target": 50000000
+    },
+    {
+      "region": "EU",
+      "target": 51000000
+    },
+    {
+      "region": "EU",
+      "target": 52000000
+    },
+    {
+      "region": "EU",
+      "target": 53000000
+    },
+    {
+      "region": "EU",
+      "target": 54000000
+    },
+    {
+      "region": "EU",
+      "target": 55000000
+    },
+    {
+      "region": "EU",
+      "target": 56000000
+    },
+    {
+      "region": "EU",
+      "target": 57000000
+    },
+    {
+      "region": "EU",
+      "target": 58000000
+    },
+    {
+      "region": "EU",
+      "target": 59000000
+    },
+    {
+      "region": "EU",
+      "target": 60000000
+    },
+    {
+      "region": "EU",
+      "target": 61000000
+    },
+    {
+      "region": "EU",
+      "target": 62000000
+    },
+    {
+      "region": "EU",
+      "target": 63000000
+    },
+    {
+      "region": "EU",
+      "target": 64000000
+    },
+    {
+      "region": "EU",
+      "target": 65000000
+    },
+    {
+      "region": "EU",
+      "target": 66000000
+    },
+    {
+      "region": "EU",
+      "target": 67000000
+    },
+    {
+      "region": "EU",
+      "target": 68000000
+    },
+    {
+      "region": "EU",
+      "target": 69000000
+    },
+    {
+      "region": "EU",
+      "target": 70000000
+    },
+    {
+      "region": "EU",
+      "target": 71000000
+    },
+    {
+      "region": "EU",
+      "target": 72000000
+    },
+    {
+      "region": "EU",
+      "target": 73000000
+    },
+    {
+      "region": "EU",
+      "target": 74000000
+    },
+    {
+      "region": "EU",
+      "target": 75000000
+    },
+    {
+      "region": "EU",
+      "target": 76000000
+    },
+    {
+      "region": "EU",
+      "target": 77000000
+    },
+    {
+      "region": "EU",
+      "target": 78000000
+    },
+    {
+      "region": "EU",
+      "target": 79000000
+    },
+    {
+      "region": "EU",
+      "target": 80000000
+    },
+    {
+      "region": "EU",
+      "target": 81000000
+    },
+    {
+      "region": "EU",
+      "target": 82000000
+    },
+    {
+      "region": "EU",
+      "target": 83000000
+    },
+    {
+      "region": "EU",
+      "target": 84000000
+    },
+    {
+      "region": "EU",
+      "target": 85000000
+    },
+    {
+      "region": "EU",
+      "target": 86000000
+    },
+    {
+      "region": "EU",
+      "target": 87000000
+    },
+    {
+      "region": "EU",
+      "target": 88000000
+    },
+    {
+      "region": "EU",
+      "target": 89000000
+    },
+    {
+      "region": "EU",
+      "target": 90000000
+    },
+    {
+      "region": "EU",
+      "target": 91000000
+    },
+    {
+      "region": "EU",
+      "target": 92000000
+    },
+    {
+      "region": "EU",
+      "target": 93000000
+    },
+    {
+      "region": "EU",
+      "target": 94000000
+    },
+    {
+      "region": "EU",
+      "target": 95000000
+    },
+    {
+      "region": "EU",
+      "target": 96000000
+    },
+    {
+      "region": "EU",
+      "target": 97000000
+    },
+    {
+      "region": "EU",
+      "target": 98000000
+    },
+    {
+      "region": "EU",
+      "target": 99000000
+    },
+    {
+      "region": "EU",
+      "target": 100000000
+    },
+    {
+      "region": "EU",
+      "target": 105000000
+    },
+    {
+      "region": "EU",
+      "target": 110000000
+    },
+    {
+      "region": "EU",
+      "target": 115000000
+    },
+    {
+      "region": "EU",
+      "target": 120000000
+    },
+    {
+      "region": "EU",
+      "target": 125000000
+    },
+    {
+      "region": "EU",
+      "target": 130000000
+    },
+    {
+      "region": "EU",
+      "target": 135000000
+    },
+    {
+      "region": "EU",
+      "target": 140000000
+    },
+    {
+      "region": "EU",
+      "target": 145000000
+    },
+    {
+      "region": "EU",
+      "target": 150000000
+    },
+    {
+      "region": "EU",
+      "target": 155000000
+    },
+    {
+      "region": "EU",
+      "target": 160000000
+    },
+    {
+      "region": "EU",
+      "target": 165000000
+    },
+    {
+      "region": "EU",
+      "target": 170000000
+    },
+    {
+      "region": "EU",
+      "target": 175000000
+    },
+    {
+      "region": "EU",
+      "target": 180000000
+    },
+    {
+      "region": "EU",
+      "target": 185000000
+    },
+    {
+      "region": "EU",
+      "target": 190000000
+    },
+    {
+      "region": "EU",
+      "target": 195000000
+    },
+    {
+      "region": "EU",
+      "target": 200000000
+    },
+    {
+      "region": "EU",
+      "target": 205000000
+    },
+    {
+      "region": "EU",
+      "target": 210000000
+    },
+    {
+      "region": "EU",
+      "target": 215000000
+    },
+    {
+      "region": "EU",
+      "target": 220000000
+    },
+    {
+      "region": "EU",
+      "target": 225000000
+    },
+    {
+      "region": "EU",
+      "target": 230000000
+    },
+    {
+      "region": "EU",
+      "target": 235000000
+    },
+    {
+      "region": "EU",
+      "target": 240000000
+    },
+    {
+      "region": "EU",
+      "target": 245000000
+    },
+    {
+      "region": "EU",
+      "target": 250000000
+    },
+    {
+      "region": "EU",
+      "target": 255000000
+    },
+    {
+      "region": "EU",
+      "target": 260000000
+    },
+    {
+      "region": "EU",
+      "target": 265000000
+    },
+    {
+      "region": "EU",
+      "target": 270000000
+    },
+    {
+      "region": "EU",
+      "target": 275000000
+    },
+    {
+      "region": "EU",
+      "target": 280000000
+    },
+    {
+      "region": "EU",
+      "target": 285000000
+    },
+    {
+      "region": "EU",
+      "target": 290000000
+    },
+    {
+      "region": "EU",
+      "target": 295000000
+    },
+    {
+      "region": "EU",
+      "target": 300000000
+    },
+    {
+      "region": "EU",
+      "target": 305000000
+    },
+    {
+      "region": "EU",
+      "target": 310000000
+    },
+    {
+      "region": "EU",
+      "target": 315000000
+    },
+    {
+      "region": "EU",
+      "target": 320000000
+    },
+    {
+      "region": "EU",
+      "target": 325000000
+    },
+    {
+      "region": "EU",
+      "target": 330000000
+    },
+    {
+      "region": "EU",
+      "target": 335000000
+    },
+    {
+      "region": "EU",
+      "target": 340000000
+    },
+    {
+      "region": "EU",
+      "target": 345000000
+    },
+    {
+      "region": "EU",
+      "target": 350000000
+    },
+    {
+      "region": "EU",
+      "target": 355000000
+    },
+    {
+      "region": "EU",
+      "target": 360000000
+    },
+    {
+      "region": "EU",
+      "target": 365000000
+    },
+    {
+      "region": "EU",
+      "target": 370000000
+    },
+    {
+      "region": "EU",
+      "target": 375000000
+    },
+    {
+      "region": "EU",
+      "target": 380000000
+    },
+    {
+      "region": "EU",
+      "target": 385000000
+    },
+    {
+      "region": "EU",
+      "target": 390000000
+    },
+    {
+      "region": "EU",
+      "target": 395000000
+    },
+    {
+      "region": "EU",
+      "target": 400000000
+    },
+    {
+      "region": "EU",
+      "target": 405000000
+    },
+    {
+      "region": "EU",
+      "target": 410000000
+    },
+    {
+      "region": "EU",
+      "target": 415000000
+    },
+    {
+      "region": "EU",
+      "target": 420000000
+    },
+    {
+      "region": "EU",
+      "target": 425000000
+    },
+    {
+      "region": "EU",
+      "target": 430000000
+    },
+    {
+      "region": "EU",
+      "target": 435000000
+    },
+    {
+      "region": "EU",
+      "target": 440000000
+    },
+    {
+      "region": "EU",
+      "target": 445000000
+    },
+    {
+      "region": "EU",
+      "target": 450000000
+    },
+    {
+      "region": "EU",
+      "target": 455000000
+    },
+    {
+      "region": "EU",
+      "target": 460000000
+    },
+    {
+      "region": "EU",
+      "target": 465000000
+    },
+    {
+      "region": "EU",
+      "target": 470000000
+    },
+    {
+      "region": "EU",
+      "target": 475000000
+    },
+    {
+      "region": "EU",
+      "target": 480000000
+    },
+    {
+      "region": "EU",
+      "target": 485000000
+    },
+    {
+      "region": "EU",
+      "target": 490000000
+    },
+    {
+      "region": "EU",
+      "target": 500000000
+    },
+    {
+      "region": "EU",
+      "target": 550000000
+    },
+    {
+      "region": "EU",
+      "target": 600000000
+    },
+    {
+      "region": "EU",
+      "target": 650000000
+    },
+    {
+      "region": "EU",
+      "target": 700000000
+    },
+    {
+      "region": "EU",
+      "target": 750000000
+    },
+    {
+      "region": "NA",
+      "target": 10000000
+    },
+    {
+      "region": "NA",
+      "target": 11000000
+    },
+    {
+      "region": "NA",
+      "target": 12000000
+    },
+    {
+      "region": "NA",
+      "target": 13000000
+    },
+    {
+      "region": "NA",
+      "target": 14000000
+    },
+    {
+      "region": "NA",
+      "target": 15000000
+    },
+    {
+      "region": "NA",
+      "target": 16000000
+    },
+    {
+      "region": "NA",
+      "target": 17000000
+    },
+    {
+      "region": "NA",
+      "target": 18000000
+    },
+    {
+      "region": "NA",
+      "target": 19000000
+    },
+    {
+      "region": "NA",
+      "target": 20000000
+    },
+    {
+      "region": "NA",
+      "target": 21000000
+    },
+    {
+      "region": "NA",
+      "target": 22000000
+    },
+    {
+      "region": "NA",
+      "target": 23000000
+    },
+    {
+      "region": "NA",
+      "target": 24000000
+    },
+    {
+      "region": "NA",
+      "target": 25000000
+    },
+    {
+      "region": "NA",
+      "target": 26000000
+    },
+    {
+      "region": "NA",
+      "target": 27000000
+    },
+    {
+      "region": "NA",
+      "target": 28000000
+    },
+    {
+      "region": "NA",
+      "target": 29000000
+    },
+    {
+      "region": "NA",
+      "target": 30000000
+    },
+    {
+      "region": "NA",
+      "target": 31000000
+    },
+    {
+      "region": "NA",
+      "target": 32000000
+    },
+    {
+      "region": "NA",
+      "target": 33000000
+    },
+    {
+      "region": "NA",
+      "target": 34000000
+    },
+    {
+      "region": "NA",
+      "target": 35000000
+    },
+    {
+      "region": "NA",
+      "target": 36000000
+    },
+    {
+      "region": "NA",
+      "target": 37000000
+    },
+    {
+      "region": "NA",
+      "target": 38000000
+    },
+    {
+      "region": "NA",
+      "target": 39000000
+    },
+    {
+      "region": "NA",
+      "target": 40000000
+    },
+    {
+      "region": "NA",
+      "target": 41000000
+    },
+    {
+      "region": "NA",
+      "target": 42000000
+    },
+    {
+      "region": "NA",
+      "target": 43000000
+    },
+    {
+      "region": "NA",
+      "target": 44000000
+    },
+    {
+      "region": "NA",
+      "target": 45000000
+    },
+    {
+      "region": "NA",
+      "target": 46000000
+    },
+    {
+      "region": "NA",
+      "target": 47000000
+    },
+    {
+      "region": "NA",
+      "target": 48000000
+    },
+    {
+      "region": "NA",
+      "target": 49000000
+    },
+    {
+      "region": "NA",
+      "target": 50000000
+    },
+    {
+      "region": "NA",
+      "target": 51000000
+    },
+    {
+      "region": "NA",
+      "target": 52000000
+    },
+    {
+      "region": "NA",
+      "target": 53000000
+    },
+    {
+      "region": "NA",
+      "target": 54000000
+    },
+    {
+      "region": "NA",
+      "target": 55000000
+    },
+    {
+      "region": "NA",
+      "target": 56000000
+    },
+    {
+      "region": "NA",
+      "target": 57000000
+    },
+    {
+      "region": "NA",
+      "target": 58000000
+    },
+    {
+      "region": "NA",
+      "target": 59000000
+    },
+    {
+      "region": "NA",
+      "target": 60000000
+    },
+    {
+      "region": "NA",
+      "target": 61000000
+    },
+    {
+      "region": "NA",
+      "target": 62000000
+    },
+    {
+      "region": "NA",
+      "target": 63000000
+    },
+    {
+      "region": "NA",
+      "target": 64000000
+    },
+    {
+      "region": "NA",
+      "target": 65000000
+    },
+    {
+      "region": "NA",
+      "target": 66000000
+    },
+    {
+      "region": "NA",
+      "target": 67000000
+    },
+    {
+      "region": "NA",
+      "target": 68000000
+    },
+    {
+      "region": "NA",
+      "target": 69000000
+    },
+    {
+      "region": "NA",
+      "target": 70000000
+    },
+    {
+      "region": "NA",
+      "target": 71000000
+    },
+    {
+      "region": "NA",
+      "target": 72000000
+    },
+    {
+      "region": "NA",
+      "target": 73000000
+    },
+    {
+      "region": "NA",
+      "target": 74000000
+    },
+    {
+      "region": "NA",
+      "target": 75000000
+    },
+    {
+      "region": "NA",
+      "target": 76000000
+    },
+    {
+      "region": "NA",
+      "target": 77000000
+    },
+    {
+      "region": "NA",
+      "target": 78000000
+    },
+    {
+      "region": "NA",
+      "target": 79000000
+    },
+    {
+      "region": "NA",
+      "target": 80000000
+    },
+    {
+      "region": "NA",
+      "target": 81000000
+    },
+    {
+      "region": "NA",
+      "target": 82000000
+    },
+    {
+      "region": "NA",
+      "target": 83000000
+    },
+    {
+      "region": "NA",
+      "target": 84000000
+    },
+    {
+      "region": "NA",
+      "target": 85000000
+    },
+    {
+      "region": "NA",
+      "target": 86000000
+    },
+    {
+      "region": "NA",
+      "target": 87000000
+    },
+    {
+      "region": "NA",
+      "target": 88000000
+    },
+    {
+      "region": "NA",
+      "target": 89000000
+    },
+    {
+      "region": "NA",
+      "target": 90000000
+    },
+    {
+      "region": "NA",
+      "target": 91000000
+    },
+    {
+      "region": "NA",
+      "target": 92000000
+    },
+    {
+      "region": "NA",
+      "target": 93000000
+    },
+    {
+      "region": "NA",
+      "target": 94000000
+    },
+    {
+      "region": "NA",
+      "target": 95000000
+    },
+    {
+      "region": "NA",
+      "target": 96000000
+    },
+    {
+      "region": "NA",
+      "target": 97000000
+    },
+    {
+      "region": "NA",
+      "target": 98000000
+    },
+    {
+      "region": "NA",
+      "target": 99000000
+    },
+    {
+      "region": "NA",
+      "target": 100000000
+    },
+    {
+      "region": "NA",
+      "target": 105000000
+    },
+    {
+      "region": "NA",
+      "target": 110000000
+    },
+    {
+      "region": "NA",
+      "target": 115000000
+    },
+    {
+      "region": "NA",
+      "target": 120000000
+    },
+    {
+      "region": "NA",
+      "target": 125000000
+    },
+    {
+      "region": "NA",
+      "target": 130000000
+    },
+    {
+      "region": "NA",
+      "target": 135000000
+    },
+    {
+      "region": "NA",
+      "target": 140000000
+    },
+    {
+      "region": "NA",
+      "target": 145000000
+    },
+    {
+      "region": "NA",
+      "target": 150000000
+    },
+    {
+      "region": "NA",
+      "target": 155000000
+    },
+    {
+      "region": "NA",
+      "target": 160000000
+    },
+    {
+      "region": "NA",
+      "target": 165000000
+    },
+    {
+      "region": "NA",
+      "target": 170000000
+    },
+    {
+      "region": "NA",
+      "target": 175000000
+    },
+    {
+      "region": "NA",
+      "target": 180000000
+    },
+    {
+      "region": "NA",
+      "target": 185000000
+    },
+    {
+      "region": "NA",
+      "target": 190000000
+    },
+    {
+      "region": "NA",
+      "target": 195000000
+    },
+    {
+      "region": "NA",
+      "target": 200000000
+    },
+    {
+      "region": "NA",
+      "target": 205000000
+    },
+    {
+      "region": "NA",
+      "target": 210000000
+    },
+    {
+      "region": "NA",
+      "target": 215000000
+    },
+    {
+      "region": "NA",
+      "target": 220000000
+    },
+    {
+      "region": "NA",
+      "target": 225000000
+    },
+    {
+      "region": "NA",
+      "target": 230000000
+    },
+    {
+      "region": "NA",
+      "target": 235000000
+    },
+    {
+      "region": "NA",
+      "target": 240000000
+    },
+    {
+      "region": "NA",
+      "target": 245000000
+    },
+    {
+      "region": "NA",
+      "target": 250000000
+    },
+    {
+      "region": "NA",
+      "target": 255000000
+    },
+    {
+      "region": "NA",
+      "target": 260000000
+    },
+    {
+      "region": "NA",
+      "target": 340000000
+    },
+    {
+      "region": "NA",
+      "target": 345000000
+    },
+    {
+      "region": "NA",
+      "target": 350000000
+    },
+    {
+      "region": "NA",
+      "target": 355000000
+    },
+    {
+      "region": "NA",
+      "target": 360000000
+    },
+    {
+      "region": "NA",
+      "target": 365000000
+    },
+    {
+      "region": "NA",
+      "target": 370000000
+    },
+    {
+      "region": "NA",
+      "target": 375000000
+    },
+    {
+      "region": "NA",
+      "target": 380000000
+    },
+    {
+      "region": "NA",
+      "target": 385000000
+    },
+    {
+      "region": "NA",
+      "target": 390000000
+    },
+    {
+      "region": "NA",
+      "target": 395000000
+    },
+    {
+      "region": "NA",
+      "target": 400000000
+    },
+    {
+      "region": "NA",
+      "target": 405000000
+    },
+    {
+      "region": "NA",
+      "target": 410000000
+    },
+    {
+      "region": "NA",
+      "target": 415000000
+    },
+    {
+      "region": "NA",
+      "target": 420000000
+    },
+    {
+      "region": "NA",
+      "target": 425000000
+    },
+    {
+      "region": "NA",
+      "target": 430000000
+    },
+    {
+      "region": "NA",
+      "target": 435000000
+    },
+    {
+      "region": "NA",
+      "target": 440000000
+    },
+    {
+      "region": "NA",
+      "target": 445000000
+    },
+    {
+      "region": "NA",
+      "target": 450000000
+    },
+    {
+      "region": "NA",
+      "target": 455000000
+    },
+    {
+      "region": "NA",
+      "target": 460000000
+    },
+    {
+      "region": "NA",
+      "target": 465000000
+    },
+    {
+      "region": "NA",
+      "target": 470000000
+    },
+    {
+      "region": "NA",
+      "target": 475000000
+    },
+    {
+      "region": "NA",
+      "target": 480000000
+    },
+    {
+      "region": "NA",
+      "target": 485000000
+    },
+    {
+      "region": "NA",
+      "target": 490000000
+    },
+    {
+      "region": "NA",
+      "target": 495000000
+    },
+    {
+      "region": "NA",
+      "target": 500000000
+    },
+    {
+      "region": "NA",
+      "target": 550000000
+    },
+    {
+      "region": "NA",
+      "target": 600000000
+    },
+    {
+      "region": "SA",
+      "target": 11000000
+    },
+    {
+      "region": "SA",
+      "target": 12000000
+    },
+    {
+      "region": "SA",
+      "target": 13000000
+    },
+    {
+      "region": "SA",
+      "target": 14000000
+    },
+    {
+      "region": "SA",
+      "target": 16000000
+    },
+    {
+      "region": "SA",
+      "target": 17000000
+    },
+    {
+      "region": "SA",
+      "target": 19000000
+    },
+    {
+      "region": "SA",
+      "target": 20000000
+    },
+    {
+      "region": "SA",
+      "target": 21000000
+    },
+    {
+      "region": "SA",
+      "target": 22000000
+    },
+    {
+      "region": "SA",
+      "target": 23000000
+    },
+    {
+      "region": "SA",
+      "target": 24000000
+    },
+    {
+      "region": "SA",
+      "target": 25000000
+    },
+    {
+      "region": "SA",
+      "target": 26000000
+    },
+    {
+      "region": "SA",
+      "target": 27000000
+    },
+    {
+      "region": "SA",
+      "target": 28000000
+    },
+    {
+      "region": "SA",
+      "target": 29000000
+    },
+    {
+      "region": "SA",
+      "target": 30000000
+    },
+    {
+      "region": "SA",
+      "target": 31000000
+    },
+    {
+      "region": "SA",
+      "target": 32000000
+    },
+    {
+      "region": "SA",
+      "target": 33000000
+    },
+    {
+      "region": "SA",
+      "target": 34000000
+    },
+    {
+      "region": "SA",
+      "target": 35000000
+    },
+    {
+      "region": "SA",
+      "target": 36000000
+    },
+    {
+      "region": "SA",
+      "target": 37000000
+    },
+    {
+      "region": "SA",
+      "target": 38000000
+    },
+    {
+      "region": "SA",
+      "target": 39000000
+    },
+    {
+      "region": "SA",
+      "target": 40000000
+    },
+    {
+      "region": "SA",
+      "target": 41000000
+    },
+    {
+      "region": "SA",
+      "target": 42000000
+    },
+    {
+      "region": "SA",
+      "target": 43000000
+    },
+    {
+      "region": "SA",
+      "target": 44000000
+    },
+    {
+      "region": "SA",
+      "target": 45000000
+    },
+    {
+      "region": "SA",
+      "target": 46000000
+    },
+    {
+      "region": "SA",
+      "target": 47000000
+    },
+    {
+      "region": "SA",
+      "target": 48000000
+    },
+    {
+      "region": "SA",
+      "target": 49000000
+    },
+    {
+      "region": "SA",
+      "target": 50000000
+    },
+    {
+      "region": "SA",
+      "target": 51000000
+    },
+    {
+      "region": "SA",
+      "target": 52000000
+    },
+    {
+      "region": "SA",
+      "target": 53000000
+    },
+    {
+      "region": "SA",
+      "target": 54000000
+    },
+    {
+      "region": "SA",
+      "target": 55000000
+    },
+    {
+      "region": "SA",
+      "target": 56000000
+    },
+    {
+      "region": "SA",
+      "target": 57000000
+    },
+    {
+      "region": "SA",
+      "target": 58000000
+    },
+    {
+      "region": "SA",
+      "target": 59000000
+    },
+    {
+      "region": "SA",
+      "target": 60000000
+    },
+    {
+      "region": "SA",
+      "target": 61000000
+    },
+    {
+      "region": "SA",
+      "target": 62000000
+    },
+    {
+      "region": "SA",
+      "target": 63000000
+    },
+    {
+      "region": "SA",
+      "target": 64000000
+    },
+    {
+      "region": "SA",
+      "target": 65000000
+    },
+    {
+      "region": "SA",
+      "target": 66000000
+    },
+    {
+      "region": "SA",
+      "target": 67000000
+    },
+    {
+      "region": "SA",
+      "target": 68000000
+    },
+    {
+      "region": "SA",
+      "target": 69000000
+    },
+    {
+      "region": "SA",
+      "target": 70000000
+    },
+    {
+      "region": "SA",
+      "target": 71000000
+    },
+    {
+      "region": "SA",
+      "target": 72000000
+    },
+    {
+      "region": "SA",
+      "target": 73000000
+    },
+    {
+      "region": "SA",
+      "target": 74000000
+    },
+    {
+      "region": "SA",
+      "target": 75000000
+    },
+    {
+      "region": "SA",
+      "target": 76000000
+    },
+    {
+      "region": "SA",
+      "target": 77000000
+    },
+    {
+      "region": "SA",
+      "target": 78000000
+    },
+    {
+      "region": "SA",
+      "target": 79000000
+    },
+    {
+      "region": "SA",
+      "target": 80000000
+    },
+    {
+      "region": "SA",
+      "target": 81000000
+    },
+    {
+      "region": "SA",
+      "target": 82000000
+    },
+    {
+      "region": "SA",
+      "target": 83000000
+    },
+    {
+      "region": "SA",
+      "target": 84000000
+    },
+    {
+      "region": "SA",
+      "target": 85000000
+    },
+    {
+      "region": "SA",
+      "target": 86000000
+    },
+    {
+      "region": "SA",
+      "target": 87000000
+    },
+    {
+      "region": "SA",
+      "target": 88000000
+    },
+    {
+      "region": "SA",
+      "target": 89000000
+    },
+    {
+      "region": "SA",
+      "target": 90000000
+    },
+    {
+      "region": "SA",
+      "target": 91000000
+    },
+    {
+      "region": "SA",
+      "target": 92000000
+    },
+    {
+      "region": "SA",
+      "target": 93000000
+    },
+    {
+      "region": "SA",
+      "target": 94000000
+    },
+    {
+      "region": "SA",
+      "target": 95000000
+    },
+    {
+      "region": "SA",
+      "target": 96000000
+    },
+    {
+      "region": "SA",
+      "target": 97000000
+    },
+    {
+      "region": "SA",
+      "target": 98000000
+    },
+    {
+      "region": "SA",
+      "target": 99000000
+    },
+    {
+      "region": "SA",
+      "target": 100000000
+    },
+    {
+      "region": "SA",
+      "target": 105000000
+    },
+    {
+      "region": "SA",
+      "target": 110000000
+    },
+    {
+      "region": "SA",
+      "target": 115000000
+    },
+    {
+      "region": "SA",
+      "target": 120000000
+    },
+    {
+      "region": "SA",
+      "target": 125000000
+    },
+    {
+      "region": "SA",
+      "target": 130000000
+    },
+    {
+      "region": "SA",
+      "target": 135000000
+    },
+    {
+      "region": "SA",
+      "target": 140000000
+    },
+    {
+      "region": "SA",
+      "target": 145000000
+    },
+    {
+      "region": "SA",
+      "target": 150000000
+    },
+    {
+      "region": "SA",
+      "target": 155000000
+    },
+    {
+      "region": "SA",
+      "target": 160000000
+    },
+    {
+      "region": "SA",
+      "target": 165000000
+    },
+    {
+      "region": "SA",
+      "target": 170000000
+    },
+    {
+      "region": "SA",
+      "target": 175000000
+    },
+    {
+      "region": "SA",
+      "target": 180000000
+    },
+    {
+      "region": "SA",
+      "target": 185000000
+    },
+    {
+      "region": "SA",
+      "target": 190000000
+    },
+    {
+      "region": "SA",
+      "target": 195000000
+    },
+    {
+      "region": "SA",
+      "target": 200000000
+    },
+    {
+      "region": "SA",
+      "target": 205000000
+    },
+    {
+      "region": "SA",
+      "target": 210000000
+    },
+    {
+      "region": "SA",
+      "target": 215000000
+    },
+    {
+      "region": "SA",
+      "target": 220000000
+    },
+    {
+      "region": "SA",
+      "target": 225000000
+    },
+    {
+      "region": "SA",
+      "target": 230000000
+    },
+    {
+      "region": "SA",
+      "target": 235000000
+    },
+    {
+      "region": "SA",
+      "target": 240000000
+    },
+    {
+      "region": "SA",
+      "target": 245000000
+    },
+    {
+      "region": "SA",
+      "target": 250000000
+    },
+    {
+      "region": "SA",
+      "target": 255000000
+    },
+    {
+      "region": "SA",
+      "target": 260000000
+    },
+    {
+      "region": "SA",
+      "target": 265000000
+    },
+    {
+      "region": "SA",
+      "target": 270000000
+    },
+    {
+      "region": "SA",
+      "target": 275000000
+    },
+    {
+      "region": "SA",
+      "target": 280000000
+    },
+    {
+      "region": "SA",
+      "target": 285000000
+    },
+    {
+      "region": "SA",
+      "target": 290000000
+    },
+    {
+      "region": "SA",
+      "target": 295000000
+    },
+    {
+      "region": "SA",
+      "target": 300000000
+    },
+    {
+      "region": "SA",
+      "target": 305000000
+    },
+    {
+      "region": "SA",
+      "target": 310000000
+    },
+    {
+      "region": "SA",
+      "target": 315000000
+    },
+    {
+      "region": "SA",
+      "target": 320000000
+    },
+    {
+      "region": "SA",
+      "target": 325000000
+    },
+    {
+      "region": "SA",
+      "target": 330000000
+    },
+    {
+      "region": "SA",
+      "target": 335000000
+    },
+    {
+      "region": "SA",
+      "target": 340000000
+    },
+    {
+      "region": "SA",
+      "target": 345000000
+    },
+    {
+      "region": "SA",
+      "target": 350000000
+    },
+    {
+      "region": "SA",
+      "target": 355000000
+    },
+    {
+      "region": "SA",
+      "target": 360000000
+    },
+    {
+      "region": "SA",
+      "target": 365000000
+    },
+    {
+      "region": "SA",
+      "target": 370000000
+    },
+    {
+      "region": "SA",
+      "target": 375000000
+    },
+    {
+      "region": "SA",
+      "target": 380000000
+    },
+    {
+      "region": "SA",
+      "target": 385000000
+    },
+    {
+      "region": "SA",
+      "target": 390000000
+    },
+    {
+      "region": "SA",
+      "target": 395000000
+    },
+    {
+      "region": "SA",
+      "target": 400000000
+    },
+    {
+      "region": "SA",
+      "target": 405000000
+    },
+    {
+      "region": "SA",
+      "target": 410000000
+    },
+    {
+      "region": "SA",
+      "target": 415000000
+    },
+    {
+      "region": "SA",
+      "target": 420000000
+    },
+    {
+      "region": "SA",
+      "target": 425000000
+    },
+    {
+      "region": "SA",
+      "target": 430000000
+    },
+    {
+      "region": "SA",
+      "target": 435000000
+    },
+    {
+      "region": "SA",
+      "target": 450000000
+    },
+    {
+      "region": "OC",
+      "target": 11000000
+    },
+    {
+      "region": "OC",
+      "target": 12000000
+    },
+    {
+      "region": "OC",
+      "target": 13000000
+    },
+    {
+      "region": "OC",
+      "target": 14000000
+    },
+    {
+      "region": "OC",
+      "target": 15000000
+    },
+    {
+      "region": "OC",
+      "target": 16000000
+    },
+    {
+      "region": "OC",
+      "target": 17000000
+    },
+    {
+      "region": "OC",
+      "target": 18000000
+    },
+    {
+      "region": "OC",
+      "target": 19000000
+    },
+    {
+      "region": "OC",
+      "target": 20000000
+    },
+    {
+      "region": "OC",
+      "target": 27000000
+    },
+    {
+      "region": "OC",
+      "target": 28000000
+    },
+    {
+      "region": "OC",
+      "target": 29000000
+    },
+    {
+      "region": "OC",
+      "target": 30000000
+    },
+    {
+      "region": "OC",
+      "target": 31000000
+    },
+    {
+      "region": "OC",
+      "target": 32000000
+    },
+    {
+      "region": "OC",
+      "target": 33000000
+    },
+    {
+      "region": "OC",
+      "target": 34000000
+    },
+    {
+      "region": "OC",
+      "target": 35000000
+    },
+    {
+      "region": "OC",
+      "target": 36000000
+    },
+    {
+      "region": "OC",
+      "target": 38000000
+    },
+    {
+      "region": "OC",
+      "target": 39000000
+    },
+    {
+      "region": "OC",
+      "target": 40000000
+    },
+    {
+      "region": "OC",
+      "target": 41000000
+    },
+    {
+      "region": "OC",
+      "target": 42000000
+    },
+    {
+      "region": "OC",
+      "target": 43000000
+    },
+    {
+      "region": "OC",
+      "target": 44000000
+    },
+    {
+      "region": "OC",
+      "target": 45000000
+    },
+    {
+      "region": "OC",
+      "target": 46000000
+    },
+    {
+      "region": "OC",
+      "target": 47000000
+    }
+  ]
+}

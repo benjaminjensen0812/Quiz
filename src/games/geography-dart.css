@@ -1,0 +1,12 @@
+.dart-panel { max-width: 56rem; margin-inline: auto; padding: clamp(1.2rem, 3vw, 2rem); }
+.dart-panel .globe-game-header { display: grid; grid-template-columns: 1fr; }
+.dart-panel #geography-question { font-size: clamp(1.8rem, 4vw, 3rem); }
+.dart-mode { color: var(--accent); font-weight: 700; margin-bottom: .5rem; }
+.dart-instructions { color: var(--muted); margin-bottom: 1.4rem; }
+.dart-feedback { color: var(--error); margin: .5rem 0; }
+.dart-own, .dart-results { margin: 1.3rem 0; }
+.dart-picks { list-style: none; padding: 0; margin: .5rem 0; }
+.dart-picks li { display: flex; justify-content: space-between; align-items: center; gap: .75rem; border-top: 1px solid var(--border); padding: .6rem 0; }
+.dart-picks button { min-height: 2rem; padding: .3rem .6rem; }
+.dart-summary, .dart-results p { color: var(--muted); }
+.dart-results { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 15rem),1fr)); gap: 1.25rem; }

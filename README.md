@@ -115,6 +115,12 @@ Værten kan vælge partyets geografispiltyper i lobbyen, før spillet starter. D
 
 Kør [bogstavmigrationen](supabase/migrations/20261206170000_rare_country_letters.sql) efter de øvrige migrationer i Supabase SQL Editor. Den tilføjer spørgsmål om, hvilke bogstaver danske landenavne indeholder, begynder eller slutter med. Svarlisten bygger på landenes danske navne i `private.rare_countries`; eksisterende aliaser genkendes, når man svarer. Spørgsmålene bruges i både singleplayer og party.
 
+### Geografidart
+
+Kør [Geografidart-migrationen](supabase/migrations/20261206180000_geography_dart.sql) efter de øvrige migrationer i Supabase SQL Editor. Vælg Geografidart i singleplayer eller i partyets spilvalg. Landenes befolkningstal er heltal fra [Verdensbankens SP.POP.TOTL for 2023](https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2023&format=json&per_page=500), gemt sammen med projektets verdensdele i [geography-dart-data.json](src/data/geography-dart-data.json). Lande uden et 2023-tal i kilden er udeladt.
+
+Målene genereres på forhånd af [generate-geography-dart-targets.py](scripts/generate-geography-dart-targets.py): `REGIONS`, `MIN_TARGET` og `MAX_TARGET` styrer områder og spænd, og hvert mål bygger på en kombination af mindst to forskellige lande. Kør scriptet efter ændringer, og opdatér derefter `private.dart_targets` i en SQL-migration. Spændet for de to varianter ved udtræk (10–300 millioner for Blind og 10 millioner–4 milliarder for Åben) står i `private.open_geography_round` i Geografidart-migrationen. Ændringer skal også indlæses i Supabase via SQL Editor.
+
 ### Landet afsløres
 
 Kør [migrationen til Landet afsløres](supabase/migrations/20261206130000_country_reveal.sql) efter de øvrige migrationer i Supabase SQL Editor. Vælg typen i singleplayer eller lad værten vælge den i party-lobbyen. Den vises automatisk som valgt i nye partyer; i et allerede oprettet party kan værten aktivere den i lobbyen.

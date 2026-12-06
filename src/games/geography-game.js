@@ -6,9 +6,10 @@ import { top10Round } from './top10.js';
 import { connectionsRound } from './geoconnections.js';
 import { flagRevealRound } from './flag-reveal.js';
 import { countryRevealRound } from './country-reveal.js';
+import { geographyDartRound } from './geography-dart.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound, 'geography-dart': geographyDartRound };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, solo = false }) {
   const isHost = playerId === hostId;
@@ -155,7 +156,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       clockValue.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
       clockProgress.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
       setText(question, format.prompt(next, guessing));
-      clockProgress.max = next.type === 'flag-reveal' ? 15 : 30;
+      clockProgress.max = next.type === 'geography-dart' ? 60 : next.type === 'flag-reveal' ? 15 : 30;
       clock.querySelector('.globe-clock-label').textContent = next.type === 'flag-reveal' && next.stage === 'countdown' ? 'Klar om' : 'Tid tilbage';
       nextRound.hidden = next.phase !== 'results' || !isHost;
       soloSkip.hidden = !solo || next.phase !== 'guessing';
@@ -372,6 +373,16 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
 }
 
 function resultText(state, format) {
+  if (state.type === 'geography-dart') {
+    const losers = state.players.filter(player => player.lost_life);
+    const winner = state.players.find(player => player.id === state.winner_id);
+    const valid = state.players.filter(player => !player.bust && player.picks?.length);
+    const best = valid.length ? Math.max(...valid.map(player => player.sum)) : null;
+    const roundWinners = valid.filter(player => player.sum === best);
+    const outcome = roundWinners.length === 1 ? `${roundWinners[0].name} vandt runden.` : 'Runden er uafgjort.';
+    const round = `${outcome} ${losers.length ? `${losers.map(player => player.name).join(' og ')} mistede ét liv.` : 'Ingen mistede liv.'}`;
+    return winner ? `${winner.name} vinder spillet! ${round}` : state.phase === 'finished' ? `Spillet er uafgjort. ${round}` : round;
+  }
   if (state.type === 'country-reveal') {
     const correct=state.players.filter(player=>player.correct);
     const winner=state.players.find(player=>player.id===state.winner_id);
