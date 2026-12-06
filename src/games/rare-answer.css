@@ -116,3 +116,8 @@
 .top10-entry.is-correct { background: #285d43; box-shadow: inset 0 0 0 2px #8bd1a2; }
 .top10-entry.is-wrong { background: #6d3335; box-shadow: inset 0 0 0 2px #ef9191; }
 @media (prefers-reduced-motion: reduce) { .top10-entry { transition: none; } }
+
+.top10-answer-fields { display: grid; gap: .7rem; min-width: 0; }
+.top10-answer-field { position: relative; display: grid; gap: .4rem; min-width: 0; }
+.top10-answer-field[hidden] { display: none; }
+.top10-answer-field input { width: 100%; min-width: 0; }
