@@ -89,7 +89,7 @@ export const top10Round = {
       if (latest?.lat != null && latest?.lng != null) map.focusTop10(latest);
       previousCodes=new Set(entries.filter(entry=>entry.player_id).map(entry=>entry.code));
     }
-    function tick() { const available=state?.phase==='guessing' && state.turn_player===playerId && !pending && !animating; input.readOnly=!available; secondInput.readOnly=!available; button.disabled=!available || !input.value.trim() || (state?.answer_kind==='pair' && !secondInput.value.trim()); }
+    function tick() { const canWrite=state?.phase==='guessing' && !pending; const available=canWrite && state.turn_player===playerId && !animating; input.readOnly=!canWrite; secondInput.readOnly=!canWrite; button.disabled=!available || !input.value.trim() || (state?.answer_kind==='pair' && !secondInput.value.trim()); }
     input.addEventListener('input',tick);
     secondInput.addEventListener('input',tick);
     form.addEventListener('submit',async event=>{ event.preventDefault(); if(button.disabled)return; pending=true; tick(); feedback.textContent=''; try { const response=await partyRpc('submit_top10_answer',{p_room_id:roomId,p_round:state.round,p_answer:state.answer_kind==='pair' ? `${input.value.trim()}, ${secondInput.value.trim()}` : input.value.trim()}); if(response.status==='duplicate') feedback.textContent='Allerede fundet';

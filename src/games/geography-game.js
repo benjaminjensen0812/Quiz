@@ -159,6 +159,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
           onAnimationChange: (animating) => {
             if (state?.type === 'top10') {
               nextRound.hidden = animating || state.phase !== 'results' || !isHost;
+              result.hidden = animating;
               if (!animating) showPendingHealing();
             }
           } });
@@ -171,6 +172,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
 
     returnLobby.hidden = solo || (isHost && next.phase === 'finished') || (next.phase !== 'finished' && viewer()?.lives > 0);
     returnAll.hidden = solo || !isHost || next.phase !== 'finished';
+    if (next.type !== 'top10') result.hidden = false;
 
     if (changed) {
       const guessing = next.phase === 'guessing';
