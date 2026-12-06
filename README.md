@@ -60,6 +60,8 @@ Spørgsmålet om Det Kaspiske Hav bruger de fem kystlande i FN’s miljøprogram
 
 Åbne partier kræver `20261205040000_open_parties.sql` i Supabase SQL Editor. Vælg **Opret party** under Geografi, skriv et navn og vælg, om rummet skal være åbent eller privat. Værten kan kopiere kode eller invitationslink fra lobbyen. Åbne rum med en ledig plads vises på partysiden og opdateres automatisk.
 
+Kør også [migrationen til udløb af ventende partier](supabase/migrations/20261206160000_expire_waiting_parties.sql). Ventende partier udløber én time efter oprettelsen: de forsvinder fra listen og tager ikke imod nye spillere. Allerede startede spil afbrydes ikke, og eksisterende deltagere kan vende tilbage. Udløbne rum slettes ikke automatisk fra databasen.
+
 Landegrafen i `src/data/land-borders.json` bruges til Korteste rute. Den indeholder lande med polygoner på globussen. Grønlands landegrænser registreres under Danmark og Fransk Guyanas under Frankrig, herunder grænserne Danmark–Canada, Frankrig–Brasilien og Frankrig–Surinam. Datasættet er afledt af [GeoDataSource Country Borders](https://www.geodatasource.com) under CC BY-SA 4.0, med landekoder fra [DataHub Country Codes](https://github.com/datasets/country-codes).
 
 Korteste rute kræver migrationerne `20261205060000_route_graph.sql` og `20261205070000_shortest_route_game.sql` i denne rækkefølge. Runderne trækkes automatisk i både singleplayer og party. I party skiftes spillerne til at indtaste nabolande, og tre fejl fra samme spiller afslutter runden med ét mistet liv. Singleplayer fortsætter uden livstab. Ruter beregnes blandt de lande, som findes på globussen.
