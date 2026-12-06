@@ -27,6 +27,10 @@
 
 #geography-return-lobby { margin-top: .75rem; }
 #geography-return-all { display: block; width: min(100%, 28rem); margin-top: 1rem; padding: 1rem 1.4rem; font-size: 1.1rem; }
+.healing-heart { position: fixed; z-index: 100; pointer-events: none; color: #ff6d79; font-size: 2rem; text-shadow: 0 0 .8rem #ff6d79; }
+.healing-pulse { animation: healing-pulse .7s ease 2; }
+@keyframes healing-pulse { 50% { transform: scale(1.18); filter: drop-shadow(0 0 .4rem #ff6d79); } }
+@media (prefers-reduced-motion: reduce) { .healing-pulse { animation: none; } }
 
 .globe-round {
   color: #a7bdcc;

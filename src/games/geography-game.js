@@ -119,6 +119,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     const format = formats[next.type];
     if (!format) throw new Error('geography_unknown_format');
 
+    const previous = state;
     const changedRound = state?.round !== next.round;
     const changedPhase = state?.phase !== next.phase;
     const changed = changedRound || changedPhase || state?.revision !== next.revision;
@@ -171,6 +172,15 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     }
 
     active.view.render(next, { changed, changedRound, changedPhase });
+    if (!solo && next.type === 'top10' && previous?.type === 'top10' && !changedRound) {
+      for (const player of next.players) {
+        const oldPlayer = previous.players.find(item => item.id === player.id);
+        if (oldPlayer && player.lives > oldPlayer.lives) {
+          const rank = next.slots.findIndex((entry, index) => entry?.player_id === player.id && !previous.slots[index]?.player_id);
+          requestAnimationFrame(() => animateHealing(slot, player.id, rank));
+        }
+      }
+    }
     tick();
   }
 
@@ -364,6 +374,7 @@ function setText(element, message) {
 function playerRow(player, index, guessing, viewerId, format, state, solo) {
   const row = document.createElement('li');
   row.className = 'globe-player';
+  row.dataset.playerId = player.id;
   const number = document.createElement('span');
   number.className = 'globe-player-number';
   number.textContent = index + 1;
@@ -399,7 +410,41 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
   return row;
 }
 
+function animateHealing(slot, playerId, rank) {
+  const row = [...slot.querySelectorAll('.globe-player')].find(item => item.dataset.playerId === playerId);
+  const destination = row?.querySelector('.globe-player-lives');
+  if (!destination) return;
+  destination.classList.remove('healing-pulse');
+  void destination.offsetWidth;
+  destination.classList.add('healing-pulse');
+  destination.addEventListener('animationend', () => destination.classList.remove('healing-pulse'), { once: true });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const source = slot.querySelectorAll('.top10-entry')[rank] ?? slot.querySelector('.top10-list');
+  if (!source) return;
+  const from = source.getBoundingClientRect(), to = destination.getBoundingClientRect();
+  const heart = document.createElement('span');
+  heart.className = 'healing-heart'; heart.setAttribute('aria-hidden', 'true'); heart.textContent = '♥';
+  heart.style.left = `${from.left + from.width / 2}px`; heart.style.top = `${from.top + from.height / 2}px`;
+  document.body.append(heart);
+  const animation = heart.animate([
+    { transform: 'translate(-50%, -50%) scale(.6)', opacity: 0 },
+    { transform: 'translate(-50%, -50%) scale(1.3)', opacity: 1, offset: .2 },
+    { transform: `translate(${to.left + to.width / 2 - from.left - from.width / 2}px, ${to.top + to.height / 2 - from.top - from.height / 2}px) scale(.5)`, opacity: 0 },
+  ], { duration: 1100, easing: 'ease-in-out' });
+  animation.finished.catch(() => {}).finally(() => heart.remove());
+}
+
 function resultText(state, format) {
+  if (state.type === 'top10' && state.slots.every(entry => entry?.player_id)) {
+    const losers = state.players.filter(player => player.lost_life);
+    const winner = state.players.find(player => player.id === state.winner_id);
+    const ranked = state.players.filter(player => player.lives > 0 || player.lost_life).sort((a, b) => b.points - a.points || b.correct_count - a.correct_count || (a.best_rank ?? 11) - (b.best_rank ?? 11));
+    const first = ranked[0], second = ranked[1];
+    const tied = second && first.points === second.points && first.correct_count === second.correct_count && first.best_rank === second.best_rank;
+    const round = first && !tied ? `${first.name} vandt runden.` : 'Runden er uafgjort.';
+    const message = `${round} ${losers.length ? `${losers.map(player => player.name).join(' og ')} mistede ét liv.` : 'Ingen mistede liv.'}`;
+    return winner ? `${winner.name} vinder spillet! ${message}` : message;
+  }
   if (state.type === 'geography-dart') {
     const losers = state.players.filter(player => player.lost_life);
     const winner = state.players.find(player => player.id === state.winner_id);

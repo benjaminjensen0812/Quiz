@@ -85,6 +85,8 @@ Kør [Top 10-migrationen](supabase/migrations/20261205140000_geography_top10.sql
 
 Kør også [migrationen til turskifte ved fejl](supabase/migrations/20261206200000_pass_turn_on_wrong_answer.sql). I multiplayer går turen videre efter et forkert svar i både Top 10 og Korteste rute. I Top 10 får den næste spiller 30 sekunder; et svar, der allerede er fundet, koster stadig ingen fejl og skifter ikke tur. Tre fejl fra samme spiller koster ét liv.
 
+Kør derefter [migrationen til Top 10-point og heling](supabase/migrations/20261206210000_top10_points_and_healing.sql). Plads 1 giver 10 point og plads 10 giver 1 point. Ved over 30 point får en spiller straks ét liv, højst én gang pr. runde og højst fem liv. Når alle svar er fundet, taber spilleren med færrest point ét liv; pointlighed afgøres af flest rigtige svar og derefter det højeste svar. Ved fuldstændig lighed mister ingen liv. Tre fejl afslutter stadig runden med ét mistet liv. Singleplayer viser point uden liv eller heling.
+
 De otte lister, deres kilder, år og ISO-landekoder ligger i [top10-questions.json](src/data/top10-questions.json). Ø-listen tæller registrerede enkeltøer i GeoNames under hver landekode, ikke alle eksisterende øer. Kystlisten benytter landene i kildeopgørelsen uden at lægge særskilt registrerede territorier til. For at tilføje en liste til et eksisterende Supabase-projekt: tilføj et objekt i JSON-filen og en ny migration med et `insert` i `private.top10_questions` med samme id, spørgsmål, kilde, kilde-URL, periode og præcis ti landekoder i rækkefølge. Kør migrationen i SQL Editor.
 
 Databasetesten [top10.sql](supabase/tests/top10.sql) opretter midlertidige rum og ruller ændringerne tilbage.

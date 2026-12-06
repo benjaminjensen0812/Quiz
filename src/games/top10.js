@@ -10,7 +10,7 @@ export const top10Round = {
   showPlayer(details, player, guessing, state) {
     const status = document.createElement('span');
     status.className = 'globe-player-status';
-    status.textContent = state.solo ? '' : `${guessing && state.turn_player === player.id ? 'Har turen · ' : ''}${player.errors} fejl`;
+    status.textContent = state.solo ? `${player.points ?? 0} point` : `${guessing && state.turn_player === player.id ? 'Har turen · ' : ''}${player.points ?? 0} point · ${player.errors} fejl`;
     details.append(status);
   },
   penalty: (player) => `${player.name} fik tre fejl og mistede ét liv.`,
@@ -98,7 +98,7 @@ export const top10Round = {
       if (next.answer_kind !== 'place') input.setAttribute('list','top10-suggestions');
       turn.textContent=next.phase==='guessing'?(solo?'Gæt svarene i valgfri rækkefølge.':next.turn_player===playerId?'Det er din tur.':`Det er ${active?.name ?? 'modstanderens'} tur.`):'Facit';
       form.hidden=next.phase!=='guessing'; reveal.hidden=!solo||next.phase!=='guessing';
-      list.replaceChildren(...next.slots.map(entry=>{const item=document.createElement('li');item.className='top10-entry'; if(!entry){item.textContent='—';} else {const player=next.players.find(p=>p.id===entry.player_id), playerIndex=next.players.findIndex(p=>p.id===entry.player_id); item.textContent=entry.name+(entry.value ? ` · ${entry.value}` : '')+(player&&!solo?` · ${player.name}`:!entry.player_id?' · Ikke fundet':'');item.style.borderLeft=`4px solid ${playerIndex>=0?colors[playerIndex%colors.length]:'#c87670'}`;} return item;}));
+      list.replaceChildren(...next.slots.map((entry,index)=>{const item=document.createElement('li');item.className='top10-entry'; if(!entry){item.textContent='—';} else {const player=next.players.find(p=>p.id===entry.player_id), playerIndex=next.players.findIndex(p=>p.id===entry.player_id); item.textContent=entry.name+(entry.value ? ` · ${entry.value}` : '')+(entry.player_id?` · ${10-index} point`:'')+(player&&!solo?` · ${player.name}`:!entry.player_id?' · Ikke fundet':'');item.style.borderLeft=`4px solid ${playerIndex>=0?colors[playerIndex%colors.length]:'#c87670'}`;} return item;}));
       draw(); tick();
     }
     return {
