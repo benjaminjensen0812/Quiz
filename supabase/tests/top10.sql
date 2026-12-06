@@ -15,7 +15,11 @@ do $$ declare host uuid:=gen_random_uuid(); guest uuid:=gen_random_uuid(); room 
  select coalesce(e.name,c.name_da) into ans from private.top10_rounds r join private.top10_questions q on q.id=r.question_id left join private.top10_answer_entries e on e.question_id=q.id and e.code=q.answers[1] left join private.rare_countries c on c.code=q.answers[1] where r.room_id=room and r.round_number=2;
  result:=public.submit_top10_answer(room,2,ans); if result->>'status'<>'correct' then raise exception 'party correct failed'; end if;
  perform set_config('request.jwt.claim.sub',guest::text,true); result:=public.submit_top10_answer(room,2,ans); if result->>'status'<>'duplicate' then raise exception 'party duplicate failed'; end if;
- perform public.submit_top10_answer(room,2,'forkert'); perform public.submit_top10_answer(room,2,'forkert'); perform public.submit_top10_answer(room,2,'forkert');
+ perform public.submit_top10_answer(room,2,'forkert');
+ perform set_config('request.jwt.claim.sub',host::text,true); perform public.submit_top10_answer(room,2,'forkert');
+ perform set_config('request.jwt.claim.sub',guest::text,true); perform public.submit_top10_answer(room,2,'forkert');
+ perform set_config('request.jwt.claim.sub',host::text,true); perform public.submit_top10_answer(room,2,'forkert');
+ perform set_config('request.jwt.claim.sub',guest::text,true); perform public.submit_top10_answer(room,2,'forkert');
  if (select lives from private.globe_players where room_id=room and player_id=guest)<>4 or public.get_geography_game(room)->>'phase'<>'results' then raise exception 'party penalty failed'; end if;
  end $$;
 do $$ declare host uuid:=gen_random_uuid(); guest uuid:=gen_random_uuid(); room uuid:=gen_random_uuid(); code text; snap jsonb; i int; begin

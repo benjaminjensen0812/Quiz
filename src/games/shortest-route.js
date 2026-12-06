@@ -63,7 +63,7 @@ function mountRoute(slot, { roomId, playerId, refresh, gameHeader, solo }) {
     pending = true; tick(); feedback.textContent = '';
     try {
       const response = await partyRpc('submit_route_country', { p_room_id: roomId, p_round: state.round, p_answer: input.value.trim() });
-      feedback.textContent = response.valid ? '' : solo ? 'Vælg et nyt land, der deler grænse med det seneste land.' : 'Landet kan ikke bruges på en korteste rute. Prøv igen.';
+      feedback.textContent = response.valid ? '' : solo ? 'Vælg et nyt land, der deler grænse med det seneste land.' : 'Landet kan ikke bruges på en korteste rute.';
       if (response.valid) input.value = '';
       await refresh();
     } catch (error) { feedback.textContent = partyError(error); }
