@@ -265,6 +265,10 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
     const filter = `room_id=eq.${roomId}`;
     const channel = supabase.channel(`party:${roomId}`)
       .on('postgres_changes', { event: '*', schema: 'public', table: 'party_games', filter }, () => game.refresh())
+      .on('postgres_changes', { event: 'UPDATE', schema: 'public', table: 'party_rooms', filter: `id=eq.${roomId}` }, () => {
+        game.refresh();
+        refresh();
+      })
       .on('postgres_changes', { event: '*', schema: 'public', table: 'party_players', filter }, () => {
         if (!game.started) refresh();
       })

@@ -91,6 +91,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   let readAgain = false;
   let advancing = false;
   let active;
+  let pendingHealing = [];
   const views = new Map();
 
   function updateLobby() {
@@ -126,6 +127,16 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     const changedPhase = state?.phase !== next.phase;
     const changed = changedRound || changedPhase || state?.revision !== next.revision;
     if (changedRound || changedPhase) nextAdvanceAttempt = 0;
+    if (changedRound || next.type !== 'top10') pendingHealing = [];
+    if (!solo && next.type === 'top10' && previous?.type === 'top10' && !changedRound) {
+      for (const player of next.players) {
+        const oldPlayer = previous.players.find(item => item.id === player.id);
+        if (oldPlayer && player.lives > oldPlayer.lives) {
+          const rank = next.slots.findIndex((entry, index) => entry?.player_id === player.id && !previous.slots[index]?.player_id);
+          pendingHealing.push({ playerId: player.id, rank, lives: oldPlayer.lives });
+        }
+      }
+    }
     state = next;
 
     if (board.hidden && !viewingLobby) {
@@ -146,7 +157,10 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         roundContent.append(el);
         const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh, gameHeader, solo,
           onAnimationChange: (animating) => {
-            if (state?.type === 'top10') nextRound.hidden = animating || state.phase !== 'results' || !isHost;
+            if (state?.type === 'top10') {
+              nextRound.hidden = animating || state.phase !== 'results' || !isHost;
+              if (!animating) showPendingHealing();
+            }
           } });
         active = { el, view, type: next.type };
         views.set(next.type, active);
@@ -172,22 +186,27 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       soloSkip.disabled = false;
       waitHost.hidden = next.phase !== 'results' || isHost;
       nextRound.disabled = false;
-      playerList.replaceChildren(...next.players.map((player, index) => playerRow(player, index, guessing, playerId, format, next, solo)));
+      playerList.replaceChildren(...next.players.map((player, index) => {
+        const pending = pendingHealing.find(item => item.playerId === player.id);
+        return playerRow(pending ? { ...player, lives: pending.lives } : player, index, guessing, playerId, format, next, solo);
+      }));
       setText(result, guessing || solo ? '' : resultText(next, format));
     }
 
     active.view.render(next, { changed, changedRound, changedPhase });
     if (next.type === 'top10' && active.view.isAnimating()) nextRound.hidden = true;
-    if (!solo && next.type === 'top10' && previous?.type === 'top10' && !changedRound) {
-      for (const player of next.players) {
-        const oldPlayer = previous.players.find(item => item.id === player.id);
-        if (oldPlayer && player.lives > oldPlayer.lives) {
-          const rank = next.slots.findIndex((entry, index) => entry?.player_id === player.id && !previous.slots[index]?.player_id);
-          requestAnimationFrame(() => animateHealing(slot, player.id, rank));
-        }
-      }
-    }
+    if (next.type === 'top10' && !active.view.isAnimating()) showPendingHealing();
     tick();
+  }
+
+  function showPendingHealing() {
+    if (!pendingHealing.length || state?.type !== 'top10') return;
+    const healing = pendingHealing;
+    pendingHealing = [];
+    playerList.replaceChildren(...state.players.map((player, index) => playerRow(player, index, state.phase === 'guessing', playerId, formats.top10, state, solo)));
+    for (const { playerId: healedPlayer, rank } of healing) {
+      requestAnimationFrame(() => animateHealing(slot, healedPlayer, rank));
+    }
   }
 
   async function getSnapshot() {
@@ -249,13 +268,12 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       readAgain = true;
       return reading;
     }
-    reading = read().finally(() => {
-      reading = undefined;
-      if (readAgain) {
+    reading = (async () => {
+      do {
         readAgain = false;
-        refresh();
-      }
-    });
+        await read();
+      } while (readAgain);
+    })().finally(() => { reading = undefined; });
     return reading;
   }
 
@@ -322,8 +340,9 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     if (!isHost || solo || state?.phase !== 'finished' || returnAll.disabled) return;
     returnAll.disabled = true;
     try {
-      await partyRpc('host_return_geography_lobby', { p_room_id: roomId, p_round: state.round });
+      const returned = await partyRpc('host_return_geography_lobby', { p_room_id: roomId, p_round: state.round });
       await refresh();
+      if (!returned && state) setText(connection, 'Kunne ikke sende alle til lobbyen. Prøv igen.');
     } catch (error) {
       setText(connection, partyError(error));
     } finally {
