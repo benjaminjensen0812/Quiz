@@ -34,6 +34,7 @@ const messages = {
   geography_host_required: 'Det er værten, der kan starte geografiquizzen.',
   geoconnections_invalid_selection: 'Vælg fire forskellige lande på brættet.',
   geoconnections_cannot_give_up: 'Du kan give op, når en anden spiller har givet op først.',
+  solo_invalid_formats: 'Vælg mindst én spiltype.',
   geography_unknown_format: 'Denne spiltype kræver en nyere version af Quiz.',
   rare_answer_length: 'Skriv et svar på 1–64 tegn.',
   rare_round_closed: 'Runden er slut. Du kan svare igen i næste runde.',
@@ -64,7 +65,7 @@ export async function partyRpc(name, args) {
 
 export async function readParty(id, category) {
   const { data, error } = await supabase.from('party_rooms')
-    .select('id, invite_code, host_id, active_player_id, turn_number, players:party_players!party_players_room_id_fkey(player_id, display_name, position)')
+    .select('id, invite_code, host_id, active_player_id, turn_number, selected_formats, players:party_players!party_players_room_id_fkey(player_id, display_name, position)')
     .eq('id', id)
     .eq('category', category)
     .maybeSingle();

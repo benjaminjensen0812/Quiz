@@ -76,6 +76,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   let playerCount = 0;
   let ready = false;
   let starting = false;
+  let configurationPending = false;
   let legacy = false;
   let state;
   let clockOffset = 0;
@@ -87,7 +88,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   const views = new Map();
 
   function updateLobby() {
-    startButton.disabled = !ready || starting || playerCount < 2;
+    startButton.disabled = !ready || starting || configurationPending || playerCount < 2;
     if (!ready || starting) return;
 
     setup.hidden = !legacy;
@@ -319,6 +320,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   return {
     refresh,
     get started() { return Boolean(state); },
+    setConfigurationPending(value) { configurationPending = value; updateLobby(); },
     setPlayerCount(count) {
       playerCount = count;
       updateLobby();

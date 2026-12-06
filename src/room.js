@@ -2,6 +2,11 @@ import { partyError, partyRpc, partySession, readParty, supabase } from './supab
 import { mountGeographyGame } from './games/geography-game.js';
 
 const partyGames = { geography: mountGeographyGame };
+const geographyFormats = [
+  ['globe', 'Find landet'], ['rare-answer', 'Rare Answer'],
+  ['shortest-route', 'Korteste rute'], ['top10', 'Geografi Top 10'],
+  ['geoconnections', 'Geoforbindelser'], ['flag-reveal', 'Gæt flaget'],
+];
 
 export async function showRoom({ content, category, roomId, setupMessage }) {
   content.innerHTML = `
@@ -11,6 +16,11 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
     </div>
     <div id="room-game"></div>
     <div class="card room-grid" hidden>
+      <section class="party-formats" aria-labelledby="party-formats-title">
+        <div class="party-formats-heading"><div><h2 id="party-formats-title">Vælg spil</h2><p id="party-formats-help"></p></div><span id="party-formats-count"></span></div>
+        <fieldset id="party-formats-options" aria-describedby="party-formats-help"><legend class="visually-hidden">Spiltyper i dette party</legend>${geographyFormats.map(([id,name])=>`<label class="party-format"><input type="checkbox" value="${id}"><span>${name}</span></label>`).join('')}</fieldset>
+        <p id="party-formats-status" class="room-status" role="status"></p>
+      </section>
       <div class="room-details">
       <section class="room-invite" aria-labelledby="invite-title">
         <h2 id="invite-title">Invitér deltagere</h2>
@@ -88,6 +98,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
       summary.textContent = 'Invitér venner, og start geografiquizzen, når I er klar.';
     },
     onLobby() {
+      renderFormats(room);
       roomGrid.hidden = false;
       summary.hidden = false;
       summary.textContent = 'Du kan vende tilbage til spillet herfra.';
@@ -100,6 +111,30 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
     },
   });
   if (game) roomGrid.prepend(content.querySelector('.globe-lobby'));
+  const formatsOptions = content.querySelector('#party-formats-options');
+  const formatsStatus = content.querySelector('#party-formats-status');
+  const formatsHelp = content.querySelector('#party-formats-help');
+  const formatsCount = content.querySelector('#party-formats-count');
+  const isHost = playerId === room.host_id;
+  let formatsPending = false;
+  formatsHelp.textContent = isHost ? 'Vælg hvilke spil der kan komme i dette party' : 'Værten vælger spil til dette party';
+  function renderFormats(nextRoom) {
+    if (formatsPending) return;
+    const chosen = nextRoom.selected_formats ?? geographyFormats.map(([id])=>id);
+    formatsOptions.querySelectorAll('input').forEach(input=>{input.checked=chosen.includes(input.value);input.disabled=!isHost || Boolean(game?.started);});
+    formatsCount.textContent = `${chosen.length} af ${geographyFormats.length} valgt`;
+  }
+  formatsOptions.addEventListener('change', async () => {
+    if (!isHost || formatsPending) return;
+    const chosen = [...formatsOptions.querySelectorAll('input:checked')].map(input=>input.value);
+    if (!chosen.length) { formatsStatus.textContent='Vælg mindst ét spil.'; renderFormats(room); return; }
+    formatsPending=true; game?.setConfigurationPending(true); formatsOptions.disabled=true; formatsStatus.textContent='Gemmer …';
+    try {
+      await partyRpc('set_geography_party_formats',{p_room_id:roomId,p_formats:chosen});
+      room.selected_formats=chosen; formatsStatus.textContent='Valget er gemt';
+    } catch (error) { formatsStatus.textContent=partyError(error); }
+    finally { formatsPending=false; formatsOptions.disabled=false; renderFormats(room); game?.setConfigurationPending(false); refresh(); }
+  });
   const playersList = content.querySelector('.player-list');
   const turnText = content.querySelector('.turn-text');
   const turnButton = content.querySelector('.turn-button');
@@ -138,6 +173,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
   });
 
   function render(nextRoom) {
+    renderFormats(nextRoom);
     const players = nextRoom.players.toSorted((a, b) => a.position - b.position);
     game?.setPlayerCount(players.length);
     const changed = room !== nextRoom && (
