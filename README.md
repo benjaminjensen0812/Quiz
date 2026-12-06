@@ -131,6 +131,23 @@ Målene genereres på forhånd af [generate-geography-dart-targets.py](scripts/g
 
 Kør [Scrambled-migrationen](supabase/migrations/20261206220000_scrambled.sql) efter de øvrige migrationer i Supabase SQL Editor. Vælg Scrambled i singleplayer eller party. Serveren vælger og blander et dansk landenavn, skjuler facit og afgør, hvem der svarer først. Landenavne og eksisterende aliaser bruges til svarvalidering, og tvetydige bogstavkombinationer udelades. De ti seneste Scrambled-lande i rummet undgås ved nye træk.
 
+### Land i kontekst
+
+Kør [Land i kontekst-migrationen](supabase/migrations/20261206230000_country_context.sql) efter de øvrige migrationer i Supabase SQL Editor. Spillet kan vælges i singleplayer og party. Ranglisterne beregnes i databasen; en kopi fastlåses ved rundens start, så alle ser samme placeringer, selv hvis vægtene ændres imens.
+
+Startvægtene er 25 for samme verdensdel, 35 for fælles landegrænse, 25 for mindst ét fælles officielt sprog og 15 for mindst én fælles klimagruppe. For at ændre dem til fremtidige runder skal en databaseadministrator køre følgende i SQL Editor:
+
+```sql
+update private.context_weights
+set region = 25, border = 35, language = 25, climate = 15
+where id = true;
+select private.rebuild_context_rankings();
+```
+
+Datagrundlaget ligger i [country-context.json](src/data/country-context.json) og kan genskabes med [generate-country-context.py](scripts/generate-country-context.py), som kræver Python-pakkerne `numpy`, `rasterio` og `shapely` samt de tre kildefiler angivet i scriptet. Ændringer i data skal også indlæses i databasen med en ny SQL-migration og efterfølges af `private.rebuild_context_rankings()`. Verdensdele og landegrænser følger projektets eksisterende data. Sprog kommer fra [Unicode CLDR 47](https://github.com/unicode-org/cldr/blob/release-47/common/supplemental/supplementalData.xml); kun nationalt registreret `official` tæller. CLDR angiver ikke et sådant sprog for Australien, Vatikanstaten, Mexico og USA i den anvendte udgave, så sprogsammenligningen markeres som ufuldstændig for dem.
+
+Klima er de fem hovedgrupper i [Beck m.fl. (2023), Köppen-Geiger 1991–2020](https://doi.org/10.1038/s41597-023-02549-6), beregnet på 0,01°-kortet med [Natural Earths landepolygoner](https://github.com/nvkelso/natural-earth-vector/tree/ca96624a56bd078437bca8184e78163e5039ad19) og arealvægtede celler. En gruppe medregnes ved mindst 5 % af det klassificerede landareal. Grænser og 1 km-opløsning gør tallene til estimater. Vatikanstaten, Maldiverne, Marshalløerne og Tuvalu mangler klassificerede celler og vises derfor med manglende klimadata. Klimakortet er tilgængeligt under CC BY 4.0; Unicode-data følger Unicode License, og Natural Earth er public domain.
+
 ### Landet afsløres
 
 Kør [migrationen til Landet afsløres](supabase/migrations/20261206130000_country_reveal.sql) efter de øvrige migrationer i Supabase SQL Editor. Vælg typen i singleplayer eller lad værten vælge den i party-lobbyen. Den vises automatisk som valgt i nye partyer; i et allerede oprettet party kan værten aktivere den i lobbyen.

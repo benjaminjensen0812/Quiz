@@ -1,0 +1,23 @@
+.context-panel { max-width: 46rem; margin-inline: auto; padding: clamp(1.25rem, 3vw, 2.25rem); }
+.context-panel .globe-game-header { display: grid; grid-template-columns: 1fr; }
+.context-panel #geography-question { font-size: clamp(1.8rem, 4vw, 3rem); }
+.context-intro { color: var(--muted); line-height: 1.5; max-width: 36rem; }
+.context-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin: 1.2rem 0; }
+.context-turn { color: var(--accent); font-weight: 700; }
+.context-round-clock { color: var(--muted); font-variant-numeric: tabular-nums; }
+.context-feedback { min-height: 1.5rem; color: var(--error); margin: .55rem 0; }
+.context-result { padding: 1rem 1.2rem; margin: 1rem 0; border: 1px solid #47685d; border-radius: .7rem; background: #1c3029; }
+.context-result span, .context-result p { display: block; color: var(--muted); }
+.context-result strong { display: block; font-size: clamp(1.6rem, 4vw, 2.3rem); margin: .2rem 0; }
+.context-history-section { margin-top: 1.6rem; }
+.context-history-heading { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; }
+.context-history-heading h3 { font-size: 1.1rem; }
+.context-history-heading span, .context-empty { color: var(--muted); font-size: .85rem; }
+.context-empty { margin-top: .8rem; }
+.context-history { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .45rem; }
+.context-guess { display: flex; align-items: flex-start; gap: .8rem; padding: .8rem; border: 1px solid var(--border); border-radius: .6rem; background: #151d1e; }
+.context-guess.is-best { border-color: #659783; background: #20352e; }
+.context-rank { display: grid; place-items: center; flex: 0 0 3.2rem; min-height: 2.6rem; border-radius: .45rem; background: #2a3935; color: var(--accent); font-variant-numeric: tabular-nums; }
+.context-guess > div { display: grid; gap: .15rem; min-width: 0; }
+.context-guess span, .context-reason { color: var(--muted); font-size: .84rem; line-height: 1.45; }
+.context-reason { margin-top: .3rem; }

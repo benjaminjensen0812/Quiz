@@ -8,9 +8,10 @@ import { flagRevealRound } from './flag-reveal.js';
 import { countryRevealRound } from './country-reveal.js';
 import { geographyDartRound } from './geography-dart.js';
 import { scrambledRound } from './scrambled.js';
+import { countryContextRound } from './country-context.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound, 'geography-dart': geographyDartRound, scrambled: scrambledRound };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound, 'geography-dart': geographyDartRound, scrambled: scrambledRound, 'country-context': countryContextRound };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, onReset = () => {}, solo = false }) {
   const isHost = playerId === hostId;
@@ -157,12 +158,12 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     if (changed) {
       const guessing = next.phase === 'guessing';
       setText(roundText, `Runde ${next.round} · ${format.title}`);
-      clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
-      clockValue.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
-      clockProgress.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
+      clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
+      clockValue.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
+      clockProgress.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
       setText(question, format.prompt(next, guessing));
-      clockProgress.max = next.type === 'geography-dart' ? 60 : next.type === 'flag-reveal' ? 15 : 30;
-      clock.querySelector('.globe-clock-label').textContent = next.type === 'flag-reveal' && next.stage === 'countdown' ? 'Klar om' : 'Tid tilbage';
+      clockProgress.max = next.type === 'geography-dart' ? 60 : ['flag-reveal','country-context'].includes(next.type) ? 15 : 30;
+      clock.querySelector('.globe-clock-label').textContent = next.type === 'country-context' ? 'Tid på turen' : next.type === 'flag-reveal' && next.stage === 'countdown' ? 'Klar om' : 'Tid tilbage';
       nextRound.hidden = next.phase !== 'results' || !isHost;
       soloSkip.hidden = !solo || next.phase !== 'guessing';
       soloSkip.disabled = false;
@@ -436,6 +437,13 @@ function animateHealing(slot, playerId, rank) {
 }
 
 function resultText(state, format) {
+  if (state.type === 'country-context') {
+    const roundWinner = state.players.find(player => player.id === state.round_winner);
+    const winner = state.players.find(player => player.id === state.winner_id);
+    const losers = state.players.filter(player => player.lost_life);
+    const round = roundWinner ? `${roundWinner.name} vandt runden.${losers.length ? ` ${losers.map(player => player.name).join(' og ')} mistede ét liv.` : ''}` : 'Runden er uafgjort. Ingen mistede liv.';
+    return winner ? `${winner.name} vinder spillet! ${round}` : round;
+  }
   if (state.type === 'scrambled') {
     const roundWinner = state.players.find(player => player.id === state.round_winner);
     const winner = state.players.find(player => player.id === state.winner_id);

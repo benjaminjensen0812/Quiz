@@ -1,0 +1,80 @@
+begin;
+do $$
+declare host uuid:=gen_random_uuid(); guest uuid:=gen_random_uuid(); third uuid:=gen_random_uuid(); room uuid:=gen_random_uuid(); solo uuid:=gen_random_uuid(); invite text; a jsonb; b jsonb; result jsonb; old_deadline timestamptz; rank1 int; rank2 int; v_ranking jsonb;
+begin
+ if (select count(*) from private.context_countries)<>195 or (select count(*) from private.context_rankings)<>195*195 then raise exception 'Country rankings incomplete';end if;
+ if exists(select 1 from private.context_countries x join private.rare_countries n on n.code=x.code where private.match_flag_answer(n.name_da) is distinct from x.code) then raise exception 'A canonical country answer is not recognised';end if;
+ if exists(select 1 from private.context_rankings where (rank=1) is distinct from (target_code=guess_code)) then raise exception 'Answer must be alone at rank one';end if;
+ if exists(select 1 from (select target_code,max(rank) highest,count(distinct rank) amount from private.context_rankings group by target_code) s where highest<>amount) then raise exception 'Ranks must be dense';end if;
+ if not (select (signals->>'border')::boolean from private.context_rankings where target_code='DNK' and guess_code='CAN') then raise exception 'Greenland land border missing';end if;
+ if not (select (signals->'languages') ? 'pt' from private.context_rankings where target_code='BRA' and guess_code='PRT') then raise exception 'Shared official language missing';end if;
+ if not (select (signals->'climates') ? 'tempereret' from private.context_rankings where target_code='BRA' and guess_code='PRT') then raise exception 'Shared climate missing';end if;
+ if (select climate_known from private.context_countries where code='VAT') then raise exception 'Missing climate incorrectly marked known';end if;
+ if has_table_privilege('authenticated','private.context_rankings','SELECT') then raise exception 'Rankings exposed';end if;
+ perform set_config('request.jwt.claim.sub',host::text,true);
+ perform public.create_geography_party(room,'Vært',true);select r.invite_code into invite from public.party_rooms r where r.id=room;
+ perform public.set_geography_party_formats(room,array['country-context']);
+ perform set_config('request.jwt.claim.sub',guest::text,true);perform public.join_party('geografi',invite,'Gæst');
+ perform set_config('request.jwt.claim.sub',third::text,true);perform public.join_party('geografi',invite,'Tredje');
+ perform set_config('request.jwt.claim.sub',host::text,true);perform public.start_geography_game(room);
+ select jsonb_object_agg(guess_code,jsonb_build_object('rank',rank,'signals',signals)) into v_ranking from private.context_rankings where target_code='DNK';
+ update private.context_rounds set target='DNK',ranking=v_ranking where room_id=room and round_number=1;
+ a:=public.get_geography_game(room);select deadline into old_deadline from public.party_games where room_id=room;
+ if a->>'type'<>'country-context' or a->>'answer' is not null or (a->>'turn_player')::uuid<>host then raise exception 'Initial snapshot failed %',a;end if;
+ result:=public.submit_country_context(room,1,'xyz ugyldigt svar');
+ if result->>'status'<>'unknown' or old_deadline<>(select deadline from public.party_games where room_id=room) then raise exception 'Invalid answer affected timer';end if;
+ result:=public.submit_country_context(room,1,'Sverige');
+ if result->>'status'<>'valid' or (result->>'rank')::int<2 then raise exception 'Valid answer failed %',result;end if;
+ a:=public.get_geography_game(room);if (a->'history'->0->>'signals') is not null or (a->>'turn_player')::uuid<>guest then raise exception 'Reasons leaked or turn did not change %',a;end if;
+ perform set_config('request.jwt.claim.sub',guest::text,true);b:=public.get_geography_game(room);
+ if a->'history'<>b->'history' then raise exception 'Shared history differs';end if;
+ select deadline into old_deadline from public.party_games where room_id=room;result:=public.submit_country_context(room,1,'Sweden');
+ if result->>'status'<>'duplicate' or old_deadline<>(select deadline from public.party_games where room_id=room) or (public.get_geography_game(room)->>'turn_player')::uuid<>guest then raise exception 'Duplicate changed turn or time';end if;
+ result:=public.submit_country_context(room,1,'Norge');
+ perform set_config('request.jwt.claim.sub',third::text,true);result:=public.submit_country_context(room,1,'Danmark');
+ a:=public.get_geography_game(room);
+ if result->>'rank'<>'1' or a->>'answer'<>'Danmark' or (a->>'round_winner')::uuid<>third or (select count(*) from private.globe_players where room_id=room and lives=4)<>2 or (a->'history'->0->'signals')='null'::jsonb then raise exception 'Correct answer or explanations failed %',a;end if;
+ perform set_config('request.jwt.claim.sub',host::text,true);
+ begin perform public.submit_country_context(room,1,'Danmark');raise exception 'Late winner accepted';exception when raise_exception then if sqlerrm<>'globe_round_closed' then raise;end if;end;
+ perform public.host_next_geography_round(room,1);a:=public.get_geography_game(room);
+ if (a->>'turn_player')::uuid<>guest then raise exception 'Starting player did not rotate';end if;
+ -- A late reconnect catches up the missed 15-second turns.
+ update public.party_games set deadline=clock_timestamp()-interval '16 seconds' where room_id=room;
+ update private.context_rounds set round_ends=clock_timestamp()+interval '60 seconds' where room_id=room and round_number=2;
+ perform public.advance_geography_game(room,2,'guessing');a:=public.get_geography_game(room);
+ if (a->>'turn_player')::uuid<>host then raise exception 'Missed turns were not caught up';end if;
+ update public.party_games set deadline=clock_timestamp()-interval '1 second' where room_id=room;
+ update private.context_rounds set round_ends=clock_timestamp()+interval '60 seconds' where room_id=room and round_number=2;
+ perform public.advance_geography_game(room,2,'guessing');a:=public.get_geography_game(room);
+ if (a->>'turn_player')::uuid<>guest or (select deadline from public.party_games where room_id=room)<=clock_timestamp() then raise exception 'Turn timeout did not rotate';end if;
+ -- Equal best placements from different players yield a draw.
+ insert into private.context_guesses(room_id,round_number,player_id,code,rank) values(room,2,host,'SWE',2),(room,2,guest,'NOR',2);
+ update private.context_rounds set round_ends=clock_timestamp()-interval '1 second' where room_id=room and round_number=2;
+ update public.party_games set deadline=clock_timestamp()-interval '1 second' where room_id=room;
+ perform public.advance_geography_game(room,2,'guessing');a:=public.get_geography_game(room);
+ if a->>'phase'<>'results' or a->>'round_winner' is not null or exists(select 1 from private.globe_players where room_id=room and lost_life) then raise exception 'Tied best guesses should draw';end if;
+ -- A single best rank wins at timeout and all other active players lose one life.
+ perform public.host_next_geography_round(room,2);
+ insert into private.context_guesses(room_id,round_number,player_id,code,rank) values(room,3,host,'SWE',2),(room,3,guest,'NOR',3);
+ update private.context_rounds set round_ends=clock_timestamp()-interval '1 second' where room_id=room and round_number=3;
+ update public.party_games set deadline=clock_timestamp()-interval '1 second' where room_id=room;
+ perform public.advance_geography_game(room,3,'guessing');a:=public.get_geography_game(room);
+ if (a->>'round_winner')::uuid<>host or (select count(*) from private.globe_players where room_id=room and lost_life)<>2 then raise exception 'Timeout winner failed';end if;
+ perform public.host_next_geography_round(room,3);
+ update private.context_rounds set round_ends=clock_timestamp()-interval '1 second' where room_id=room and round_number=4;
+ update public.party_games set deadline=clock_timestamp()-interval '1 second' where room_id=room;
+ perform public.advance_geography_game(room,4,'guessing');a:=public.get_geography_game(room);
+ if a->>'phase'<>'results' or a->>'round_winner' is not null or exists(select 1 from private.globe_players where room_id=room and lost_life) then raise exception 'No guesses should be a draw';end if;
+ -- Singleplayer is untimed and reveal does not cost a life.
+ perform public.start_solo_geography_selected(solo,array['country-context']);
+ if (select deadline from public.party_games where room_id=solo)<clock_timestamp()+interval '20 years' then raise exception 'Solo is timed';end if;
+ perform public.reveal_solo_country_context(solo,1);a:=public.get_geography_game(solo);
+ if a->>'answer' is null or a->>'phase'<>'results' or (select lives from private.globe_players where room_id=solo and player_id=host)<>5 then raise exception 'Solo reveal failed';end if;
+ -- Rebuilding weights changes future rankings while a round keeps its snapshot.
+ select score into rank1 from private.context_rankings where target_code='DNK' and guess_code='SWE';
+ select ranking into v_ranking from private.context_rounds where room_id=solo and round_number=1;
+ update private.context_weights set region=region+100 where id=true;perform private.rebuild_context_rankings();
+ select score into rank2 from private.context_rankings where target_code='DNK' and guess_code='SWE';
+ if rank2<>rank1+100 or v_ranking<>(select ranking from private.context_rounds where room_id=solo and round_number=1) then raise exception 'Weight rebuild or frozen snapshot failed';end if;
+end $$;
+rollback;

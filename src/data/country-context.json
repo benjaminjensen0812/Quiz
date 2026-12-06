@@ -1,0 +1,2791 @@
+{
+  "sources": {
+    "climate": "Beck et al. (2023), Köppen-Geiger 1991–2020, 0.01°, DOI 10.1038/s41597-023-02549-6",
+    "boundaries": "Natural Earth Admin 0 Countries 1:10m, commit ca96624a56bd078437bca8184e78163e5039ad19",
+    "languages": "Unicode CLDR release 47, supplementalData.xml, officialStatus=official",
+    "threshold": 0.05,
+    "climate_raster_sha256": "c6dc9d74075a41d100f0633bacc1cb21f0af676108b197bf3a75d1222d8b1d7d",
+    "boundaries_sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+    "languages_sha256": "3fb813039e4ab5041afc78c27fe35704b48e114513f008722e3e366473ed10b4"
+  },
+  "countries": [
+    {
+      "code": "AFG",
+      "region": "AS",
+      "languages": [
+        "fa",
+        "ps"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.576069714,
+        "tempereret": 0.052334164,
+        "koldt": 0.32786525,
+        "polart": 0.043730872
+      }
+    },
+    {
+      "code": "ALB",
+      "region": "EU",
+      "languages": [
+        "sq"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.777513047,
+        "koldt": 0.222486953,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "DZA",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.973574162,
+        "tempereret": 0.026413632,
+        "koldt": 1.2206e-05,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "AND",
+      "region": "EU",
+      "languages": [
+        "ca"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.135691222,
+        "koldt": 0.78944569,
+        "polart": 0.074863088
+      }
+    },
+    {
+      "code": "AGO",
+      "region": "AF",
+      "languages": [
+        "pt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.525372267,
+        "tørt": 0.209253522,
+        "tempereret": 0.265374211,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ATG",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ARG",
+      "region": "SA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 1.155e-05,
+        "tørt": 0.524762127,
+        "tempereret": 0.425796318,
+        "koldt": 0.014446099,
+        "polart": 0.034983906
+      }
+    },
+    {
+      "code": "ARM",
+      "region": "AS",
+      "languages": [
+        "hy"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.21034834,
+        "tempereret": 0.001600258,
+        "koldt": 0.785776749,
+        "polart": 0.002274652
+      }
+    },
+    {
+      "code": "AUS",
+      "region": "OC",
+      "languages": [],
+      "climate_shares": {
+        "tropisk": 0.102749673,
+        "tørt": 0.802747665,
+        "tempereret": 0.094361993,
+        "koldt": 0.000123189,
+        "polart": 1.748e-05
+      }
+    },
+    {
+      "code": "AUT",
+      "region": "EU",
+      "languages": [
+        "de"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.104317547,
+        "koldt": 0.831208909,
+        "polart": 0.064473543
+      }
+    },
+    {
+      "code": "AZE",
+      "region": "AS",
+      "languages": [
+        "az"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.672639503,
+        "tempereret": 0.087278159,
+        "koldt": 0.234074966,
+        "polart": 0.006007372
+      }
+    },
+    {
+      "code": "BHS",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.96778244,
+        "tørt": 0.03221756,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BHR",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BGD",
+      "region": "AS",
+      "languages": [
+        "bn"
+      ],
+      "climate_shares": {
+        "tropisk": 0.418465685,
+        "tørt": 0.0,
+        "tempereret": 0.581534315,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BRB",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BLR",
+      "region": "EU",
+      "languages": [
+        "be",
+        "ru"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 1.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BEL",
+      "region": "EU",
+      "languages": [
+        "de",
+        "fr",
+        "nl"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.999844528,
+        "koldt": 0.000155472,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BLZ",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.999945395,
+        "tørt": 0.0,
+        "tempereret": 5.4605e-05,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BEN",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.958015502,
+        "tørt": 0.041984498,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BTN",
+      "region": "AS",
+      "languages": [
+        "dz"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.004484193,
+        "tempereret": 0.576427007,
+        "koldt": 0.177035576,
+        "polart": 0.242053223
+      }
+    },
+    {
+      "code": "BOL",
+      "region": "SA",
+      "languages": [
+        "ay",
+        "es",
+        "qu"
+      ],
+      "climate_shares": {
+        "tropisk": 0.618084008,
+        "tørt": 0.210107602,
+        "tempereret": 0.132069037,
+        "koldt": 0.0,
+        "polart": 0.039739353
+      }
+    },
+    {
+      "code": "BIH",
+      "region": "EU",
+      "languages": [
+        "bs",
+        "hr",
+        "sr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.579510288,
+        "koldt": 0.420489712,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BWA",
+      "region": "AF",
+      "languages": [
+        "en",
+        "tn"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BRA",
+      "region": "SA",
+      "languages": [
+        "pt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.841173882,
+        "tørt": 0.067821154,
+        "tempereret": 0.091004964,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BRN",
+      "region": "AS",
+      "languages": [
+        "ms"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BGR",
+      "region": "EU",
+      "languages": [
+        "bg"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.032088115,
+        "tempereret": 0.580510334,
+        "koldt": 0.38718913,
+        "polart": 0.000212421
+      }
+    },
+    {
+      "code": "BFA",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.447117674,
+        "tørt": 0.552882326,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "BDI",
+      "region": "AF",
+      "languages": [
+        "en",
+        "fr",
+        "rn"
+      ],
+      "climate_shares": {
+        "tropisk": 0.809417343,
+        "tørt": 0.0,
+        "tempereret": 0.190582657,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "CPV",
+      "region": "AF",
+      "languages": [
+        "pt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.998230253,
+        "tempereret": 0.001769747,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "KHM",
+      "region": "AS",
+      "languages": [
+        "km"
+      ],
+      "climate_shares": {
+        "tropisk": 0.999840188,
+        "tørt": 0.0,
+        "tempereret": 0.000159812,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "CMR",
+      "region": "AF",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.929127507,
+        "tørt": 0.052304064,
+        "tempereret": 0.018520779,
+        "koldt": 0.0,
+        "polart": 4.765e-05
+      }
+    },
+    {
+      "code": "CAN",
+      "region": "NA",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.011507009,
+        "tempereret": 0.006112733,
+        "koldt": 0.794441159,
+        "polart": 0.1879391
+      }
+    },
+    {
+      "code": "CAF",
+      "region": "AF",
+      "languages": [
+        "fr",
+        "sg"
+      ],
+      "climate_shares": {
+        "tropisk": 0.982067594,
+        "tørt": 0.017932406,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TCD",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.160425229,
+        "tørt": 0.839574771,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "CHL",
+      "region": "SA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 7.4975e-05,
+        "tørt": 0.43579499,
+        "tempereret": 0.322640472,
+        "koldt": 0.030819529,
+        "polart": 0.210670034
+      }
+    },
+    {
+      "code": "CHN",
+      "region": "AS",
+      "languages": [
+        "zh"
+      ],
+      "climate_shares": {
+        "tropisk": 0.002935112,
+        "tørt": 0.304145888,
+        "tempereret": 0.264470648,
+        "koldt": 0.245366138,
+        "polart": 0.183082214
+      }
+    },
+    {
+      "code": "COL",
+      "region": "SA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.872672291,
+        "tørt": 0.008828831,
+        "tempereret": 0.102248791,
+        "koldt": 0.0,
+        "polart": 0.016250086
+      }
+    },
+    {
+      "code": "COM",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "fr",
+        "wni",
+        "zdj"
+      ],
+      "climate_shares": {
+        "tropisk": 0.880963961,
+        "tørt": 0.0,
+        "tempereret": 0.119036039,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "COG",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "CRI",
+      "region": "NA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.874100017,
+        "tørt": 0.0,
+        "tempereret": 0.120219453,
+        "koldt": 0.0,
+        "polart": 0.00568053
+      }
+    },
+    {
+      "code": "HRV",
+      "region": "EU",
+      "languages": [
+        "hr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.907389428,
+        "koldt": 0.092610572,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "CUB",
+      "region": "NA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.996943886,
+        "tørt": 0.000351575,
+        "tempereret": 0.002704539,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "CYP",
+      "region": "EU",
+      "languages": [
+        "el",
+        "tr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.083011152,
+        "tempereret": 0.916988848,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "CZE",
+      "region": "EU",
+      "languages": [
+        "cs"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.00086648,
+        "tempereret": 0.02932817,
+        "koldt": 0.96980535,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "PRK",
+      "region": "AS",
+      "languages": [
+        "ko"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 1.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "COD",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.966096688,
+        "tørt": 0.0,
+        "tempereret": 0.033862018,
+        "koldt": 0.0,
+        "polart": 4.1293e-05
+      }
+    },
+    {
+      "code": "DNK",
+      "region": "EU",
+      "languages": [
+        "da"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 1.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "DJI",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "DMA",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "DOM",
+      "region": "NA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.831069523,
+        "tørt": 0.0595512,
+        "tempereret": 0.109379278,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ECU",
+      "region": "SA",
+      "languages": [
+        "es",
+        "qu"
+      ],
+      "climate_shares": {
+        "tropisk": 0.661681307,
+        "tørt": 0.053034361,
+        "tempereret": 0.204212416,
+        "koldt": 0.0,
+        "polart": 0.081071916
+      }
+    },
+    {
+      "code": "EGY",
+      "region": "AF",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SLV",
+      "region": "NA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.98539059,
+        "tørt": 0.0,
+        "tempereret": 0.01460941,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "GNQ",
+      "region": "AF",
+      "languages": [
+        "es",
+        "fr",
+        "pt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.989518035,
+        "tørt": 0.0,
+        "tempereret": 0.010481965,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ERI",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.007446774,
+        "tørt": 0.991397771,
+        "tempereret": 0.001155454,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "EST",
+      "region": "EU",
+      "languages": [
+        "et"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 1.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SWZ",
+      "region": "AF",
+      "languages": [
+        "en",
+        "ss"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.401442996,
+        "tempereret": 0.598557004,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ETH",
+      "region": "AF",
+      "languages": [
+        "am"
+      ],
+      "climate_shares": {
+        "tropisk": 0.315873385,
+        "tørt": 0.471958197,
+        "tempereret": 0.211113291,
+        "koldt": 0.0,
+        "polart": 0.001055127
+      }
+    },
+    {
+      "code": "FJI",
+      "region": "OC",
+      "languages": [
+        "en",
+        "fj",
+        "hif"
+      ],
+      "climate_shares": {
+        "tropisk": 0.996163007,
+        "tørt": 0.0,
+        "tempereret": 0.003836993,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "FIN",
+      "region": "EU",
+      "languages": [
+        "fi",
+        "sv"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.999532703,
+        "polart": 0.000467297
+      }
+    },
+    {
+      "code": "FRA",
+      "region": "EU",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.136111566,
+        "tørt": 0.003040902,
+        "tempereret": 0.816891874,
+        "koldt": 0.039403034,
+        "polart": 0.004552623
+      }
+    },
+    {
+      "code": "GAB",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "GMB",
+      "region": "AF",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.266171328,
+        "tørt": 0.733828672,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "GEO",
+      "region": "AS",
+      "languages": [
+        "ka"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.051769583,
+        "tempereret": 0.324266946,
+        "koldt": 0.590948132,
+        "polart": 0.033015339
+      }
+    },
+    {
+      "code": "DEU",
+      "region": "EU",
+      "languages": [
+        "de"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.000355962,
+        "tempereret": 0.792333486,
+        "koldt": 0.207183335,
+        "polart": 0.000127218
+      }
+    },
+    {
+      "code": "GHA",
+      "region": "AF",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.999881374,
+        "tørt": 0.000118626,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "GRC",
+      "region": "EU",
+      "languages": [
+        "el"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.154858675,
+        "tempereret": 0.776809937,
+        "koldt": 0.068308875,
+        "polart": 2.2513e-05
+      }
+    },
+    {
+      "code": "GRD",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "GTM",
+      "region": "NA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.764325973,
+        "tørt": 0.0,
+        "tempereret": 0.232970483,
+        "koldt": 0.0,
+        "polart": 0.002703544
+      }
+    },
+    {
+      "code": "GIN",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.999969923,
+        "tørt": 0.0,
+        "tempereret": 3.0077e-05,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "GNB",
+      "region": "AF",
+      "languages": [
+        "pt"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "GUY",
+      "region": "SA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.997904837,
+        "tørt": 0.0,
+        "tempereret": 0.002095163,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "HTI",
+      "region": "NA",
+      "languages": [
+        "fr",
+        "ht"
+      ],
+      "climate_shares": {
+        "tropisk": 0.930978445,
+        "tørt": 0.026684557,
+        "tempereret": 0.042336998,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "VAT",
+      "region": "EU",
+      "languages": [],
+      "climate_shares": null
+    },
+    {
+      "code": "HND",
+      "region": "NA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.899743411,
+        "tørt": 0.000150976,
+        "tempereret": 0.100105613,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "HUN",
+      "region": "EU",
+      "languages": [
+        "hu"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 5.4007e-05,
+        "tempereret": 0.461019109,
+        "koldt": 0.538926885,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ISL",
+      "region": "EU",
+      "languages": [
+        "is"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.077112348,
+        "koldt": 0.163939841,
+        "polart": 0.758947811
+      }
+    },
+    {
+      "code": "IND",
+      "region": "AS",
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "climate_shares": {
+        "tropisk": 0.353500543,
+        "tørt": 0.283129657,
+        "tempereret": 0.317204542,
+        "koldt": 0.01599963,
+        "polart": 0.030165627
+      }
+    },
+    {
+      "code": "IDN",
+      "region": "AS",
+      "languages": [
+        "id"
+      ],
+      "climate_shares": {
+        "tropisk": 0.954777676,
+        "tørt": 0.0,
+        "tempereret": 0.041221156,
+        "koldt": 0.0,
+        "polart": 0.004001168
+      }
+    },
+    {
+      "code": "IRN",
+      "region": "AS",
+      "languages": [
+        "fa"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.844454844,
+        "tempereret": 0.057904816,
+        "koldt": 0.097497098,
+        "polart": 0.000143241
+      }
+    },
+    {
+      "code": "IRQ",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.885069993,
+        "tempereret": 0.101710026,
+        "koldt": 0.013219981,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "IRL",
+      "region": "EU",
+      "languages": [
+        "en",
+        "ga"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 1.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ISR",
+      "region": "AS",
+      "languages": [
+        "ar",
+        "he"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.653556819,
+        "tempereret": 0.346302315,
+        "koldt": 0.000140866,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ITA",
+      "region": "EU",
+      "languages": [
+        "it"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.070421049,
+        "tempereret": 0.79352932,
+        "koldt": 0.11441107,
+        "polart": 0.021638561
+      }
+    },
+    {
+      "code": "CIV",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "JAM",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.992335073,
+        "tørt": 0.0,
+        "tempereret": 0.007664927,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "JPN",
+      "region": "AS",
+      "languages": [
+        "ja"
+      ],
+      "climate_shares": {
+        "tropisk": 0.001244133,
+        "tørt": 0.0,
+        "tempereret": 0.547305738,
+        "koldt": 0.451436146,
+        "polart": 1.3983e-05
+      }
+    },
+    {
+      "code": "JOR",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.978404687,
+        "tempereret": 0.021595313,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "KAZ",
+      "region": "AS",
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.875616034,
+        "tempereret": 0.001461969,
+        "koldt": 0.116018833,
+        "polart": 0.006903163
+      }
+    },
+    {
+      "code": "KEN",
+      "region": "AF",
+      "languages": [
+        "en",
+        "sw"
+      ],
+      "climate_shares": {
+        "tropisk": 0.175867662,
+        "tørt": 0.70710862,
+        "tempereret": 0.116157371,
+        "koldt": 0.0,
+        "polart": 0.000866347
+      }
+    },
+    {
+      "code": "KIR",
+      "region": "OC",
+      "languages": [
+        "en",
+        "gil"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "KWT",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "KGZ",
+      "region": "AS",
+      "languages": [
+        "ky",
+        "ru"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.283498232,
+        "tempereret": 0.0,
+        "koldt": 0.344731908,
+        "polart": 0.37176986
+      }
+    },
+    {
+      "code": "LAO",
+      "region": "AS",
+      "languages": [
+        "lo"
+      ],
+      "climate_shares": {
+        "tropisk": 0.573253757,
+        "tørt": 0.0,
+        "tempereret": 0.426746243,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "LVA",
+      "region": "EU",
+      "languages": [
+        "lv"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 1.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "LBN",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.935392723,
+        "koldt": 0.064607277,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "LSO",
+      "region": "AF",
+      "languages": [
+        "en",
+        "st"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.033105393,
+        "tempereret": 0.921210905,
+        "koldt": 0.039285001,
+        "polart": 0.0063987
+      }
+    },
+    {
+      "code": "LBR",
+      "region": "AF",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "LBY",
+      "region": "AF",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.996054975,
+        "tempereret": 0.003945025,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "LIE",
+      "region": "EU",
+      "languages": [
+        "de"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.49660142,
+        "koldt": 0.497099538,
+        "polart": 0.006299042
+      }
+    },
+    {
+      "code": "LTU",
+      "region": "EU",
+      "languages": [
+        "lt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 1.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "LUX",
+      "region": "EU",
+      "languages": [
+        "de",
+        "fr",
+        "lb"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 1.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MDG",
+      "region": "AF",
+      "languages": [
+        "en",
+        "fr",
+        "mg"
+      ],
+      "climate_shares": {
+        "tropisk": 0.558578141,
+        "tørt": 0.108885241,
+        "tempereret": 0.332536618,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MWI",
+      "region": "AF",
+      "languages": [
+        "en",
+        "ny"
+      ],
+      "climate_shares": {
+        "tropisk": 0.490779655,
+        "tørt": 0.016142383,
+        "tempereret": 0.493077961,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MYS",
+      "region": "AS",
+      "languages": [
+        "ms"
+      ],
+      "climate_shares": {
+        "tropisk": 0.992478422,
+        "tørt": 0.0,
+        "tempereret": 0.007411363,
+        "koldt": 0.0,
+        "polart": 0.000110215
+      }
+    },
+    {
+      "code": "MDV",
+      "region": "AS",
+      "languages": [
+        "dv"
+      ],
+      "climate_shares": null
+    },
+    {
+      "code": "MLI",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.122349314,
+        "tørt": 0.877650686,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MLT",
+      "region": "EU",
+      "languages": [
+        "en",
+        "mt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 1.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MHL",
+      "region": "OC",
+      "languages": [
+        "en",
+        "mh"
+      ],
+      "climate_shares": null
+    },
+    {
+      "code": "MRT",
+      "region": "AF",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MUS",
+      "region": "AF",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.968535809,
+        "tørt": 0.0,
+        "tempereret": 0.031464191,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MEX",
+      "region": "NA",
+      "languages": [],
+      "climate_shares": {
+        "tropisk": 0.260634147,
+        "tørt": 0.52425111,
+        "tempereret": 0.214872129,
+        "koldt": 0.0,
+        "polart": 0.000242614
+      }
+    },
+    {
+      "code": "FSM",
+      "region": "OC",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MCO",
+      "region": "EU",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 1.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MNG",
+      "region": "AS",
+      "languages": [
+        "mn"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.753822975,
+        "tempereret": 0.0,
+        "koldt": 0.222455526,
+        "polart": 0.023721499
+      }
+    },
+    {
+      "code": "MNE",
+      "region": "EU",
+      "languages": [
+        "sr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.39130783,
+        "koldt": 0.60869217,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MAR",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "tzm"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.817232407,
+        "tempereret": 0.174286564,
+        "koldt": 0.008481029,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MOZ",
+      "region": "AF",
+      "languages": [
+        "pt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.694450478,
+        "tørt": 0.20630225,
+        "tempereret": 0.099247272,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MMR",
+      "region": "AS",
+      "languages": [
+        "my"
+      ],
+      "climate_shares": {
+        "tropisk": 0.535791963,
+        "tørt": 0.009291624,
+        "tempereret": 0.448549464,
+        "koldt": 0.004138034,
+        "polart": 0.002228915
+      }
+    },
+    {
+      "code": "NAM",
+      "region": "AF",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.999997171,
+        "tempereret": 2.829e-06,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "NRU",
+      "region": "OC",
+      "languages": [
+        "en",
+        "na"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "NPL",
+      "region": "AS",
+      "languages": [
+        "ne"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.002925447,
+        "tempereret": 0.69513013,
+        "koldt": 0.121837359,
+        "polart": 0.180107065
+      }
+    },
+    {
+      "code": "NLD",
+      "region": "EU",
+      "languages": [
+        "nl"
+      ],
+      "climate_shares": {
+        "tropisk": 0.00054406,
+        "tørt": 0.006308783,
+        "tempereret": 0.993147157,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "NZL",
+      "region": "OC",
+      "languages": [
+        "mi"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.00654403,
+        "tempereret": 0.888434357,
+        "koldt": 0.018947039,
+        "polart": 0.086074574
+      }
+    },
+    {
+      "code": "NIC",
+      "region": "NA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.997722341,
+        "tørt": 0.0,
+        "tempereret": 0.002277659,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "NER",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.000112284,
+        "tørt": 0.999887716,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "NGA",
+      "region": "AF",
+      "languages": [
+        "en",
+        "yo"
+      ],
+      "climate_shares": {
+        "tropisk": 0.783634146,
+        "tørt": 0.213105101,
+        "tempereret": 0.003260753,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MKD",
+      "region": "EU",
+      "languages": [
+        "mk"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.235081089,
+        "tempereret": 0.36877305,
+        "koldt": 0.39614586,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "NOR",
+      "region": "EU",
+      "languages": [
+        "nb",
+        "nn",
+        "no"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.615e-06,
+        "tempereret": 0.038204663,
+        "koldt": 0.713987923,
+        "polart": 0.247805798
+      }
+    },
+    {
+      "code": "OMN",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "PAK",
+      "region": "AS",
+      "languages": [
+        "en",
+        "ur"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.839151702,
+        "tempereret": 0.057915925,
+        "koldt": 0.037146584,
+        "polart": 0.065785789
+      }
+    },
+    {
+      "code": "PLW",
+      "region": "OC",
+      "languages": [
+        "en",
+        "pau"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "PAN",
+      "region": "NA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.963046399,
+        "tørt": 0.0,
+        "tempereret": 0.036193607,
+        "koldt": 0.0,
+        "polart": 0.000759993
+      }
+    },
+    {
+      "code": "PNG",
+      "region": "OC",
+      "languages": [
+        "en",
+        "ho",
+        "tpi"
+      ],
+      "climate_shares": {
+        "tropisk": 0.83367954,
+        "tørt": 0.0,
+        "tempereret": 0.159344827,
+        "koldt": 0.0,
+        "polart": 0.006975633
+      }
+    },
+    {
+      "code": "PRY",
+      "region": "SA",
+      "languages": [
+        "es",
+        "gn"
+      ],
+      "climate_shares": {
+        "tropisk": 0.44429984,
+        "tørt": 0.225703303,
+        "tempereret": 0.329996858,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "PER",
+      "region": "SA",
+      "languages": [
+        "es",
+        "qu"
+      ],
+      "climate_shares": {
+        "tropisk": 0.544076026,
+        "tørt": 0.151155622,
+        "tempereret": 0.11622876,
+        "koldt": 0.0,
+        "polart": 0.188539591
+      }
+    },
+    {
+      "code": "PHL",
+      "region": "AS",
+      "languages": [
+        "en",
+        "fil"
+      ],
+      "climate_shares": {
+        "tropisk": 0.975558197,
+        "tørt": 0.0,
+        "tempereret": 0.024441803,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "POL",
+      "region": "EU",
+      "languages": [
+        "pl"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.098527751,
+        "koldt": 0.901332171,
+        "polart": 0.000140078
+      }
+    },
+    {
+      "code": "PRT",
+      "region": "EU",
+      "languages": [
+        "pt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.00287165,
+        "tempereret": 0.99712835,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "QAT",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "KOR",
+      "region": "AS",
+      "languages": [
+        "ko"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.282911989,
+        "koldt": 0.717088011,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "MDA",
+      "region": "EU",
+      "languages": [
+        "ro"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.053236584,
+        "tempereret": 0.0,
+        "koldt": 0.946763416,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ROU",
+      "region": "EU",
+      "languages": [
+        "ro"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.100102226,
+        "tempereret": 0.127812528,
+        "koldt": 0.771347231,
+        "polart": 0.000738015
+      }
+    },
+    {
+      "code": "RUS",
+      "region": "EU",
+      "languages": [
+        "ru"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.032977248,
+        "tempereret": 0.002062117,
+        "koldt": 0.897878155,
+        "polart": 0.067082479
+      }
+    },
+    {
+      "code": "RWA",
+      "region": "AF",
+      "languages": [
+        "en",
+        "fr",
+        "rw"
+      ],
+      "climate_shares": {
+        "tropisk": 0.693250325,
+        "tørt": 0.0,
+        "tempereret": 0.305194325,
+        "koldt": 0.0,
+        "polart": 0.001555349
+      }
+    },
+    {
+      "code": "KNA",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "LCA",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "VCT",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "WSM",
+      "region": "OC",
+      "languages": [
+        "en",
+        "sm"
+      ],
+      "climate_shares": {
+        "tropisk": 0.971345454,
+        "tørt": 0.0,
+        "tempereret": 0.028654546,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SMR",
+      "region": "EU",
+      "languages": [
+        "it"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 1.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "STP",
+      "region": "AF",
+      "languages": [
+        "pt"
+      ],
+      "climate_shares": {
+        "tropisk": 0.965712914,
+        "tørt": 0.0,
+        "tempereret": 0.034287086,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SAU",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SEN",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.248874527,
+        "tørt": 0.751125473,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SRB",
+      "region": "EU",
+      "languages": [
+        "sr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.001139063,
+        "tempereret": 0.688029054,
+        "koldt": 0.310831883,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SYC",
+      "region": "AF",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SLE",
+      "region": "AF",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.999760912,
+        "tørt": 0.0,
+        "tempereret": 0.000239088,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SGP",
+      "region": "AS",
+      "languages": [
+        "en",
+        "ms",
+        "ta",
+        "zh"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SVK",
+      "region": "EU",
+      "languages": [
+        "sk"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.088523835,
+        "koldt": 0.908697844,
+        "polart": 0.002778321
+      }
+    },
+    {
+      "code": "SVN",
+      "region": "EU",
+      "languages": [
+        "sl"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.572059632,
+        "koldt": 0.426761577,
+        "polart": 0.001178791
+      }
+    },
+    {
+      "code": "SLB",
+      "region": "OC",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.99532916,
+        "tørt": 0.0,
+        "tempereret": 0.00467084,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SOM",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "so"
+      ],
+      "climate_shares": {
+        "tropisk": 0.014756611,
+        "tørt": 0.985243389,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ZAF",
+      "region": "AF",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.004740446,
+        "tørt": 0.739195588,
+        "tempereret": 0.255637499,
+        "koldt": 0.000181429,
+        "polart": 0.000245038
+      }
+    },
+    {
+      "code": "SSD",
+      "region": "AF",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.948595574,
+        "tørt": 0.049825285,
+        "tempereret": 0.001579141,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ESP",
+      "region": "EU",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.466013745,
+        "tempereret": 0.515171104,
+        "koldt": 0.018129615,
+        "polart": 0.000685536
+      }
+    },
+    {
+      "code": "LKA",
+      "region": "AS",
+      "languages": [
+        "si",
+        "ta"
+      ],
+      "climate_shares": {
+        "tropisk": 0.984815078,
+        "tørt": 0.0,
+        "tempereret": 0.015184922,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "PSE",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.387115026,
+        "tempereret": 0.612884974,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SDN",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.062283301,
+        "tørt": 0.937177022,
+        "tempereret": 0.000539677,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SUR",
+      "region": "SA",
+      "languages": [
+        "nl"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "SWE",
+      "region": "EU",
+      "languages": [
+        "sv"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.517e-06,
+        "tempereret": 0.035569311,
+        "koldt": 0.946116126,
+        "polart": 0.018313047
+      }
+    },
+    {
+      "code": "CHE",
+      "region": "EU",
+      "languages": [
+        "de",
+        "fr",
+        "it"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.388969513,
+        "koldt": 0.441170977,
+        "polart": 0.16985951
+      }
+    },
+    {
+      "code": "SYR",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.83372706,
+        "tempereret": 0.163723002,
+        "koldt": 0.002549938,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TJK",
+      "region": "AS",
+      "languages": [
+        "tg"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.323190478,
+        "tempereret": 0.033467131,
+        "koldt": 0.240253172,
+        "polart": 0.403089219
+      }
+    },
+    {
+      "code": "THA",
+      "region": "AS",
+      "languages": [
+        "th"
+      ],
+      "climate_shares": {
+        "tropisk": 0.975858489,
+        "tørt": 0.0,
+        "tempereret": 0.024141511,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TLS",
+      "region": "OC",
+      "languages": [
+        "pt",
+        "tet"
+      ],
+      "climate_shares": {
+        "tropisk": 0.943029063,
+        "tørt": 0.0,
+        "tempereret": 0.056970937,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TGO",
+      "region": "AF",
+      "languages": [
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TON",
+      "region": "OC",
+      "languages": [
+        "en",
+        "to"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TTO",
+      "region": "NA",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 1.0,
+        "tørt": 0.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TUN",
+      "region": "AF",
+      "languages": [
+        "ar",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.912387911,
+        "tempereret": 0.087612089,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TUR",
+      "region": "AS",
+      "languages": [
+        "tr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.246622574,
+        "tempereret": 0.39684195,
+        "koldt": 0.355452977,
+        "polart": 0.001082498
+      }
+    },
+    {
+      "code": "TKM",
+      "region": "AS",
+      "languages": [
+        "tk"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.990885237,
+        "tempereret": 0.008360773,
+        "koldt": 0.00075399,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "TUV",
+      "region": "OC",
+      "languages": [
+        "en",
+        "tvl"
+      ],
+      "climate_shares": null
+    },
+    {
+      "code": "UGA",
+      "region": "AF",
+      "languages": [
+        "en",
+        "sw"
+      ],
+      "climate_shares": {
+        "tropisk": 0.965808622,
+        "tørt": 0.00560592,
+        "tempereret": 0.026604993,
+        "koldt": 0.0,
+        "polart": 0.001980464
+      }
+    },
+    {
+      "code": "UKR",
+      "region": "EU",
+      "languages": [
+        "uk"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.139784121,
+        "tempereret": 0.0,
+        "koldt": 0.860215879,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ARE",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 1.0,
+        "tempereret": 0.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "GBR",
+      "region": "EU",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 0.997187946,
+        "koldt": 0.002042928,
+        "polart": 0.000769126
+      }
+    },
+    {
+      "code": "TZA",
+      "region": "AF",
+      "languages": [
+        "en",
+        "sw"
+      ],
+      "climate_shares": {
+        "tropisk": 0.734561422,
+        "tørt": 0.148239825,
+        "tempereret": 0.116645754,
+        "koldt": 0.0,
+        "polart": 0.000552999
+      }
+    },
+    {
+      "code": "USA",
+      "region": "NA",
+      "languages": [],
+      "climate_shares": {
+        "tropisk": 0.003631949,
+        "tørt": 0.287491172,
+        "tempereret": 0.255385573,
+        "koldt": 0.426424271,
+        "polart": 0.027067035
+      }
+    },
+    {
+      "code": "URY",
+      "region": "SA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.0,
+        "tempereret": 1.0,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "UZB",
+      "region": "AS",
+      "languages": [
+        "uz"
+      ],
+      "climate_shares": {
+        "tropisk": 0.0,
+        "tørt": 0.884731914,
+        "tempereret": 0.061001179,
+        "koldt": 0.051514007,
+        "polart": 0.0027529
+      }
+    },
+    {
+      "code": "VUT",
+      "region": "OC",
+      "languages": [
+        "bi",
+        "en",
+        "fr"
+      ],
+      "climate_shares": {
+        "tropisk": 0.993113013,
+        "tørt": 0.0,
+        "tempereret": 0.006886987,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "VEN",
+      "region": "SA",
+      "languages": [
+        "es"
+      ],
+      "climate_shares": {
+        "tropisk": 0.946340672,
+        "tørt": 0.027101494,
+        "tempereret": 0.023942155,
+        "koldt": 0.0,
+        "polart": 0.002615679
+      }
+    },
+    {
+      "code": "VNM",
+      "region": "AS",
+      "languages": [
+        "vi"
+      ],
+      "climate_shares": {
+        "tropisk": 0.541197665,
+        "tørt": 0.0,
+        "tempereret": 0.458802335,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "YEM",
+      "region": "AS",
+      "languages": [
+        "ar"
+      ],
+      "climate_shares": {
+        "tropisk": 3.9806e-05,
+        "tørt": 0.999173052,
+        "tempereret": 0.000787142,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ZMB",
+      "region": "AF",
+      "languages": [
+        "en"
+      ],
+      "climate_shares": {
+        "tropisk": 0.373706069,
+        "tørt": 0.071560133,
+        "tempereret": 0.554733799,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    },
+    {
+      "code": "ZWE",
+      "region": "AF",
+      "languages": [
+        "en",
+        "nd",
+        "sn"
+      ],
+      "climate_shares": {
+        "tropisk": 0.012451686,
+        "tørt": 0.672678577,
+        "tempereret": 0.314869737,
+        "koldt": 0.0,
+        "polart": 0.0
+      }
+    }
+  ]
+}
