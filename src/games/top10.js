@@ -14,7 +14,7 @@ export const top10Round = {
     details.append(status);
   },
   penalty: (player) => `${player.name} fik tre fejl og mistede ét liv.`,
-  mount(slot, { roomId, playerId, refresh, gameHeader, solo }) {
+  mount(slot, { roomId, playerId, refresh, gameHeader, solo, onAnimationChange }) {
     slot.innerHTML = `<div class="rare-layout"><div class="globe-stage rare-globe-stage"><div class="globe-surface" tabindex="0" role="region" aria-label="Interaktiv globus"></div><p class="globe-loading" role="status">Indlæser globussen …</p></div><div class="card rare-panel top10-panel"><button type="button" class="top10-sound" aria-label="Slå lyd fra" title="Slå lyd fra" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="12" width="4" height="7" rx="2"/><rect x="17" y="12" width="4" height="7" rx="2"/><path class="top10-sound-slash" d="M4 4l16 16"/></svg></button><div class="rare-heading"></div><p class="top10-turn" role="status"></p><form class="rare-form"><label for="top10-answer">Skriv dit svar</label><div class="rare-input-row"><input id="top10-answer" maxlength="140" autocomplete="off" list="top10-suggestions" required><datalist id="top10-suggestions"></datalist><button class="button button-primary">Indsend</button></div></form><p class="top10-feedback" role="status"></p><button type="button" class="button button-outline top10-reveal" hidden>Vis facit</button><ol class="top10-list"></ol></div></div>`;
     slot.querySelector('.rare-heading').append(gameHeader);
     const surface=slot.querySelector('.globe-surface'), loading=slot.querySelector('.globe-loading'), turn=slot.querySelector('.top10-turn'), form=slot.querySelector('form'), input=slot.querySelector('input'), button=form.querySelector('button'), feedback=slot.querySelector('.top10-feedback'), list=slot.querySelector('.top10-list'), reveal=slot.querySelector('.top10-reveal');
@@ -51,7 +51,7 @@ export const top10Round = {
     }
     const delay = ms => new Promise(resolve => setTimeout(resolve,ms));
     async function animateReveal(rank, token) {
-      animating=true; tick();
+      animating=true; onAnimationChange(true); tick();
       feedback.textContent='Undersøger svaret …';
       const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const end=rank < 0 ? 0 : rank;
@@ -74,9 +74,10 @@ export const top10Round = {
       if (token!==animationToken) return;
       animating=false;
       if (state) paint(state);
+      onAnimationChange(false);
       tick();
     }
-    function cancelAnimation() { animationToken++; animating=false; }
+    function cancelAnimation() { animationToken++; animating=false; onAnimationChange(false); }
 
     function draw() {
       if (!map || !state) return;
@@ -120,7 +121,7 @@ export const top10Round = {
           }
         }
         paint(next);
-      }, tick, hide(){cancelAnimation();state=undefined;map?.setVisible(false);}
+      }, tick, isAnimating: () => animating, hide(){cancelAnimation();state=undefined;map?.setVisible(false);}
 
     };
   }

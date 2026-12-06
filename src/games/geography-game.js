@@ -144,7 +144,10 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       if (!active) {
         const el = document.createElement('div');
         roundContent.append(el);
-        const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh, gameHeader, solo });
+        const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh, gameHeader, solo,
+          onAnimationChange: (animating) => {
+            if (state?.type === 'top10') nextRound.hidden = animating || state.phase !== 'results' || !isHost;
+          } });
         active = { el, view, type: next.type };
         views.set(next.type, active);
       }
@@ -174,6 +177,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     }
 
     active.view.render(next, { changed, changedRound, changedPhase });
+    if (next.type === 'top10' && active.view.isAnimating()) nextRound.hidden = true;
     if (!solo && next.type === 'top10' && previous?.type === 'top10' && !changedRound) {
       for (const player of next.players) {
         const oldPlayer = previous.players.find(item => item.id === player.id);
