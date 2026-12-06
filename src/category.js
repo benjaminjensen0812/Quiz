@@ -51,17 +51,17 @@ function showCategory() {
         </a>
       </div>
       <section class="card solo-setup" id="solo-setup" hidden>
-        <h2>Vælg spørgsmålstyper</h2>
+        <div class="party-formats-heading"><div><h2>Vælg spørgsmålstyper</h2><p>Vælg de spil, du vil have med. De blandes undervejs.</p></div><span id="solo-formats-count" aria-live="polite"></span></div>
         <form id="solo-setup-form">
           <fieldset class="solo-formats">
-            <legend>Vælg én eller flere typer</legend>
-            <label><input type="checkbox" name="format" value="globe" checked> Find landet</label>
-            <label><input type="checkbox" name="format" value="rare-answer" checked> Rare Answer</label>
-            <label><input type="checkbox" name="format" value="shortest-route" checked> Korteste rute</label>
-            <label><input type="checkbox" name="format" value="top10" checked> Geografi Top 10</label>
-            <label><input type="checkbox" name="format" value="geoconnections" checked> Geoforbindelser</label>
-            <label><input type="checkbox" name="format" value="flag-reveal" checked> Gæt flaget</label>
-            <label><input type="checkbox" name="format" value="country-reveal" checked> Landet afsløres</label>
+            <legend class="visually-hidden">Vælg én eller flere spørgsmålstyper</legend>
+            <label class="party-format"><input type="checkbox" name="format" value="globe" checked><span>Find landet</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="rare-answer" checked><span>Rare Answer</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="shortest-route" checked><span>Korteste rute</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="top10" checked><span>Geografi Top 10</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="geoconnections" checked><span>Geoforbindelser</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="flag-reveal" checked><span>Gæt flaget</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="country-reveal" checked><span>Landet afsløres</span></label>
           </fieldset>
           <button type="submit" class="button button-primary">Start singleplayer</button>
           <p id="solo-start-status" role="status"></p>
@@ -78,7 +78,14 @@ function showCategory() {
     setup.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     setup.querySelector('input').focus({ preventScroll: true });
   });
-  content.querySelector('#solo-setup-form').addEventListener('submit', startSolo);
+  const soloForm = content.querySelector('#solo-setup-form');
+  const updateSoloCount = () => {
+    const inputs = soloForm.querySelectorAll('input[name="format"]');
+    content.querySelector('#solo-formats-count').textContent = `${soloForm.querySelectorAll('input[name="format"]:checked').length} af ${inputs.length} valgt`;
+  };
+  soloForm.addEventListener('change', updateSoloCount);
+  soloForm.addEventListener('submit', startSolo);
+  updateSoloCount();
 }
 
 async function showPartyPage() {

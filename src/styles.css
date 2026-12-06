@@ -192,12 +192,10 @@ p[data-error="true"] { color: var(--error); }
 @media (max-width: 28rem) { .party-join button { width: 100%; } }
 
 .solo-setup { margin-top: 1.4rem; }
-.solo-setup h2 { margin-bottom: .8rem; }
-.solo-formats { display: grid; gap: .65rem; border: 0; padding: 0; margin: 0 0 1rem; }
-.solo-formats legend { color: var(--muted); margin-bottom: .6rem; }
-.solo-formats label { display: flex; align-items: center; gap: .55rem; }
-.solo-formats input { width: auto; accent-color: var(--accent); }
+.solo-formats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; border: 0; padding: 0; margin: 1rem 0; }
+#solo-formats-count { color: var(--muted); font-size: .85rem; white-space: nowrap; }
 #solo-start-status:empty { display: none; }
+@media (max-width: 42rem) { .solo-formats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* The room is one shared space for getting ready, inviting and seeing players. */
 .room-header h1 { font-size: clamp(2rem, 4vw, 2.75rem); letter-spacing: -.035em; }
@@ -231,6 +229,7 @@ p[data-error="true"] { color: var(--error); }
 #party-formats-options { border: 0; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .5rem; }
 .party-format { display: flex; align-items: center; gap: .6rem; padding: .75rem; min-width: 0; border: 1px solid var(--border); border-radius: .55rem; background: #1d2727; cursor: pointer; }
 .party-format:has(input:checked) { border-color: #5e8a79; background: #233a32; }
+.party-format:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
 .party-format:has(input:disabled) { cursor: default; }
 .party-format input { width: auto; margin: 0; accent-color: var(--accent); }
 .party-format span { font-size: .88rem; overflow-wrap: anywhere; }
