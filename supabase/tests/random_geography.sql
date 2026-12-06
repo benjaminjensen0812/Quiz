@@ -16,7 +16,7 @@ begin
   end if;
   update private.rare_questions set category='geografi' where category='test-hidden';
   n:=2;
-  foreach format in array array['globe','rare-answer','shortest-route','top10','geoconnections'] loop
+  foreach format in array array['globe','rare-answer','shortest-route','top10','geoconnections','flag-reveal'] loop
     update private.geography_games set selected_formats=array[format] where room_id=room;
     for i in 1..3 loop
       n:=n+1; perform private.open_geography_round(room,n);

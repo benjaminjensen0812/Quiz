@@ -4,9 +4,10 @@ import { rareRound } from './rare-answer.js';
 import { routeRound } from './shortest-route.js';
 import { top10Round } from './top10.js';
 import { connectionsRound } from './geoconnections.js';
+import { flagRevealRound } from './flag-reveal.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, solo = false }) {
   const isHost = playerId === hostId;
@@ -152,6 +153,8 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       clockValue.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
       clockProgress.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections'].includes(next.type));
       setText(question, format.prompt(next, guessing));
+      clockProgress.max = next.type === 'flag-reveal' ? 15 : 30;
+      clock.querySelector('.globe-clock-label').textContent = next.type === 'flag-reveal' && next.stage === 'countdown' ? 'Klar om' : 'Tid tilbage';
       nextRound.hidden = next.phase !== 'results' || !isHost;
       soloSkip.hidden = !solo || next.phase !== 'guessing';
       soloSkip.disabled = false;
@@ -366,6 +369,11 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
 }
 
 function resultText(state, format) {
+  if (state.type === 'flag-reveal') {
+    const roundWinner=state.players.find(player=>player.id===state.round_winner);
+    const winner=state.players.find(player=>player.id===state.winner_id);
+    return `${roundWinner?.name ?? 'En spiller'} gættede flaget.${winner ? ` ${winner.name} vinder spillet!` : ''}`;
+  }
   if (state.type === 'geoconnections') {
     const winner = state.players.find(player => player.id === state.winner_id);
     const max = Math.max(...state.players.map(player => player.score));

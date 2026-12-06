@@ -1,0 +1,11 @@
+.flag-game { max-width: 46rem; margin-inline: auto; }
+.flag-instruction { margin: 1rem 0; min-height: 1.5rem; color: var(--accent); font-weight: 650; }
+.flag-board { display: block; width: 100%; padding: 0; border: 1px solid #536a60; border-radius: .8rem; overflow: hidden; background: #e5e9e5; cursor: crosshair; }
+.flag-board:disabled { opacity: 1; cursor: default; }
+.flag-board svg { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; }
+.flag-cover { fill: #263638; }
+.flag-answer { margin-top: 1.2rem; }
+.flag-answer label { display: block; margin-bottom: .5rem; font-weight: 650; }
+.flag-answer > div { display: flex; gap: .5rem; }
+.flag-answer input { min-width: 0; flex: 1; }
+.flag-feedback { min-height: 1.5rem; color: var(--accent); margin-top: .75rem; }

@@ -1,0 +1,202 @@
+[
+  {
+    "code": "RUS",
+    "iso": "ru"
+  },
+  {
+    "code": "CAN",
+    "iso": "ca"
+  },
+  {
+    "code": "CHN",
+    "iso": "cn"
+  },
+  {
+    "code": "USA",
+    "iso": "us"
+  },
+  {
+    "code": "BRA",
+    "iso": "br"
+  },
+  {
+    "code": "AUS",
+    "iso": "au"
+  },
+  {
+    "code": "IND",
+    "iso": "in"
+  },
+  {
+    "code": "ARG",
+    "iso": "ar"
+  },
+  {
+    "code": "KAZ",
+    "iso": "kz"
+  },
+  {
+    "code": "DZA",
+    "iso": "dz"
+  },
+  {
+    "code": "COD",
+    "iso": "cd"
+  },
+  {
+    "code": "SAU",
+    "iso": "sa"
+  },
+  {
+    "code": "MEX",
+    "iso": "mx"
+  },
+  {
+    "code": "IDN",
+    "iso": "id"
+  },
+  {
+    "code": "SDN",
+    "iso": "sd"
+  },
+  {
+    "code": "LBY",
+    "iso": "ly"
+  },
+  {
+    "code": "IRN",
+    "iso": "ir"
+  },
+  {
+    "code": "MNG",
+    "iso": "mn"
+  },
+  {
+    "code": "PER",
+    "iso": "pe"
+  },
+  {
+    "code": "TCD",
+    "iso": "td"
+  },
+  {
+    "code": "NER",
+    "iso": "ne"
+  },
+  {
+    "code": "AGO",
+    "iso": "ao"
+  },
+  {
+    "code": "MLI",
+    "iso": "ml"
+  },
+  {
+    "code": "ZAF",
+    "iso": "za"
+  },
+  {
+    "code": "COL",
+    "iso": "co"
+  },
+  {
+    "code": "ETH",
+    "iso": "et"
+  },
+  {
+    "code": "BOL",
+    "iso": "bo"
+  },
+  {
+    "code": "MRT",
+    "iso": "mr"
+  },
+  {
+    "code": "EGY",
+    "iso": "eg"
+  },
+  {
+    "code": "TZA",
+    "iso": "tz"
+  },
+  {
+    "code": "NGA",
+    "iso": "ng"
+  },
+  {
+    "code": "VEN",
+    "iso": "ve"
+  },
+  {
+    "code": "PAK",
+    "iso": "pk"
+  },
+  {
+    "code": "NAM",
+    "iso": "na"
+  },
+  {
+    "code": "MOZ",
+    "iso": "mz"
+  },
+  {
+    "code": "TUR",
+    "iso": "tr"
+  },
+  {
+    "code": "CHL",
+    "iso": "cl"
+  },
+  {
+    "code": "ZMB",
+    "iso": "zm"
+  },
+  {
+    "code": "MMR",
+    "iso": "mm"
+  },
+  {
+    "code": "AFG",
+    "iso": "af"
+  },
+  {
+    "code": "SSD",
+    "iso": "ss"
+  },
+  {
+    "code": "SOM",
+    "iso": "so"
+  },
+  {
+    "code": "CAF",
+    "iso": "cf"
+  },
+  {
+    "code": "UKR",
+    "iso": "ua"
+  },
+  {
+    "code": "MDG",
+    "iso": "mg"
+  },
+  {
+    "code": "BWA",
+    "iso": "bw"
+  },
+  {
+    "code": "KEN",
+    "iso": "ke"
+  },
+  {
+    "code": "FRA",
+    "iso": "fr"
+  },
+  {
+    "code": "YEM",
+    "iso": "ye"
+  },
+  {
+    "code": "THA",
+    "iso": "th"
+  }
+]
