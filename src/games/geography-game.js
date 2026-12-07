@@ -19,7 +19,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     <section class="card globe-lobby" aria-labelledby="geography-lobby-title">
       <div>
         <h2 id="geography-lobby-title">Geografiquiz</h2>
-        <p>Geografispil · Alle starter med fem liv.</p>
+        <p>Geografispil · Værten vælger antal liv i lobbyen.</p>
         <p id="geography-lobby-status" role="status">Indlæser spillet …</p>
         <p id="geography-setup" role="status" hidden>Kør migrationen til Rare Answer for at spille med begge typer.</p>
       </div>
@@ -38,6 +38,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
           <span class="globe-clock-label">Tid tilbage</span>
           <span class="globe-clock-value"></span>
           <progress aria-label="Rundens nedtælling" max="30" value="30"></progress>
+          <button type="button" class="button button-outline" id="host-skip" hidden>Spring spørgsmål over</button>
           <button type="button" class="button button-outline" id="solo-skip" hidden>Spring spørgsmål over</button>
           <button type="button" class="button button-primary globe-next-round" hidden>Næste runde</button><span class="globe-wait-host" hidden>Venter på, at værten starter næste runde.</span>
         </div>
@@ -72,6 +73,8 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   const clockValue = slot.querySelector('.globe-clock-value');
   const nextRound = slot.querySelector('.globe-next-round');
   const soloSkip = slot.querySelector('#solo-skip');
+  const hostSkip = slot.querySelector('#host-skip');
+  let startingLives = 5;
   const waitHost = slot.querySelector('.globe-wait-host');
   const clockProgress = slot.querySelector('progress');
   const playerList = slot.querySelector('.globe-players');
@@ -185,12 +188,13 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       clock.querySelector('.globe-clock-label').textContent = next.type === 'country-context' ? 'Tid på turen' : next.type === 'flag-reveal' && next.stage === 'countdown' ? 'Klar om' : 'Tid tilbage';
       nextRound.hidden = next.phase !== 'results' || !isHost;
       soloSkip.hidden = !solo || next.phase !== 'guessing';
+      hostSkip.hidden = solo || !isHost || !['guessing','results'].includes(next.phase);
       soloSkip.disabled = false;
       waitHost.hidden = next.phase !== 'results' || isHost;
       nextRound.disabled = false;
       playerList.replaceChildren(...next.players.map((player, index) => {
         const pending = pendingHealing.find(item => item.playerId === player.id);
-        return playerRow(pending ? { ...player, lives: pending.lives } : player, index, guessing, playerId, format, next, solo);
+        return playerRow(pending ? { ...player, lives: pending.lives } : player, index, guessing, playerId, format, next, solo, startingLives);
       }));
       setText(result, guessing || solo ? '' : resultText(next, format));
     }
@@ -205,7 +209,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     if (!pendingHealing.length || state?.type !== 'top10') return;
     const healing = pendingHealing;
     pendingHealing = [];
-    playerList.replaceChildren(...state.players.map((player, index) => playerRow(player, index, state.phase === 'guessing', playerId, formats.top10, state, solo)));
+    playerList.replaceChildren(...state.players.map((player, index) => playerRow(player, index, state.phase === 'guessing', playerId, formats.top10, state, solo, startingLives)));
     for (const { playerId: healedPlayer, rank } of healing) {
       requestAnimationFrame(() => animateHealing(slot, healedPlayer, rank));
     }
@@ -319,6 +323,17 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     }
   });
 
+  hostSkip.addEventListener('click', async () => {
+    if (!isHost || solo || !state || hostSkip.disabled) return;
+    hostSkip.disabled=true;
+    try {
+      const skipped=await partyRpc('host_skip_geography_round',{p_room_id:roomId,p_round:state.round});
+      await refresh();
+      if (!skipped) setText(connection,'Spørgsmålet kunne ikke springes over. Prøv igen.');
+    } catch(error) { setText(connection,partyError(error)); }
+    finally { hostSkip.disabled=false; }
+  });
+
   nextRound.addEventListener('click', async () => {
     if (!isHost || state?.phase !== 'results' || nextRound.disabled) return;
     nextRound.disabled = true;
@@ -386,6 +401,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   return {
     refresh,
     get started() { return Boolean(state); },
+    setStartingLives(value) { startingLives = value; },
     setConfigurationPending(value) { configurationPending = value; updateLobby(); },
     setPlayerCount(count) {
       playerCount = count;
@@ -398,7 +414,7 @@ function setText(element, message) {
   if (element.textContent !== message) element.textContent = message;
 }
 
-function playerRow(player, index, guessing, viewerId, format, state, solo) {
+function playerRow(player, index, guessing, viewerId, format, state, solo, startingLives) {
   const row = document.createElement('li');
   row.className = 'globe-player';
   row.dataset.playerId = player.id;
@@ -424,8 +440,8 @@ function playerRow(player, index, guessing, viewerId, format, state, solo) {
 
   const lives = document.createElement('span');
   lives.className = 'globe-player-lives';
-  lives.setAttribute('aria-label', `${player.lives} af 5 liv${player.lost_life ? `, mistede ${player.lost_lives ?? 1} liv` : ''}`);
-  for (let position = 0; position < 5; position += 1) {
+  lives.setAttribute('aria-label', `${player.lives} af ${startingLives} liv${player.lost_life ? `, mistede ${player.lost_lives ?? 1} liv` : ''}`);
+  for (let position = 0; position < startingLives; position += 1) {
     const heart = document.createElement('span');
     heart.className = position < player.lives ? 'heart' : 'heart heart-lost';
     heart.setAttribute('aria-hidden', 'true');

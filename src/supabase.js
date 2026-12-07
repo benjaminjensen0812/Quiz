@@ -34,6 +34,7 @@ const messages = {
   globe_guess_changed: 'Din gemte pin er blevet flyttet. Tjek den, og prøv igen.',
   globe_country_required: 'Markér et land på globussen først.',
   globe_country_changed: 'Dit gemte land har ændret sig. Tjek det, og prøv igen.',
+  geography_invalid_lives: 'Vælg mellem 1 og 5 liv.',
   geography_host_required: 'Det er værten, der kan starte geografiquizzen.',
   geoconnections_invalid_selection: 'Vælg fire forskellige lande på brættet.',
   geoconnections_cannot_give_up: 'Du kan give op, når en anden spiller har givet op først.',
@@ -68,7 +69,7 @@ export async function partyRpc(name, args) {
 
 export async function readParty(id, category) {
   const { data, error } = await supabase.from('party_rooms')
-    .select('id, invite_code, host_id, active_player_id, turn_number, selected_formats, players:party_players!party_players_room_id_fkey(player_id, display_name, position)')
+    .select('id, invite_code, host_id, active_player_id, turn_number, selected_formats, starting_lives, players:party_players!party_players_room_id_fkey(player_id, display_name, position)')
     .eq('id', id)
     .eq('category', category)
     .maybeSingle();

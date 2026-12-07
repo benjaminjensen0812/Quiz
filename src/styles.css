@@ -255,3 +255,8 @@ p[data-error="true"] { color: var(--error); }
 @media (prefers-reduced-motion: reduce) { .party-format { transition: none; } .party-format:has(input:not(:disabled)):active { transform: none; } }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 @media (max-width: 42rem) { .party-formats { padding: 1.25rem; } #party-formats-options { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+.room-lives { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+.room-lives label { font-weight: 650; }
+.room-lives select { color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: .5rem; padding: .6rem .8rem; font: inherit; }
+.room-lives .room-status { flex-basis: 100%; margin: 0; }

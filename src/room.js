@@ -25,6 +25,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
         <div class="party-formats-heading"><div><h2 id="party-formats-title">Vælg spil</h2><p id="party-formats-help"></p></div><span id="party-formats-count"></span></div>
         <fieldset id="party-formats-options" aria-describedby="party-formats-help"><legend class="visually-hidden">Spiltyper i dette party</legend>${geographyFormats.map(([id,name])=>`<label class="party-format"><input type="checkbox" value="${id}"><span>${name}</span></label>`).join('')}</fieldset>
         <p id="party-formats-status" class="room-status" role="status"></p>
+        <div class="room-lives"><label for="starting-lives">Liv pr. spiller</label><select id="starting-lives" aria-describedby="starting-lives-status">${[1,2,3,4,5].map(n=>`<option value="${n}">${n} liv</option>`).join('')}</select><p id="starting-lives-status" class="room-status" role="status"></p></div>
       </section>
       <div class="room-details">
       <section class="room-invite" aria-labelledby="invite-title">
@@ -129,6 +130,15 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
   const formatsCount = content.querySelector('#party-formats-count');
   const isHost = playerId === room.host_id;
   let formatsPending = false;
+  const livesSelect=content.querySelector('#starting-lives'), livesStatus=content.querySelector('#starting-lives-status');
+  let livesPending=false;
+  livesSelect.addEventListener('change',async()=>{
+    if (!isHost || livesPending) return;
+    livesPending=true; livesSelect.disabled=true; game?.setConfigurationPending(true);
+    try { await partyRpc('set_geography_starting_lives',{p_room_id:roomId,p_lives:Number(livesSelect.value)}); livesStatus.textContent='Antal liv er gemt.'; await refresh(); }
+    catch(error) { livesStatus.textContent=partyError(error); livesSelect.value=String(room.starting_lives ?? 5); }
+    finally { livesPending=false; livesSelect.disabled=!isHost || Boolean(game?.started); game?.setConfigurationPending(false); }
+  });
   formatsHelp.textContent = isHost ? 'Vælg hvilke spil der kan komme i dette party' : 'Værten vælger spil til dette party';
   function renderFormats(nextRoom) {
     if (formatsPending) return;
@@ -187,6 +197,9 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
 
   function render(nextRoom) {
     renderFormats(nextRoom);
+    if (!livesPending) livesSelect.value=String(nextRoom.starting_lives ?? 5);
+    livesSelect.disabled=!isHost || Boolean(game?.started) || livesPending;
+    game?.setStartingLives(nextRoom.starting_lives ?? 5);
     const players = nextRoom.players.toSorted((a, b) => a.position - b.position);
     game?.setPlayerCount(players.length);
     const changed = room !== nextRoom && (
