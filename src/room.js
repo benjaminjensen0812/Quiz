@@ -295,8 +295,14 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
     game.refresh();
   }
 
-  // Refetch on reconnect and during any gaps in Realtime delivery.
-  window.setInterval(poll, 3000);
+  // Under en kamp begrænses forsinkelsen, hvis en Realtime-opdatering mangler.
+  let lastLobbyPoll = 0;
+  window.setInterval(() => {
+    if (game?.started || performance.now() - lastLobbyPoll >= 3000) {
+      poll();
+      if (!game?.started) lastLobbyPoll = performance.now();
+    }
+  }, 1000);
   document.addEventListener('visibilitychange', poll);
   window.addEventListener('online', poll);
 }
