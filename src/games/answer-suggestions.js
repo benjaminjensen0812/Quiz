@@ -31,7 +31,8 @@ export function setupAnswerSuggestions(input, names) {
   }
   input.addEventListener('input', () => {
     const value = input.value.trim().toLocaleLowerCase('da');
-    matches = input.hasAttribute('list') && value ? names.filter(name => name.toLocaleLowerCase('da').startsWith(value)).slice(0, 8) : [];
+    const enoughLetters = (value.match(/\p{L}/gu) ?? []).length >= 3;
+    matches = input.hasAttribute('list') && enoughLetters ? names.filter(name => name.toLocaleLowerCase('da').includes(value)).slice(0, 8) : [];
     selected = 0;
     list.replaceChildren(...matches.map((name, index) => {
       const option = document.createElement('button');

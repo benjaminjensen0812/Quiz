@@ -122,7 +122,8 @@ function mountRareRound(slot, { roomId, canAnswer, viewer, refresh, gameHeader }
   function showSuggestions() {
     const value = input.value.trim().toLocaleLowerCase('da');
     const isStartingLetterQuestion = /(?:begynder|starter)\s+(?:med|på)\s+(?:bogstav(?:et)?\s+)?["'“]?[\p{L}](?=["'”.!?,\s]|$)/iu.test(state?.prompt ?? '');
-    options = value && !isStartingLetterQuestion ? names.filter((name) => name.toLocaleLowerCase('da').startsWith(value)).slice(0, 8) : [];
+    const enoughLetters = (value.match(/\p{L}/gu) ?? []).length >= 3;
+    options = enoughLetters && !isStartingLetterQuestion ? names.filter((name) => name.toLocaleLowerCase('da').includes(value)).slice(0, 8) : [];
     selectedIndex = 0;
     suggestions.replaceChildren(...options.map((name, index) => {
       const option = document.createElement('button');
