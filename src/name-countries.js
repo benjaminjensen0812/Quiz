@@ -9,7 +9,7 @@ const displayNames = new Intl.DisplayNames(['da'], { type: 'region' });
 const isCapitals = document.body.dataset.game === 'capitals';
 const capitalByCountry = new Map(capitals.map(capital => [capital.code, capital]));
 const entries = countries.map(country => {
-  const countryName = displayNames.of(country.iso) || country.aliases[0];
+  const countryName = ['COG', 'COD'].includes(country.code) ? country.aliases[0] : displayNames.of(country.iso) || country.aliases[0];
   const capital = capitalByCountry.get(country.code);
   return isCapitals ? { ...country, countryName, name: capital.name, aliases: capital.aliases } : { ...country, name: countryName };
 });

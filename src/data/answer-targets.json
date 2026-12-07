@@ -993,5 +993,15 @@
     "code": "TTO",
     "lat": 10.4283,
     "lng": -61.3305
+  },
+  "Republikken Congo": {
+    "code": "COG",
+    "lat": 0.1423,
+    "lng": 15.9005
+  },
+  "Den Demokratiske Republik Congo": {
+    "code": "COD",
+    "lat": -1.8582,
+    "lng": 23.4588
   }
 }
