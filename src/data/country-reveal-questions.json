@@ -207,7 +207,7 @@
       "iso": "af",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 6 andre lande",
         "Har landegrænse til Kina",
         "Hovedstaden begynder med K"
       ]
@@ -217,7 +217,7 @@
       "iso": "al",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Grækenland",
         "Hovedstaden begynder med T"
       ]
@@ -227,7 +227,7 @@
       "iso": "ao",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Congo-Kinshasa",
         "Hovedstaden begynder med L"
       ]
@@ -237,7 +237,7 @@
       "iso": "am",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Aserbajdsjan",
         "Hovedstaden begynder med Y"
       ]
@@ -247,7 +247,7 @@
       "iso": "at",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 8 andre lande",
         "Har landegrænse til Schweiz",
         "Hovedstaden begynder med W"
       ]
@@ -257,7 +257,7 @@
       "iso": "az",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Armenien",
         "Hovedstaden begynder med B"
       ]
@@ -267,7 +267,7 @@
       "iso": "bd",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Indien",
         "Hovedstaden begynder med D"
       ]
@@ -277,7 +277,7 @@
       "iso": "by",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Litauen",
         "Hovedstaden begynder med M"
       ]
@@ -287,7 +287,7 @@
       "iso": "be",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Tyskland",
         "Hovedstaden begynder med B"
       ]
@@ -297,7 +297,7 @@
       "iso": "bz",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Guatemala",
         "Hovedstaden begynder med B"
       ]
@@ -307,7 +307,7 @@
       "iso": "bj",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Burkina Faso",
         "Hovedstaden begynder med P"
       ]
@@ -317,7 +317,7 @@
       "iso": "bt",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Kina",
         "Hovedstaden begynder med T"
       ]
@@ -327,7 +327,7 @@
       "iso": "bo",
       "clues": [
         "Ligger i Sydamerika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Argentina",
         "Hovedstaden begynder med S"
       ]
@@ -337,7 +337,7 @@
       "iso": "ba",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Kroatien",
         "Hovedstaden begynder med S"
       ]
@@ -347,7 +347,7 @@
       "iso": "bw",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Namibia",
         "Hovedstaden begynder med G"
       ]
@@ -357,7 +357,7 @@
       "iso": "bn",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Malaysia",
         "Hovedstaden begynder med B"
       ]
@@ -367,7 +367,7 @@
       "iso": "bg",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Grækenland",
         "Hovedstaden begynder med S"
       ]
@@ -377,7 +377,7 @@
       "iso": "bf",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 6 andre lande",
         "Har landegrænse til Benin",
         "Hovedstaden begynder med O"
       ]
@@ -387,7 +387,7 @@
       "iso": "bi",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Congo-Kinshasa",
         "Hovedstaden begynder med G"
       ]
@@ -397,7 +397,7 @@
       "iso": "kh",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Laos",
         "Hovedstaden begynder med P"
       ]
@@ -407,7 +407,7 @@
       "iso": "cm",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 6 andre lande",
         "Har landegrænse til Den Centralafrikanske Republik",
         "Hovedstaden begynder med Y"
       ]
@@ -417,7 +417,7 @@
       "iso": "cf",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Cameroun",
         "Hovedstaden begynder med B"
       ]
@@ -427,7 +427,7 @@
       "iso": "cl",
       "clues": [
         "Ligger i Sydamerika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Argentina",
         "Hovedstaden begynder med S"
       ]
@@ -437,7 +437,7 @@
       "iso": "co",
       "clues": [
         "Ligger i Sydamerika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Brasilien",
         "Hovedstaden begynder med B"
       ]
@@ -447,7 +447,7 @@
       "iso": "cg",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Angola",
         "Hovedstaden begynder med B"
       ]
@@ -457,7 +457,7 @@
       "iso": "cr",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Nicaragua",
         "Hovedstaden begynder med S"
       ]
@@ -467,7 +467,7 @@
       "iso": "hr",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Bosnien-Hercegovina",
         "Hovedstaden begynder med Z"
       ]
@@ -477,7 +477,7 @@
       "iso": "cz",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Østrig",
         "Hovedstaden begynder med P"
       ]
@@ -487,7 +487,7 @@
       "iso": "kp",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Kina",
         "Hovedstaden begynder med P"
       ]
@@ -497,7 +497,7 @@
       "iso": "dk",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Canada",
         "Hovedstaden begynder med K"
       ]
@@ -507,7 +507,7 @@
       "iso": "dj",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Eritrea",
         "Hovedstaden begynder med D"
       ]
@@ -517,7 +517,7 @@
       "iso": "do",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Haiti",
         "Hovedstaden begynder med S"
       ]
@@ -527,7 +527,7 @@
       "iso": "ec",
       "clues": [
         "Ligger i Sydamerika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Colombia",
         "Hovedstaden begynder med Q"
       ]
@@ -537,7 +537,7 @@
       "iso": "eg",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Israel",
         "Hovedstaden begynder med C"
       ]
@@ -547,7 +547,7 @@
       "iso": "sv",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Guatemala",
         "Hovedstaden begynder med S"
       ]
@@ -557,7 +557,7 @@
       "iso": "gq",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Cameroun",
         "Hovedstaden begynder med C"
       ]
@@ -567,7 +567,7 @@
       "iso": "er",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Djibouti",
         "Hovedstaden begynder med A"
       ]
@@ -577,7 +577,7 @@
       "iso": "ee",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Letland",
         "Hovedstaden begynder med T"
       ]
@@ -587,7 +587,7 @@
       "iso": "sz",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Mozambique",
         "Hovedstaden begynder med M"
       ]
@@ -597,7 +597,7 @@
       "iso": "et",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Djibouti",
         "Hovedstaden begynder med A"
       ]
@@ -607,7 +607,7 @@
       "iso": "fi",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Norge",
         "Hovedstaden begynder med H"
       ]
@@ -617,7 +617,7 @@
       "iso": "fr",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 11 andre lande",
         "Har landegrænse til Belgien",
         "Hovedstaden begynder med P"
       ]
@@ -627,7 +627,7 @@
       "iso": "ga",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Cameroun",
         "Hovedstaden begynder med L"
       ]
@@ -637,7 +637,7 @@
       "iso": "gm",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Senegal",
         "Hovedstaden begynder med B"
       ]
@@ -647,7 +647,7 @@
       "iso": "ge",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Armenien",
         "Hovedstaden begynder med T"
       ]
@@ -657,7 +657,7 @@
       "iso": "de",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 9 andre lande",
         "Har landegrænse til Østrig",
         "Hovedstaden begynder med B"
       ]
@@ -667,7 +667,7 @@
       "iso": "gh",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Burkina Faso",
         "Hovedstaden begynder med A"
       ]
@@ -677,7 +677,7 @@
       "iso": "gr",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Albanien",
         "Hovedstaden begynder med A"
       ]
@@ -687,7 +687,7 @@
       "iso": "gt",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Belize",
         "Hovedstaden begynder med G"
       ]
@@ -697,7 +697,7 @@
       "iso": "gn",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 6 andre lande",
         "Har landegrænse til Elfenbenskysten",
         "Hovedstaden begynder med C"
       ]
@@ -707,7 +707,7 @@
       "iso": "gw",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Guinea",
         "Hovedstaden begynder med B"
       ]
@@ -717,7 +717,7 @@
       "iso": "gy",
       "clues": [
         "Ligger i Sydamerika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Brasilien",
         "Hovedstaden begynder med G"
       ]
@@ -727,7 +727,7 @@
       "iso": "ht",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Den Dominikanske Republik",
         "Hovedstaden begynder med P"
       ]
@@ -737,7 +737,7 @@
       "iso": "hn",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Guatemala",
         "Hovedstaden begynder med T"
       ]
@@ -747,7 +747,7 @@
       "iso": "hu",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 7 andre lande",
         "Har landegrænse til Østrig",
         "Hovedstaden begynder med B"
       ]
@@ -757,7 +757,7 @@
       "iso": "iq",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 6 andre lande",
         "Har landegrænse til Iran",
         "Hovedstaden begynder med B"
       ]
@@ -767,7 +767,7 @@
       "iso": "ie",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Storbritannien",
         "Hovedstaden begynder med D"
       ]
@@ -777,7 +777,7 @@
       "iso": "il",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Egypten",
         "Hovedstaden begynder med J"
       ]
@@ -787,7 +787,7 @@
       "iso": "it",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 6 andre lande",
         "Har landegrænse til Østrig",
         "Hovedstaden begynder med R"
       ]
@@ -797,7 +797,7 @@
       "iso": "ci",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Burkina Faso",
         "Hovedstaden begynder med Y"
       ]
@@ -807,7 +807,7 @@
       "iso": "jo",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Irak",
         "Hovedstaden begynder med A"
       ]
@@ -817,7 +817,7 @@
       "iso": "ke",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Etiopien",
         "Hovedstaden begynder med N"
       ]
@@ -827,7 +827,7 @@
       "iso": "kw",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Irak",
         "Hovedstaden begynder med K"
       ]
@@ -837,7 +837,7 @@
       "iso": "kg",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Kina",
         "Hovedstaden begynder med B"
       ]
@@ -847,7 +847,7 @@
       "iso": "la",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Kina",
         "Hovedstaden begynder med V"
       ]
@@ -857,7 +857,7 @@
       "iso": "lv",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Belarus",
         "Hovedstaden begynder med R"
       ]
@@ -867,7 +867,7 @@
       "iso": "lb",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Israel",
         "Hovedstaden begynder med B"
       ]
@@ -877,7 +877,7 @@
       "iso": "ls",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Sydafrika",
         "Hovedstaden begynder med M"
       ]
@@ -887,7 +887,7 @@
       "iso": "lr",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Elfenbenskysten",
         "Hovedstaden begynder med M"
       ]
@@ -897,7 +897,7 @@
       "iso": "lt",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Belarus",
         "Hovedstaden begynder med V"
       ]
@@ -907,7 +907,7 @@
       "iso": "lu",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Belgien",
         "Hovedstaden begynder med L"
       ]
@@ -917,7 +917,7 @@
       "iso": "mw",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Mozambique",
         "Hovedstaden begynder med L"
       ]
@@ -927,7 +927,7 @@
       "iso": "my",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Brunei",
         "Hovedstaden begynder med K"
       ]
@@ -937,7 +937,7 @@
       "iso": "ml",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 7 andre lande",
         "Har landegrænse til Burkina Faso",
         "Hovedstaden begynder med B"
       ]
@@ -947,7 +947,7 @@
       "iso": "mr",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Algeriet",
         "Hovedstaden begynder med N"
       ]
@@ -957,7 +957,7 @@
       "iso": "me",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Albanien",
         "Hovedstaden begynder med P"
       ]
@@ -967,7 +967,7 @@
       "iso": "ma",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Algeriet",
         "Hovedstaden begynder med R"
       ]
@@ -977,7 +977,7 @@
       "iso": "mz",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 6 andre lande",
         "Har landegrænse til Malawi",
         "Hovedstaden begynder med M"
       ]
@@ -987,7 +987,7 @@
       "iso": "mm",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Bangladesh",
         "Hovedstaden begynder med N"
       ]
@@ -997,7 +997,7 @@
       "iso": "na",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Angola",
         "Hovedstaden begynder med W"
       ]
@@ -1007,7 +1007,7 @@
       "iso": "np",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Kina",
         "Hovedstaden begynder med K"
       ]
@@ -1017,7 +1017,7 @@
       "iso": "nl",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Belgien",
         "Hovedstaden begynder med A"
       ]
@@ -1027,7 +1027,7 @@
       "iso": "ni",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Costa Rica",
         "Hovedstaden begynder med M"
       ]
@@ -1037,7 +1037,7 @@
       "iso": "ne",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 7 andre lande",
         "Har landegrænse til Benin",
         "Hovedstaden begynder med N"
       ]
@@ -1047,7 +1047,7 @@
       "iso": "ng",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Benin",
         "Hovedstaden begynder med A"
       ]
@@ -1057,7 +1057,7 @@
       "iso": "mk",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Albanien",
         "Hovedstaden begynder med S"
       ]
@@ -1067,7 +1067,7 @@
       "iso": "no",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Finland",
         "Hovedstaden begynder med O"
       ]
@@ -1077,7 +1077,7 @@
       "iso": "om",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til De Forenede Arabiske Emirater",
         "Hovedstaden begynder med M"
       ]
@@ -1087,7 +1087,7 @@
       "iso": "pk",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Afghanistan",
         "Hovedstaden begynder med I"
       ]
@@ -1097,7 +1097,7 @@
       "iso": "pa",
       "clues": [
         "Ligger i Nordamerika",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Colombia",
         "Hovedstaden begynder med P"
       ]
@@ -1107,7 +1107,7 @@
       "iso": "pg",
       "clues": [
         "Ligger i Oceanien",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Indonesien",
         "Hovedstaden begynder med P"
       ]
@@ -1117,7 +1117,7 @@
       "iso": "py",
       "clues": [
         "Ligger i Sydamerika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 3 andre lande",
         "Har landegrænse til Argentina",
         "Hovedstaden begynder med A"
       ]
@@ -1127,7 +1127,7 @@
       "iso": "pl",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 7 andre lande",
         "Har landegrænse til Belarus",
         "Hovedstaden begynder med W"
       ]
@@ -1137,7 +1137,7 @@
       "iso": "pt",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Spanien",
         "Hovedstaden begynder med L"
       ]
@@ -1147,7 +1147,7 @@
       "iso": "qa",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Saudi-Arabien",
         "Hovedstaden begynder med D"
       ]
@@ -1157,7 +1157,7 @@
       "iso": "kr",
       "clues": [
         "Ligger i Asien",
-        "Har landegrænse til mindst ét andet land",
+        "Har landegrænse til 1 andet land",
         "Har landegrænse til Nordkorea",
         "Hovedstaden begynder med S"
       ]
@@ -1167,7 +1167,7 @@
       "iso": "md",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst to andre lande",
+        "Har landegrænse til 2 andre lande",
         "Har landegrænse til Rumænien",
         "Hovedstaden begynder med C"
       ]
@@ -1177,7 +1177,7 @@
       "iso": "ro",
       "clues": [
         "Ligger i Europa",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Bulgarien",
         "Hovedstaden begynder med B"
       ]
@@ -1187,7 +1187,7 @@
       "iso": "rw",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 4 andre lande",
         "Har landegrænse til Burundi",
         "Hovedstaden begynder med K"
       ]
@@ -1197,7 +1197,7 @@
       "iso": "sn",
       "clues": [
         "Ligger i Afrika",
-        "Har landegrænse til mindst tre andre lande",
+        "Har landegrænse til 5 andre lande",
         "Har landegrænse til Guinea",
         "Hovedstaden begynder med D"
       ]
