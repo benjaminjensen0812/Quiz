@@ -42,7 +42,7 @@ begin
  update public.party_games set phase='guessing',winner_id=null,deadline=clock_timestamp()+interval '30 seconds' where room_id=room;
  update private.globe_players set lives=case when player_id=third then 0 else 5 end,lost_life=false where room_id=room;
  perform private.finish_top10_points(room,1);
- if not (select lost_life from private.globe_players where room_id=room and player_id=host) then raise exception 'Correct-count tiebreak failed';end if;
+ if not (select lost_life from private.globe_players where room_id=room and player_id=guest) then raise exception 'Highest-answer tiebreak failed';end if;
  -- 12 points and two answers each: worse best rank loses.
  update public.party_games set phase='guessing',winner_id=null,deadline=clock_timestamp()+interval '30 seconds' where room_id=room;
  update private.globe_players set lives=case when player_id=third then 0 else 5 end,lost_life=false where room_id=room;

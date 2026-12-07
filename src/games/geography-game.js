@@ -492,12 +492,12 @@ function resultText(state, format) {
     const round = roundWinner ? `${roundWinner.name} gættede først.${losers.length ? ` ${losers.map(player => player.name).join(' og ')} mistede ét liv.` : ''}` : 'Ingen gættede landet. Ingen mistede liv.';
     return winner ? `${winner.name} vinder spillet! ${round}` : round;
   }
-  if (state.type === 'top10' && state.slots.every(entry => entry?.player_id)) {
+  if (state.type === 'top10') {
     const losers = state.players.filter(player => player.lost_life);
     const winner = state.players.find(player => player.id === state.winner_id);
-    const ranked = state.players.filter(player => player.lives > 0 || player.lost_life).sort((a, b) => b.points - a.points || b.correct_count - a.correct_count || (a.best_rank ?? 11) - (b.best_rank ?? 11));
+    const ranked = state.players.filter(player => player.lives > 0 || player.lost_life).sort((a, b) => b.points - a.points || (a.best_rank ?? 11) - (b.best_rank ?? 11));
     const first = ranked[0], second = ranked[1];
-    const tied = second && first.points === second.points && first.correct_count === second.correct_count && first.best_rank === second.best_rank;
+    const tied = second && first.points === second.points && first.best_rank === second.best_rank;
     const round = first && !tied ? `${first.name} vandt runden.` : 'Runden er uafgjort.';
     const message = `${round} ${losers.length ? `${losers.map(player => player.name).join(' og ')} mistede ét liv.` : 'Ingen mistede liv.'}`;
     return winner ? `${winner.name} vinder spillet! ${message}` : message;
