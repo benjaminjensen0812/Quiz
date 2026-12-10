@@ -10,3 +10,5 @@
 .scrambled-result span { display: block; color: var(--muted); }
 .scrambled-result strong { display: block; margin: .25rem 0; font-size: clamp(1.8rem, 4vw, 2.5rem); }
 .scrambled-result p { color: var(--muted); }
+.scrambled-letters span { transition: background-color 180ms ease, border-color 180ms ease; }
+@media (prefers-reduced-motion: reduce) { .scrambled-letters span { transition: none; } }

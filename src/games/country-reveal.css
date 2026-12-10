@@ -9,3 +9,5 @@
 .country-reveal-result { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; font-size: 1.25rem; }
 .country-reveal-result img { width: 6rem; height: auto; border: 1px solid var(--border); }
 @media (max-width:48rem) { .country-reveal-layout .country-outline-stage { grid-row: 1; min-height: 16rem; } .country-reveal-layout .rare-panel { grid-row: 2; } }
+.country-reveal-clues li { padding: .7rem .8rem; overflow-wrap: anywhere; }
+.country-reveal-clues li::marker { color: var(--accent); font-variant-numeric: tabular-nums; }

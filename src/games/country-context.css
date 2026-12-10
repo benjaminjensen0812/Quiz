@@ -21,3 +21,5 @@
 .context-guess > div { display: grid; gap: .15rem; min-width: 0; }
 .context-guess span, .context-reason { color: var(--muted); font-size: .84rem; line-height: 1.45; }
 .context-reason { margin-top: .3rem; }
+.context-history-heading { flex-wrap: wrap; }
+.context-guess { overflow-wrap: anywhere; }

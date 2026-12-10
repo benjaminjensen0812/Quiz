@@ -22,3 +22,5 @@
 .dart-progress.is-over .dart-progress-fill { background: #e69086; }
 .dart-progress.is-over .dart-progress-heading strong { color: var(--error); }
 @media (prefers-reduced-motion: reduce) { .dart-progress-fill { transition: none; } }
+.dart-picks li { overflow-wrap: anywhere; }
+.dart-progress-fill { transition-timing-function: cubic-bezier(.16, 1, .3, 1); }

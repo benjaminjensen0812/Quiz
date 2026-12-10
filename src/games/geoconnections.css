@@ -17,3 +17,6 @@
 .connections-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 .connections-hint { margin-top: .6rem; }
 @media (max-width: 32rem) { .connections-grid { gap: .3rem; } .connections-card { min-height: 4.5rem; padding: .3rem; font-size: .8rem; } }
+.connections-card { transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease; }
+.connections-card:not(:disabled):active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) { .connections-card { transition: none; } .connections-card:not(:disabled):active { transform: none; } }

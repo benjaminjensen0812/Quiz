@@ -46,3 +46,7 @@
 .country-groups .is-hidden { color: #667776; }
 @media (max-width: 48rem) { .countries-layout { grid-template-columns: 1fr; } .countries-map-card { grid-row: 2; } #world-map { min-height: 14rem; } .countries-heading { align-items: start; flex-direction: column; } }
 @media (prefers-reduced-motion: reduce) { #world-map g,.country-shape,.map-message { transition: none; } }
+#region-options label { transition: background-color 180ms ease, border-color 180ms ease; }
+#region-options label:has(input:checked) { background: #20352e; border-color: #659783; }
+#region-options label:focus-within { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { #region-options label { transition: none; } }

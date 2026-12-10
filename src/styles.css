@@ -260,3 +260,22 @@ p[data-error="true"] { color: var(--error); }
 .room-lives label { font-weight: 650; }
 .room-lives select { color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: .5rem; padding: .6rem .8rem; font: inherit; }
 .room-lives .room-status { flex-basis: 100%; margin: 0; }
+
+/* Shared interaction polish across the quiz and lobby. */
+::selection { background: #9ed1bd; color: #132821; }
+input, textarea, select { caret-color: var(--accent-hover); }
+.button, .card-active, .party-format, input, select {
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+.button:focus-visible, input:focus-visible, select:focus-visible, .card-active:focus-visible {
+  outline: 2px solid var(--accent-hover);
+  outline-offset: 3px;
+}
+.button:not(:disabled):active { transform: translateY(1px); }
+input::placeholder { color: #9aa8a9; opacity: 1; }
+progress { accent-color: var(--accent); }
+.hero h1, .category-heading h1 { letter-spacing: -.04em; text-wrap: balance; }
+@media (prefers-reduced-motion: reduce) {
+  .button, .card-active, .party-format, input, select { transition: none; }
+  .button:not(:disabled):active { transform: none; }
+}
