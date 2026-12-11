@@ -9,9 +9,10 @@ import { countryRevealRound } from './country-reveal.js';
 import { geographyDartRound } from './geography-dart.js';
 import { scrambledRound } from './scrambled.js';
 import { countryContextRound } from './country-context.js';
+import { geographyGridRound } from './geography-grid.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound, 'geography-dart': geographyDartRound, scrambled: scrambledRound, 'country-context': countryContextRound };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound, 'geography-dart': geographyDartRound, scrambled: scrambledRound, 'country-context': countryContextRound, 'geography-grid': geographyGridRound };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, onReset = () => {}, solo = false }) {
   const isHost = playerId === hostId;
@@ -478,6 +479,14 @@ function animateHealing(slot, playerId, rank) {
 }
 
 function resultText(state, format) {
+  if (state.type === 'geography-grid') {
+    const winner = state.players.find(player => player.id === state.round_winner);
+    if (!winner) return 'Runden er uafgjort. Ingen mistede liv.';
+    const losers = state.players.filter(player => player.lost_life).map(player => player.name);
+    const result = state.winner_id ? `${winner.name} vinder spillet!` : `${winner.name} vandt runden.`;
+    return `${result} ${losers.join(' og ')} mistede ét liv.`;
+  }
+
   if (state.type === 'country-context') {
     const roundWinner = state.players.find(player => player.id === state.round_winner);
     const winner = state.players.find(player => player.id === state.winner_id);

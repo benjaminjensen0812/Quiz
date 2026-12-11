@@ -11,6 +11,7 @@ const geographyFormats = [
   ['geography-dart', 'Geografidart'],
   ['scrambled', 'Scrambled'],
   ['country-context', 'Land i kontekst'],
+  ['geography-grid', 'Geografi Kryds og Bolle'],
 ];
 
 export async function showRoom({ content, category, roomId, setupMessage }) {
