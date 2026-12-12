@@ -160,4 +160,12 @@ Korteste rute vælger start- og målland fra samme verdensdel i både singleplay
 
 Kør [migrationen til Geografi Kryds og Bolle](supabase/migrations/20261207009000_geography_grid.sql) efter de tidligere migrationer, og vælg spiltypen i party-lobbyen. Det er muligt at fravælge alle andre typer for kun at spille Kryds og Bolle. To aktive spillere får et 3×3-bræt, og tre aktive spillere får et 4×4-bræt.
 
-Svarlisten ligger i `private.geography_grid_categories`. Den bruger verdensdelene fra Land i kontekst, Verdensbankens befolkningstal for 2023 fra Geografidart, de danske hovedstadsnavne fra Name all capitals samt projektets grænsegraf og en flagkategori fra Rare Answer. Tilføj kategorier med en ny migration. Hver kategori har en akse, et navn og en liste med landekoder. Serveren kontrollerer altid, at hver kombination på brættet har et gyldigt svar.
+Kør derefter [migrationen med kategoripuljen](supabase/migrations/20261207010000_geography_grid_categories.sql) i Supabase. Kategorier kan stå på begge akser. Serveren trækker uden gentagelser på samme bræt og kontrollerer, at alle felter kan besvares.
+
+Facit ligger i `private.geography_grid_categories` som lister med ISO alpha-3-koder fra projektets landeliste. Migrationen angiver kilde, skæringsdato og afgrænsning for hver kategori. Landenavne og hovedstæder følger projektets danske navne, og landegrænser omfatter også oversøiske grænser mellem spilbare lande. Flagets farver grupperes efter nuance, så guld eksempelvis tæller som gul. Nøgletal for befolkning og produktion er hovedsageligt fra 2023.
+
+- Befolkning, areal, flag og grænser bygger på [Verdensbanken](https://data.worldbank.org/), [FN's befolkningsfremskrivninger](https://population.un.org/wpp/), [CIA World Factbook (arkiv)](https://www.thefactbook.org/), [Natural Earth](https://www.naturalearthdata.com/) og [REST Countries' landeliste](https://github.com/mledoze/countries).
+- Landbrug og energi bygger på [FAOSTAT](https://www.fao.org/faostat/en/#data/QCL), [Ember](https://ember-energy.org/data/yearly-electricity-data/) og [Energy Institute](https://www.energyinst.org/statistical-review).
+- Kultur og sport bygger bl.a. på [UNESCO](https://whc.unesco.org/en/list/), [FIFA](https://www.fifa.com/en/tournaments/mens/worldcup), [IOC](https://www.olympics.com/en/olympic-games/olympic-results) og [Eurovision](https://eurovision.tv/events).
+
+Tilføj en kategori med en ny migration, der gemmer `id`, `label`, `countries` og `description`. Giv den en kort dansk titel og angiv datakilden i beskrivelsen. Kør [testen af kategoripuljen](supabase/tests/geography_grid_categories.sql), som prøver hver kategori på både 3×3- og 4×4-brætter.
