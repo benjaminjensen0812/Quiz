@@ -27,24 +27,40 @@ export const geographyGridRound = {
   mount(slot, { roomId, playerId, refresh, gameHeader, canAnswer }) {
     slot.innerHTML = `
       <section class="geography-grid">
-        <div class="rare-heading"></div>
-        <p class="grid-turn" role="status"></p>
-        <table class="grid-board" aria-label="Kryds og bolle-bræt"></table>
-        <form class="rare-form grid-form">
-          <label for="grid-answer"></label>
-          <div class="rare-input-row">
-            <input id="grid-answer" list="grid-countries" maxlength="64" autocomplete="off" placeholder="Skriv et land" required>
-            <datalist id="grid-countries"></datalist>
-            <button type="submit" class="button button-primary">Indsend</button>
+        <div class="grid-atlas">
+          <div class="rare-heading"></div>
+          <div class="grid-status" role="status">
+            <span class="grid-player-mark" aria-hidden="true"></span>
+            <div>
+              <p class="grid-turn"></p>
+              <p class="grid-outcome" hidden></p>
+            </div>
           </div>
-        </form>
-        <div class="grid-actions">
-          <p class="grid-feedback" role="status"></p>
-          <button type="button" class="button button-outline grid-give-up">Giv op</button>
+          <div class="grid-playfield">
+            <div class="grid-route" aria-hidden="true" hidden></div>
+            <table class="grid-board" aria-label="Kryds og bolle-bræt"></table>
+          </div>
+          <div class="grid-controls">
+            <form class="rare-form grid-form">
+              <label for="grid-answer"></label>
+              <div class="rare-input-row">
+                <input id="grid-answer" list="grid-countries" maxlength="64" autocomplete="off" placeholder="Skriv et land" required>
+                <datalist id="grid-countries"></datalist>
+                <button type="submit" class="button button-primary">Indsend</button>
+              </div>
+            </form>
+            <div class="grid-actions">
+              <p class="grid-feedback" role="status"></p>
+              <button type="button" class="button button-outline grid-give-up">Giv op</button>
+            </div>
+          </div>
         </div>
       </section>
     `;
     slot.querySelector('.rare-heading').append(gameHeader);
+    const grid = slot.querySelector('.geography-grid');
+    const playfield = slot.querySelector('.grid-playfield');
+    const route = slot.querySelector('.grid-route');
     const table = slot.querySelector('table');
     const form = slot.querySelector('form');
     const label = form.querySelector('label');
@@ -52,6 +68,10 @@ export const geographyGridRound = {
     const submit = form.querySelector('button');
     const giveUp = slot.querySelector('.grid-give-up');
     const turn = slot.querySelector('.grid-turn');
+    const status = slot.querySelector('.grid-status');
+    const playerMark = slot.querySelector('.grid-player-mark');
+    const outcome = slot.querySelector('.grid-outcome');
+    const controls = slot.querySelector('.grid-controls');
     const feedback = slot.querySelector('.grid-feedback');
     setupAnswerSuggestions(input, answerNames.countries);
     let state, selected, pending = false;
@@ -77,17 +97,54 @@ export const geographyGridRound = {
     function selectCell(index) {
       selected = index;
       label.textContent = categoryLabel(index);
+      const size = state.rows.length;
+      table.querySelectorAll('.is-axis-active').forEach(header => header.classList.remove('is-axis-active'));
+      table.tHead.rows[0].cells[1 + index % size].classList.add('is-axis-active');
+      table.tBodies[0].rows[Math.floor(index / size)].cells[0].classList.add('is-axis-active');
       tick();
       input.focus();
     }
 
-    function paint() {
+    function positionRoute() {
+      if (route.hidden || !state) return;
+      const origin = playfield.getBoundingClientRect();
+      const points = state.winning_line.map(index => {
+        const mark = cells[index].querySelector('strong').getBoundingClientRect();
+        return { x: mark.left + mark.width / 2 - origin.left, y: mark.top + mark.height / 2 - origin.top };
+      });
+      for (const [step, segment] of Array.from(route.children).entries()) {
+        const start = points[step];
+        const dx = points[step + 1].x - start.x;
+        const dy = points[step + 1].y - start.y;
+        segment.style.left = `${start.x}px`;
+        segment.style.top = `${start.y}px`;
+        segment.style.width = `${Math.hypot(dx, dy)}px`;
+        segment.style.rotate = `${Math.atan2(dy, dx)}rad`;
+      }
+    }
+
+    new ResizeObserver(positionRoute).observe(table);
+
+    function paint(previous) {
       const guessing = state.phase === 'guessing';
       const active = state.players.find(player => player.id === state.turn_player);
+      const winner = state.players.find(player => player.id === state.round_winner);
+      const winningLine = state.winning_line ?? [];
+      const wasGuessing = previous?.round === state.round && previous.phase === 'guessing';
+      grid.dataset.phase = state.phase;
+      grid.classList.toggle('has-winner', Boolean(winner));
+      grid.classList.toggle('is-celebrating', Boolean(winner) && wasGuessing);
+      status.dataset.mark = (guessing ? active.mark : winner?.mark) ?? '';
+      playerMark.textContent = status.dataset.mark;
+      playerMark.hidden = !status.dataset.mark;
       turn.textContent = guessing
-        ? (active.id === playerId ? `Din tur (${active.mark})` : `${active.name} har turen (${active.mark})`)
-        : 'Runden er slut';
-      form.hidden = giveUp.hidden = !guessing;
+        ? (active.id === playerId ? 'Din tur' : `${active.name} har turen`)
+        : winner ? `${winningLine.length} på stribe!` : 'Uafgjort';
+      outcome.hidden = guessing;
+      outcome.textContent = winner
+        ? (winner.id === playerId ? 'Du vandt runden.' : `${winner.name} vandt runden.`)
+        : (state.last_action?.kind === 'vote' ? 'Alle stemte for at give op.' : 'Brættet er fyldt.');
+      controls.hidden = !guessing;
       const hasVoted = state.votes.includes(playerId);
       giveUp.textContent = hasVoted ? 'Du har stemt' : 'Giv op';
       if (state.last_action) {
@@ -97,7 +154,6 @@ export const geographyGridRound = {
         feedback.textContent = '';
       }
 
-      table.style.setProperty('--board-size', state.rows.length);
       const head = document.createElement('thead');
       const header = head.insertRow();
       const corner = document.createElement('td');
@@ -128,14 +184,24 @@ export const geographyGridRound = {
             const owner = state.players.find(player => player.id === move.player_id);
             const mark = document.createElement('strong');
             const name = document.createElement('span');
+            name.className = 'grid-country-name';
             mark.textContent = owner.mark;
             name.textContent = move.name;
             button.append(mark, name);
             button.dataset.mark = owner.mark;
             button.setAttribute('aria-label', `${categoryLabel(index)}. ${owner.mark}, ${move.name}`);
-            if (state.winning_line?.includes(index)) button.classList.add('is-winning');
+            const winStep = winningLine.indexOf(index);
+            if (winStep !== -1) {
+              button.classList.add('is-winning');
+              button.style.setProperty('--grid-win-step', winStep);
+            } else if (wasGuessing && !previous.cells[index]) {
+              button.classList.add('is-claimed');
+            }
           } else {
-            button.textContent = '+';
+            const crosshair = document.createElement('span');
+            crosshair.className = 'grid-crosshair';
+            crosshair.setAttribute('aria-hidden', 'true');
+            button.append(crosshair);
             button.setAttribute('aria-label', categoryLabel(index));
           }
           button.addEventListener('click', () => selectCell(index));
@@ -144,6 +210,14 @@ export const geographyGridRound = {
         }
       }
       table.replaceChildren(head, body);
+      route.dataset.mark = winner?.mark ?? '';
+      route.replaceChildren(...winningLine.slice(1).map((_, step) => {
+        const segment = document.createElement('span');
+        segment.style.setProperty('--grid-win-step', step);
+        return segment;
+      }));
+      route.hidden = !winningLine.length;
+      positionRoute();
       tick();
     }
 
@@ -186,7 +260,7 @@ export const geographyGridRound = {
         input.value = '';
         input.dispatchEvent(new Event('input'));
         label.textContent = 'Vælg et felt, og skriv et land, der passer til begge kategorier.';
-        paint();
+        paint(previous);
       },
       tick,
       hide() { state = undefined; },

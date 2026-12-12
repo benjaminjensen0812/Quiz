@@ -1,65 +1,243 @@
 .geography-grid {
-  max-width: 46rem;
+  --grid-ocean: #102125;
+  --grid-rule: #3a5557;
+  --grid-mark: var(--accent);
+  --grid-ease: cubic-bezier(.16, 1, .3, 1);
+  max-width: 53rem;
   margin-inline: auto;
 }
-.grid-turn {
-  margin: 0 0 .75rem;
-  font-weight: 700;
-  color: var(--accent);
+
+.geography-grid [data-mark="O"] { --grid-mark: #9ed5f6; }
+.geography-grid [data-mark="△"] { --grid-mark: #f5d894; }
+
+.grid-atlas {
+  padding: clamp(.55rem, 3.2vw, 2rem);
+  border: 1px solid var(--grid-rule);
+  border-radius: 1rem;
+  background:
+    linear-gradient(160deg, #10212548, var(--grid-ocean) 72%),
+    url('/atlas.jpg') right top / max(100%, 28rem) auto no-repeat,
+    var(--grid-ocean);
 }
+
+.grid-atlas .rare-heading { margin: .35rem .35rem 1rem; }
+.grid-atlas .globe-game-header {
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 14rem);
+  align-items: start;
+  gap: .75rem 1.25rem;
+  margin: 0;
+}
+
+.grid-atlas #geography-question {
+  font-size: clamp(1.7rem, 3.55vw, 2.85rem);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+.grid-atlas .globe-clock {
+  margin: 0;
+  background: #102125ed;
+  border-color: var(--grid-rule);
+}
+
+.grid-atlas .globe-clock progress { accent-color: var(--accent); }
+.geography-grid :is(#host-skip, .globe-wait-host) { grid-column: 1 / -1; }
+.geography-grid:not([data-phase="guessing"]) :is(.globe-clock-label, .globe-clock-value, .globe-clock progress) { display: none; }
+.geography-grid[data-phase="finished"] .globe-clock { display: none; }
+
+.grid-status {
+  min-height: 3.3rem;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .5rem .65rem;
+  margin-bottom: .6rem;
+  border: 1px solid var(--grid-rule);
+  border-radius: .65rem;
+  background: #102125e8;
+}
+
+.grid-player-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.2rem;
+  aspect-ratio: 1;
+  border: 1px solid color-mix(in srgb, var(--grid-mark) 54%, transparent);
+  border-radius: .4rem;
+  background: color-mix(in srgb, var(--grid-mark) 12%, var(--grid-ocean));
+  color: var(--grid-mark);
+  font-size: 1.18rem;
+  font-weight: 800;
+}
+
+.grid-turn {
+  color: var(--text);
+  font-weight: 700;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.grid-outcome { margin-top: .16rem; color: #b7cac8; font-size: .86rem; overflow-wrap: anywhere; }
+.has-winner .grid-status {
+  border-color: color-mix(in srgb, var(--grid-mark) 62%, var(--grid-ocean));
+  background: color-mix(in srgb, var(--grid-mark) 13%, var(--grid-ocean));
+}
+.has-winner .grid-turn { color: var(--grid-mark); font-size: clamp(1.35rem, 3.6vw, 2rem); letter-spacing: -.025em; }
+
+.grid-playfield { position: relative; isolation: isolate; }
+
 .grid-board {
   width: 100%;
   table-layout: fixed;
   border-collapse: separate;
-  border-spacing: clamp(.2rem, 1vw, .5rem);
+  border-spacing: clamp(.19rem, .85vw, .56rem);
 }
+
 .grid-board th {
-  color: var(--muted);
-  font-size: clamp(.72rem, 2.5vw, .95rem);
-  font-weight: 650;
-  line-height: 1.25;
+  padding: .42rem .25rem;
+  border: 1px solid #3a555799;
+  border-radius: .45rem;
+  background: #1d383ceb;
+  color: #dbebe6;
+  font-size: clamp(.69rem, 1.4vw, .86rem);
+  font-weight: 675;
+  line-height: 1.2;
+  hyphens: auto;
   overflow-wrap: anywhere;
-  padding: .3rem .1rem;
 }
+
 .grid-board th[scope="row"] { text-align: left; }
+.grid-board th.is-axis-active { background: #294842; border-color: #6a9488; color: var(--text); }
 .grid-board td { padding: 0; height: 1px; }
-.grid-corner { width: clamp(4.2rem, 18%, 7.5rem); }
+.grid-corner { width: clamp(4.05rem, 22%, 9rem); }
 .grid-cell {
   display: grid;
+  position: relative;
   place-content: center;
   justify-items: center;
   width: 100%;
   height: 100%;
-  min-height: clamp(4.4rem, 13vw, 6.4rem);
-  padding: .35rem;
-  overflow-wrap: anywhere;
-  font-size: clamp(.68rem, 2.25vw, .9rem);
-  line-height: 1.2;
+  min-height: clamp(3.55rem, 10vw, 5.6rem);
+  padding: .35rem .18rem;
+  border: 1px solid #476469;
+  border-radius: .55rem;
+  background: #15292de0;
   color: var(--text);
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: .65rem;
+  font-size: clamp(.68rem, 1.7vw, .9rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
   cursor: pointer;
 }
+
 .grid-cell:not(:disabled):hover,
-.grid-cell[aria-pressed="true"] { border-color: var(--accent); background: #20352e; }
+.grid-cell[aria-pressed="true"] { border-color: var(--accent); background: #26443f; }
+.grid-cell[aria-pressed="true"] { box-shadow: inset 0 0 0 1px var(--accent); }
+.grid-cell:focus-visible { z-index: 3; outline-offset: 2px; }
 .grid-cell:disabled { opacity: 1; cursor: default; }
-.grid-cell strong { font-size: clamp(1.3rem, 4vw, 2rem); line-height: 1; }
-.grid-cell span { margin-top: .35rem; }
-.grid-cell[data-mark="X"] strong { color: var(--accent); }
-.grid-cell[data-mark="O"] strong { color: #bde2fe; }
-.grid-cell[data-mark="△"] strong { color: #f5d894; }
-.grid-cell.is-winning { border-color: var(--accent); background: #20352e; }
-.grid-form { margin-top: 1.25rem; }
-.grid-actions {
-  display: flex;
-  gap: .75rem;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  margin-top: .75rem;
+
+.grid-crosshair {
+  width: .9rem;
+  height: .9rem;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat;
+  color: #a4c6bf;
 }
-.grid-feedback { font-size: .9rem; color: var(--muted); }
+.grid-cell:disabled .grid-crosshair { opacity: .46; }
+
+.grid-cell[data-mark] {
+  border-color: color-mix(in srgb, var(--grid-mark) 35%, var(--grid-ocean));
+  background: color-mix(in srgb, var(--grid-mark) 12%, var(--grid-ocean));
+}
+
+.grid-cell strong,
+.grid-country-name { position: relative; z-index: 2; }
+.grid-cell strong {
+  color: var(--grid-mark);
+  font-size: clamp(1.45rem, 4.5vw, 2.65rem);
+  line-height: 1;
+  text-shadow: 0 2px .3rem var(--grid-ocean);
+}
+.grid-country-name { margin-top: .22rem; hyphens: auto; }
+.grid-cell.is-winning {
+  --grid-winning-surface: color-mix(in srgb, var(--grid-mark) 22%, var(--grid-ocean));
+  border-color: var(--grid-mark);
+  background: var(--grid-winning-surface);
+}
+.grid-cell.is-winning .grid-country-name { background: var(--grid-winning-surface); }
+.has-winner .grid-cell:not(.is-winning) { opacity: .78; }
+
+.grid-route {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.grid-route span {
+  position: absolute;
+  height: .18rem;
+  translate: 0 -50%;
+  transform-origin: left center;
+}
+
+.grid-route span::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  background: repeating-linear-gradient(90deg, var(--grid-mark) 0 .36rem, transparent .36rem .55rem);
+  opacity: .6;
+  transform-origin: left center;
+}
+
+.grid-controls {
+  margin-top: .8rem;
+  padding: .8rem .35rem .15rem;
+  border-top: 1px solid var(--grid-rule);
+}
+
+.grid-form label { color: #dbebe6; overflow-wrap: anywhere; }
+.grid-actions { display: flex; align-items: center; gap: .65rem; margin-top: .55rem; }
+.grid-give-up { flex-shrink: 0; margin-left: auto; }
+.grid-feedback { font-size: .88rem; color: #c1d5d3; overflow-wrap: anywhere; }
+
+@media (max-width: 37rem) {
+  .grid-atlas .globe-game-header { grid-template-columns: minmax(0, 1fr); }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .grid-cell { transition: background-color .18s ease, border-color .18s ease; }
+  .grid-crosshair { transition: color .18s ease, scale .18s var(--grid-ease); }
+  .grid-cell:not(:disabled):hover .grid-crosshair { scale: 1.2; color: var(--accent-hover); }
+  .grid-cell.is-claimed strong { animation: grid-place-mark .28s var(--grid-ease); }
+  .is-celebrating .grid-route span::before {
+    animation: grid-trace .16s linear calc(var(--grid-win-step) * .16s) both;
+  }
+  .is-celebrating .grid-cell.is-winning strong {
+    animation: grid-win-pulse .48s var(--grid-ease) calc(var(--grid-win-step) * .16s) both;
+  }
+  .is-celebrating .grid-status { animation: grid-outcome .62s var(--grid-ease); }
+}
+
+@keyframes grid-place-mark {
+  from { transform: scale(.68); opacity: .45; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes grid-trace {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes grid-win-pulse {
+  0%, 100% { transform: scale(1); }
+  33% { transform: scale(1.2); }
+}
+
+@keyframes grid-outcome {
+  from { box-shadow: inset 0 0 0 1px var(--grid-mark); }
+  to { box-shadow: inset 0 0 0 1px transparent; }
 }

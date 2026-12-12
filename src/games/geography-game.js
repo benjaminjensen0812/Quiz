@@ -180,7 +180,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
 
     if (changed) {
       const guessing = next.phase === 'guessing';
-      setText(roundText, `Runde ${next.round} · ${format.title}`);
+      setText(roundText, next.type === 'geography-grid' ? `Runde ${next.round}` : `Runde ${next.round} · ${format.title}`);
       clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
       clockValue.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
       clockProgress.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
