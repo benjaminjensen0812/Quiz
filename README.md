@@ -38,6 +38,8 @@ Browseren husker den anonyme session. Åbn samme rum i samme browserprofil for a
 
 Kør `npm run build` med de to miljøvariabler sat, og servér indholdet af `dist/` over HTTPS. Hostingen skal levere `dist/geografi/index.html` på `/geografi/`. Invitationslinket bruger samme domæne som værten, så de inviterede skal kunne åbne den publicerede adresse.
 
+[GitHub-workflowet](.github/workflows/deploy-simply.yml) udgiver ved push til `main`. I Simply skal domænealiaset `quizzonen.dk` pege på `/public_html/quizzonen/`, som er workflowets uploadmappe. Hvis en anden side udgives til `/public_html/`, skal dens udgivelse bevare undermappen `quizzonen/`.
+
 ## Spiltyper og landedata
 
 Kategorierne ligger i `src/categories.js`. Party-rummet finder kategorien og indlæser dens spiltype. Globusspillet ligger i `src/games/`. Globe.GL leverer WebGL-rendering, polygonlag og navigation med mus og touch. Biblioteket indlæses først i party-rummet. [Globe.GL](https://github.com/vasturiano/globe.gl)
