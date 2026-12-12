@@ -13,6 +13,6 @@ document.querySelector('#category-grid').innerHTML = categories.map((category) =
   `;
 
   return category.path
-    ? `<a class="card card-active" href="${category.path}" aria-labelledby="${titleId}">${content}<span class="card-action">Åbn kategori <span aria-hidden="true">→</span></span></a>`
+    ? `<a class="card card-active" href="${category.path}" aria-labelledby="${titleId}">${content}<span class="card-action" aria-hidden="true">→</span></a>`
     : `<article class="card" aria-labelledby="${titleId}">${content}</article>`;
 }).join('');

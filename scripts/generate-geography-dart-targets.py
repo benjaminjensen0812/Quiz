@@ -3,6 +3,7 @@
 Each target is rounded upwards from a witnessed sum of at least two countries;
 therefore every output has a solution between 95% and 100% of the target.
 """
+from itertools import combinations
 import json
 import random
 from pathlib import Path
@@ -32,6 +33,14 @@ def main():
         for size in range(2, len(group) + 1):
             total = sum(country['population'] for country in largest[:size])
             target = ((total + 49_999_999) // 50_000_000) * 50_000_000
+            if MIN_TARGET <= target <= MAX_TARGET and total * 100 >= target * 95:
+                goals.add(target)
+        # Additional round millions between the original 5/50-million steps.
+        # Every new target has a concrete pair, also in smaller regions.
+        for first, second in combinations(group, 2):
+            total = first['population'] + second['population']
+            step = 1_000_000 if total < 300_000_000 else 10_000_000
+            target = ((total + step - 1) // step) * step
             if MIN_TARGET <= target <= MAX_TARGET and total * 100 >= target * 95:
                 goals.add(target)
         results.extend({'region': region, 'target': target} for target in sorted(goals))

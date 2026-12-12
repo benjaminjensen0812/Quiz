@@ -42,12 +42,12 @@ function showCategory() {
       <div class="mode-grid">
         <a class="card card-active mode-card" href="#spil-selv" id="start-solo">
           <h3>Spil selv</h3>
-          <p>Spil Find landet og Rare Answer i dit eget tempo.</p>
+          <p>Vælg dine spil, og øv dig i dit eget tempo.</p>
           <span class="card-action">Start spil <span aria-hidden="true">→</span></span>
         </a>
         <a class="card card-active mode-card" href="?party=1">
           <h3>Opret party</h3>
-          <p>Invitér venner til Find landet og Rare Answer.</p>
+          <p>Invitér venner, vælg spil og dyst om sejren.</p>
           <span class="card-action">Opret et rum <span aria-hidden="true">→</span></span>
         </a>
       </div>
@@ -80,7 +80,7 @@ function showCategory() {
     event.preventDefault();
     const setup = content.querySelector('#solo-setup');
     setup.hidden = false;
-    setup.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    setup.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest' });
     setup.querySelector('input').focus({ preventScroll: true });
   });
   const soloForm = content.querySelector('#solo-setup-form');
@@ -97,13 +97,15 @@ function showCategory() {
 }
 
 async function showPartyPage() {
+  crumb.href = category.path;
+  crumb.removeAttribute('aria-current');
   content.innerHTML = `
     <section class="party-entry">
-      <a class="party-back" href="${category.path}">← Tilbage til geografi</a>
+      
       <h1>Spil sammen</h1>
       <p class="party-entry-intro">Saml dine venner til en quiz, eller find et åbent party.</p>
       <section class="card party-entry-card">
-        <div class="party-section-heading"><span class="party-section-number" aria-hidden="true">01</span><div><h2>Opret et party</h2><p>Vælg et navn og bestem, hvem der kan være med.</p></div></div>
+        <div class="party-section-heading"><div><h2>Opret et party</h2><p>Vælg et navn og bestem, hvem der kan være med.</p></div></div>
         <label class="party-name-label" for="party-name">Dit navn</label>
         <div class="party-name-row"><input id="party-name" maxlength="32" autocomplete="nickname" required><button type="button" class="button button-outline" id="random-name" aria-label="Generér et nyt navn" title="Generér et nyt navn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r=".9" fill="currentColor"/><circle cx="16" cy="8" r=".9" fill="currentColor"/><circle cx="12" cy="12" r=".9" fill="currentColor"/><circle cx="8" cy="16" r=".9" fill="currentColor"/><circle cx="16" cy="16" r=".9" fill="currentColor"/></svg></button></div>
         <fieldset class="party-visibility"><legend>Hvem kan deltage?</legend>

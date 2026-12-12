@@ -234,3 +234,104 @@
     grid-template-columns: minmax(0, 1fr) auto;
   }
 }
+
+/* Keep the play surface near the top while leaving navigation available. */
+.category-page:has(.globe-game:not([hidden])) {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding-top: .75rem;
+  padding-bottom: 1.5rem;
+}
+.category-page:has(.globe-game:not([hidden])) .breadcrumbs { padding: .35rem 0; }
+#category-content:has(.globe-game:not([hidden])) .room-header {
+  align-items: center;
+  padding-block: .2rem;
+}
+#category-content:has(.globe-game:not([hidden])) .room-header h1 { font-size: 1.15rem; }
+.globe-game { margin-top: .6rem; }
+.globe-game-header > div { min-width: 0; }
+.globe-round { font-weight: 650; color: var(--accent); margin-bottom: .35rem; }
+#geography-question { overflow-wrap: anywhere; letter-spacing: -.035em; }
+.globe-clock {
+  background: #102125;
+  border-color: #375555;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+}
+.globe-clock progress { accent-color: var(--accent); height: .4rem; }
+.globe-clock.is-urgent progress { accent-color: var(--error); }
+.globe-clock :is(#host-skip, .globe-wait-host) { grid-column: 1 / -1; }
+.globe-clock .button { font-size: .86rem; }
+.globe-clock .button-outline { border-color: transparent; color: #c6d6d3; }
+.globe-clock:not(:has(> :not([hidden]))) { display: none; }
+.globe-clock:has(.globe-clock-label[hidden]),
+.globe-game:not([data-phase="guessing"]) .globe-clock {
+  padding: 0;
+  background: none;
+  border: none;
+}
+.globe-game:not([data-phase="guessing"]) .globe-clock :is(progress, .globe-clock-value, .globe-clock-label) { display: none; }
+.globe-clock .globe-next-round { font-size: 1rem; }
+.globe-game[data-format="globe"] .globe-stage { height: clamp(18rem, 55svh, 42rem); }
+.globe-game[data-format="globe"] .globe-clock { min-width: 13rem; }
+.globe-tools { padding-block: .7rem; }
+.globe-game > .globe-scoreboard { padding: .65rem 1rem; }
+.globe-scoreboard h3, #solo-game .globe-player-name {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.globe-player { min-height: 2.4rem; border: 0; padding-block: .2rem; }
+.globe-player-number { border-color: #5d8a80; color: #c8f2de; background: #21433c; }
+.globe-player:nth-child(2) .globe-player-number { border-color: #6488a9; background: #20394c; color: #c3e6ff; }
+.globe-player:nth-child(3) .globe-player-number { border-color: #ac935b; background: #493c21; color: var(--sand); }
+.globe-player-lives { gap: .16rem; }
+.globe-result:not(:empty) { font-weight: 700; font-size: 1.08rem; text-wrap: balance; }
+#solo-game .globe-scoreboard:not(:has(.globe-player-details > :nth-child(2))) { display: none; }
+#solo-game .globe-player { display: block; min-height: 0; }
+#solo-game .globe-player-details { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+#solo-game .globe-player-status { font-size: .9rem; color: var(--text); }
+#solo-game .globe-game[data-phase="guessing"] .globe-scoreboard { background: none; border: none; margin-bottom: .45rem; padding: 0; }
+@media (min-width: 43rem) {
+  .category-page:has(.globe-game:not([hidden])) .breadcrumbs { grid-area: 1 / 1; align-self: start; width: fit-content; z-index: 1; padding-block: .95rem; }
+  #category-content:has(.globe-game:not([hidden])) { grid-area: 1 / 1; min-width: 0; }
+  #category-content:has(.globe-game:not([hidden])) .room-header { justify-content: flex-end; }
+}
+@media (max-width: 42rem) {
+  .category-page:has(.globe-game:not([hidden])) { display: block; }
+  #category-content:has(.globe-game:not([hidden])) .room-header h1 { font-size: 1rem; }
+  #category-content:has(.globe-game:not([hidden])) .room-header .button { font-size: .8rem; }
+  .globe-game[data-format="globe"] .globe-stage { height: min(94vw, 51svh); }
+  .globe-game[data-format="globe"] .globe-clock { flex-grow: 1; }
+  .globe-player { flex-basis: 100%; }
+  .globe-game > .globe-scoreboard { padding: .45rem .65rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .globe-result:not(:empty), .rare-reveal, .scrambled-result, .context-result,
+  .country-reveal-result, .dart-results:not(:empty), .route-result:not(:empty) {
+    animation: show-answer .26s var(--ease);
+  }
+  @keyframes show-answer {
+    from { opacity: .6; transform: translateY(.45rem); }
+  }
+}
+
+#solo-game .globe-game:is([data-format="geography-dart"], [data-format="geoconnections"],
+  [data-format="country-context"], [data-format="scrambled"], [data-format="flag-reveal"]) {
+  max-width: 46rem;
+  margin-inline: auto;
+}
+.globe-game .globe-clock .globe-wait-host { color: var(--muted); line-height: 1.4; }
+.globe-game[data-phase="guessing"] .globe-clock:has(progress:not([hidden])):has(.button-outline:not([hidden])) {
+  grid-template-columns: minmax(0, 1fr) auto minmax(6rem, 42%);
+  gap: .15rem .5rem;
+  padding: .35rem .55rem;
+}
+.globe-game[data-phase="guessing"] .globe-clock:has(.button-outline:not([hidden])) progress { grid-column: 1 / 3; }
+.globe-game[data-phase="guessing"] .globe-clock:has(progress:not([hidden])) :is(#host-skip, #solo-skip) {
+  grid-area: 1 / 3 / 3 / 4;
+  padding: .35rem;
+  font-size: .8rem;
+}

@@ -8,30 +8,17 @@ declare
   room uuid := gen_random_uuid();
   code text;
   snapshot jsonb;
-  candidate double precision;
-  globe_seed double precision;
   target text;
 begin
-  for candidate in select n / 10.0 from generate_series(-10, 10) n loop
-    perform setseed(candidate);
-    if random() < 0.5 then globe_seed := candidate; exit; end if;
-  end loop;
-  if globe_seed is null then raise exception 'Could not seed a globe round'; end if;
-
   set local role authenticated;
   perform set_config('request.jwt.claim.sub', host::text, true);
   perform public.create_party(room, 'geografi', 'Vært');
+  perform public.set_geography_party_formats(room, array['globe']);
   select invite_code into strict code from public.party_rooms where id = room;
   perform set_config('request.jwt.claim.sub', guest::text, true);
   perform public.join_party('geografi', code, 'Gæst');
   perform set_config('request.jwt.claim.sub', host::text, true);
   perform public.start_geography_game(room);
-  if public.get_geography_game(room)->>'type' <> 'globe' then
-    reset role;
-    perform setseed(globe_seed);
-    perform private.open_geography_round(room, 1);
-    set local role authenticated;
-  end if;
   snapshot := public.get_geography_game(room);
   target := snapshot#>>'{country,code}';
   if snapshot->'country_selection' <> 'true'::jsonb then raise exception 'New rooms must select countries'; end if;
@@ -63,8 +50,9 @@ begin
   reset role;
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
   set local role authenticated;
-  perform setseed(globe_seed);
-  perform public.advance_geography_game(room, 1, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(room, 1);
+  perform set_config('request.jwt.claim.sub', guest::text, true);
   snapshot := public.get_geography_game(room);
   if snapshot->'players'->0->'selection' <> 'null'::jsonb or snapshot->'players'->1->'selection' <> 'null'::jsonb then
     raise exception 'The earlier country selection leaked into the next round';

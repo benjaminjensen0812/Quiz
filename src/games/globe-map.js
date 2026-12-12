@@ -46,6 +46,7 @@ export function createGlobeMap(container, countries, onGuess) {
   controls.maxDistance = 410;
   controls.rotateSpeed = 0.55;
 
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const narrow = () => container.clientWidth < 500;
   const initialView = { lat: 18, lng: 8, altitude: narrow() ? 1.85 : 1.95 };
   globe.pointOfView(initialView);
@@ -118,13 +119,13 @@ export function createGlobeMap(container, countries, onGuess) {
       globe.polygonCapColor((country) =>
         country.id === target.code || (target.code === 'DNK' && country.id === 'GRL')
           ? '#f2ca74' : countryColor(country));
-      globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, 900);
+      globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, reducedMotion.matches ? 0 : 900);
     },
     clearAnswer() {
       globe.polygonCapColor(countryColor);
     },
     focusTop10(target) {
-      globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, 900);
+      globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, reducedMotion.matches ? 0 : 900);
     },
     showTop10(entries) {
       const colors = new Map(entries.map(entry => [entry.code, entry.color]));
@@ -138,7 +139,7 @@ export function createGlobeMap(container, countries, onGuess) {
       const [lng, lat] = geoInterpolate(from, to)(0.5);
       const distance = geoDistance(from, to);
       const altitude = Math.min(3.05, Math.max(1.8, 1.3 + distance));
-      globe.pointOfView({ lat, lng, altitude }, 900);
+      globe.pointOfView({ lat, lng, altitude }, reducedMotion.matches ? 0 : 900);
     },
     showRoute(steps, destination) {
       const colors = new Map(steps.map((step) => [step.code, step.color]));
@@ -169,7 +170,7 @@ export function createGlobeMap(container, countries, onGuess) {
           return countryColor(country);
         });
       }
-      if (reference && reveal) globe.pointOfView({ ...reference, altitude: globe.pointOfView().altitude }, 750);
+      if (reference && reveal) globe.pointOfView({ ...reference, altitude: globe.pointOfView().altitude }, reducedMotion.matches ? 0 : 750);
     },
   };
 }

@@ -10,9 +10,6 @@ declare
   code text;
   snapshot jsonb;
   reply jsonb;
-  candidate double precision;
-  globe_seed double precision;
-  rare_seed double precision;
   frequency bigint;
 begin
   if (select count(*) from private.rare_questions where category = 'geografi') < 18
@@ -28,16 +25,10 @@ begin
     raise exception 'The initial French border tiers are incorrect';
   end if;
 
-  -- Find seeds for both draws without depending on a particular PostgreSQL random sequence.
-  for candidate in select n / 10.0 from generate_series(-10, 10) n loop
-    perform setseed(candidate);
-    if random() < 0.5 then globe_seed := candidate; else rare_seed := candidate; end if;
-  end loop;
-  if globe_seed is null or rare_seed is null then raise exception 'Could not seed both round types'; end if;
-
   set local role authenticated;
   perform set_config('request.jwt.claim.sub', host::text, true);
   perform public.create_party(room, 'geografi', 'Vært');
+  perform public.set_geography_party_formats(room, array['rare-answer']);
   select invite_code into strict code from public.party_rooms where id = room;
   perform set_config('request.jwt.claim.sub', guest::text, true);
   perform public.join_party('geografi', code, 'Gæst');
@@ -53,10 +44,6 @@ begin
   perform set_config('request.jwt.claim.sub', host::text, true);
   perform public.start_geography_game(room);
   reset role;
-  if not exists (select 1 from private.rare_rounds where room_id = room and round_number = 1) then
-    perform setseed(rare_seed);
-    perform private.open_geography_round(room, 1);
-  end if;
   update private.rare_rounds set question_id = 'frankrig-graense', points = private.rare_points('frankrig-graense')
   where room_id = room and round_number = 1;
 
@@ -121,9 +108,11 @@ begin
   reset role;
 
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
+  update private.geography_games set selected_formats=array['globe'] where room_id=room;
   set local role authenticated;
-  perform setseed(globe_seed);
-  perform public.advance_geography_game(room, 1, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(room, 1);
+  perform set_config('request.jwt.claim.sub', third::text, true);
   snapshot := public.get_geography_game(room);
   if snapshot->>'type' <> 'globe' or snapshot->>'round' <> '2' or snapshot->'players'->2->>'lives' <> '4' then
     raise exception 'Switching to globe did not carry over the same roster and lives';
@@ -145,9 +134,11 @@ begin
   perform public.advance_geography_game(room, 2, 'guessing');
   reset role;
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
+  update private.geography_games set selected_formats=array['rare-answer'] where room_id=room;
   set local role authenticated;
-  perform setseed(rare_seed);
-  perform public.advance_geography_game(room, 2, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(room, 2);
+  perform set_config('request.jwt.claim.sub', third::text, true);
 
   reset role;
   update private.rare_rounds set question_id = 'frankrig-graense', points = private.rare_points('frankrig-graense')
@@ -167,8 +158,8 @@ begin
   reset role;
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
   set local role authenticated;
-  perform setseed(rare_seed);
-  perform public.advance_geography_game(room, 3, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(room, 3);
   reset role;
   update private.rare_rounds set question_id = 'europaeiske-hovedstaeder', points = private.rare_points('europaeiske-hovedstaeder')
   where room_id = room and round_number = 4;
@@ -195,8 +186,9 @@ begin
   reset role;
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
   set local role authenticated;
-  perform setseed(rare_seed);
-  perform public.advance_geography_game(room, 4, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(room, 4);
+  perform set_config('request.jwt.claim.sub', third::text, true);
   reset role;
   update private.rare_rounds set question_id = 'lande-i-asien', points = private.rare_points('lande-i-asien')
   where room_id = room and round_number = 5;

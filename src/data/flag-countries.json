@@ -198,5 +198,585 @@
   {
     "code": "THA",
     "iso": "th"
+  },
+  {
+    "code": "ALB",
+    "iso": "al"
+  },
+  {
+    "code": "AND",
+    "iso": "ad"
+  },
+  {
+    "code": "ATG",
+    "iso": "ag"
+  },
+  {
+    "code": "ARM",
+    "iso": "am"
+  },
+  {
+    "code": "AUT",
+    "iso": "at"
+  },
+  {
+    "code": "AZE",
+    "iso": "az"
+  },
+  {
+    "code": "BHS",
+    "iso": "bs"
+  },
+  {
+    "code": "BHR",
+    "iso": "bh"
+  },
+  {
+    "code": "BGD",
+    "iso": "bd"
+  },
+  {
+    "code": "BRB",
+    "iso": "bb"
+  },
+  {
+    "code": "BLR",
+    "iso": "by"
+  },
+  {
+    "code": "BEL",
+    "iso": "be"
+  },
+  {
+    "code": "BLZ",
+    "iso": "bz"
+  },
+  {
+    "code": "BEN",
+    "iso": "bj"
+  },
+  {
+    "code": "BTN",
+    "iso": "bt"
+  },
+  {
+    "code": "BIH",
+    "iso": "ba"
+  },
+  {
+    "code": "BRN",
+    "iso": "bn"
+  },
+  {
+    "code": "BGR",
+    "iso": "bg"
+  },
+  {
+    "code": "BFA",
+    "iso": "bf"
+  },
+  {
+    "code": "BDI",
+    "iso": "bi"
+  },
+  {
+    "code": "CPV",
+    "iso": "cv"
+  },
+  {
+    "code": "KHM",
+    "iso": "kh"
+  },
+  {
+    "code": "CMR",
+    "iso": "cm"
+  },
+  {
+    "code": "COM",
+    "iso": "km"
+  },
+  {
+    "code": "COG",
+    "iso": "cg"
+  },
+  {
+    "code": "CRI",
+    "iso": "cr"
+  },
+  {
+    "code": "HRV",
+    "iso": "hr"
+  },
+  {
+    "code": "CUB",
+    "iso": "cu"
+  },
+  {
+    "code": "CYP",
+    "iso": "cy"
+  },
+  {
+    "code": "CZE",
+    "iso": "cz"
+  },
+  {
+    "code": "PRK",
+    "iso": "kp"
+  },
+  {
+    "code": "DNK",
+    "iso": "dk"
+  },
+  {
+    "code": "DJI",
+    "iso": "dj"
+  },
+  {
+    "code": "DMA",
+    "iso": "dm"
+  },
+  {
+    "code": "DOM",
+    "iso": "do"
+  },
+  {
+    "code": "ECU",
+    "iso": "ec"
+  },
+  {
+    "code": "SLV",
+    "iso": "sv"
+  },
+  {
+    "code": "GNQ",
+    "iso": "gq"
+  },
+  {
+    "code": "ERI",
+    "iso": "er"
+  },
+  {
+    "code": "EST",
+    "iso": "ee"
+  },
+  {
+    "code": "SWZ",
+    "iso": "sz"
+  },
+  {
+    "code": "FJI",
+    "iso": "fj"
+  },
+  {
+    "code": "FIN",
+    "iso": "fi"
+  },
+  {
+    "code": "GAB",
+    "iso": "ga"
+  },
+  {
+    "code": "GMB",
+    "iso": "gm"
+  },
+  {
+    "code": "GEO",
+    "iso": "ge"
+  },
+  {
+    "code": "DEU",
+    "iso": "de"
+  },
+  {
+    "code": "GHA",
+    "iso": "gh"
+  },
+  {
+    "code": "GRC",
+    "iso": "gr"
+  },
+  {
+    "code": "GRD",
+    "iso": "gd"
+  },
+  {
+    "code": "GTM",
+    "iso": "gt"
+  },
+  {
+    "code": "GIN",
+    "iso": "gn"
+  },
+  {
+    "code": "GNB",
+    "iso": "gw"
+  },
+  {
+    "code": "GUY",
+    "iso": "gy"
+  },
+  {
+    "code": "HTI",
+    "iso": "ht"
+  },
+  {
+    "code": "VAT",
+    "iso": "va"
+  },
+  {
+    "code": "HND",
+    "iso": "hn"
+  },
+  {
+    "code": "HUN",
+    "iso": "hu"
+  },
+  {
+    "code": "ISL",
+    "iso": "is"
+  },
+  {
+    "code": "IRQ",
+    "iso": "iq"
+  },
+  {
+    "code": "IRL",
+    "iso": "ie"
+  },
+  {
+    "code": "ISR",
+    "iso": "il"
+  },
+  {
+    "code": "ITA",
+    "iso": "it"
+  },
+  {
+    "code": "CIV",
+    "iso": "ci"
+  },
+  {
+    "code": "JAM",
+    "iso": "jm"
+  },
+  {
+    "code": "JPN",
+    "iso": "jp"
+  },
+  {
+    "code": "JOR",
+    "iso": "jo"
+  },
+  {
+    "code": "KIR",
+    "iso": "ki"
+  },
+  {
+    "code": "KWT",
+    "iso": "kw"
+  },
+  {
+    "code": "KGZ",
+    "iso": "kg"
+  },
+  {
+    "code": "LAO",
+    "iso": "la"
+  },
+  {
+    "code": "LVA",
+    "iso": "lv"
+  },
+  {
+    "code": "LBN",
+    "iso": "lb"
+  },
+  {
+    "code": "LSO",
+    "iso": "ls"
+  },
+  {
+    "code": "LBR",
+    "iso": "lr"
+  },
+  {
+    "code": "LIE",
+    "iso": "li"
+  },
+  {
+    "code": "LTU",
+    "iso": "lt"
+  },
+  {
+    "code": "LUX",
+    "iso": "lu"
+  },
+  {
+    "code": "MWI",
+    "iso": "mw"
+  },
+  {
+    "code": "MYS",
+    "iso": "my"
+  },
+  {
+    "code": "MDV",
+    "iso": "mv"
+  },
+  {
+    "code": "MLT",
+    "iso": "mt"
+  },
+  {
+    "code": "MHL",
+    "iso": "mh"
+  },
+  {
+    "code": "MUS",
+    "iso": "mu"
+  },
+  {
+    "code": "FSM",
+    "iso": "fm"
+  },
+  {
+    "code": "MCO",
+    "iso": "mc"
+  },
+  {
+    "code": "MNE",
+    "iso": "me"
+  },
+  {
+    "code": "MAR",
+    "iso": "ma"
+  },
+  {
+    "code": "NRU",
+    "iso": "nr"
+  },
+  {
+    "code": "NPL",
+    "iso": "np"
+  },
+  {
+    "code": "NLD",
+    "iso": "nl"
+  },
+  {
+    "code": "NZL",
+    "iso": "nz"
+  },
+  {
+    "code": "NIC",
+    "iso": "ni"
+  },
+  {
+    "code": "MKD",
+    "iso": "mk"
+  },
+  {
+    "code": "NOR",
+    "iso": "no"
+  },
+  {
+    "code": "OMN",
+    "iso": "om"
+  },
+  {
+    "code": "PLW",
+    "iso": "pw"
+  },
+  {
+    "code": "PAN",
+    "iso": "pa"
+  },
+  {
+    "code": "PNG",
+    "iso": "pg"
+  },
+  {
+    "code": "PRY",
+    "iso": "py"
+  },
+  {
+    "code": "PHL",
+    "iso": "ph"
+  },
+  {
+    "code": "POL",
+    "iso": "pl"
+  },
+  {
+    "code": "PRT",
+    "iso": "pt"
+  },
+  {
+    "code": "QAT",
+    "iso": "qa"
+  },
+  {
+    "code": "KOR",
+    "iso": "kr"
+  },
+  {
+    "code": "MDA",
+    "iso": "md"
+  },
+  {
+    "code": "ROU",
+    "iso": "ro"
+  },
+  {
+    "code": "RWA",
+    "iso": "rw"
+  },
+  {
+    "code": "KNA",
+    "iso": "kn"
+  },
+  {
+    "code": "LCA",
+    "iso": "lc"
+  },
+  {
+    "code": "VCT",
+    "iso": "vc"
+  },
+  {
+    "code": "WSM",
+    "iso": "ws"
+  },
+  {
+    "code": "SMR",
+    "iso": "sm"
+  },
+  {
+    "code": "STP",
+    "iso": "st"
+  },
+  {
+    "code": "SEN",
+    "iso": "sn"
+  },
+  {
+    "code": "SRB",
+    "iso": "rs"
+  },
+  {
+    "code": "SYC",
+    "iso": "sc"
+  },
+  {
+    "code": "SLE",
+    "iso": "sl"
+  },
+  {
+    "code": "SGP",
+    "iso": "sg"
+  },
+  {
+    "code": "SVK",
+    "iso": "sk"
+  },
+  {
+    "code": "SVN",
+    "iso": "si"
+  },
+  {
+    "code": "SLB",
+    "iso": "sb"
+  },
+  {
+    "code": "ESP",
+    "iso": "es"
+  },
+  {
+    "code": "LKA",
+    "iso": "lk"
+  },
+  {
+    "code": "PSE",
+    "iso": "ps"
+  },
+  {
+    "code": "SUR",
+    "iso": "sr"
+  },
+  {
+    "code": "SWE",
+    "iso": "se"
+  },
+  {
+    "code": "CHE",
+    "iso": "ch"
+  },
+  {
+    "code": "SYR",
+    "iso": "sy"
+  },
+  {
+    "code": "TJK",
+    "iso": "tj"
+  },
+  {
+    "code": "TLS",
+    "iso": "tl"
+  },
+  {
+    "code": "TGO",
+    "iso": "tg"
+  },
+  {
+    "code": "TON",
+    "iso": "to"
+  },
+  {
+    "code": "TTO",
+    "iso": "tt"
+  },
+  {
+    "code": "TUN",
+    "iso": "tn"
+  },
+  {
+    "code": "TKM",
+    "iso": "tm"
+  },
+  {
+    "code": "TUV",
+    "iso": "tv"
+  },
+  {
+    "code": "UGA",
+    "iso": "ug"
+  },
+  {
+    "code": "ARE",
+    "iso": "ae"
+  },
+  {
+    "code": "GBR",
+    "iso": "gb"
+  },
+  {
+    "code": "URY",
+    "iso": "uy"
+  },
+  {
+    "code": "UZB",
+    "iso": "uz"
+  },
+  {
+    "code": "VUT",
+    "iso": "vu"
+  },
+  {
+    "code": "VNM",
+    "iso": "vn"
+  },
+  {
+    "code": "ZWE",
+    "iso": "zw"
   }
 ]

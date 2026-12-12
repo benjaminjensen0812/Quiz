@@ -107,7 +107,8 @@ begin
   reset role;
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
   set local role authenticated;
-  perform public.advance_globe_game(room, 1, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(room, 1);
   snapshot := public.get_globe_game(room);
   if snapshot->>'round' <> '2' or snapshot->'reference' <> 'null'::jsonb
     or (snapshot->'players'->1->>'has_guess')::boolean then
@@ -127,7 +128,8 @@ begin
   reset role;
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
   set local role authenticated;
-  perform public.advance_globe_game(room, 2, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(room, 2);
 
   reset role;
   select t.* into strict target from private.globe_games g join private.globe_targets t using (country_code)
@@ -170,7 +172,8 @@ begin
     reset role;
     update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = deck_room;
     set local role authenticated;
-    perform public.advance_globe_game(deck_room, round_index, 'results');
+    perform set_config('request.jwt.claim.sub', host::text, true);
+    perform public.host_next_geography_round(deck_room, round_index);
   end loop;
 
   snapshot := public.get_globe_game(deck_room);
@@ -196,7 +199,8 @@ begin
   reset role;
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = deck_room;
   set local role authenticated;
-  perform public.advance_globe_game(deck_room, 51, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(deck_room, 51);
   perform set_config('request.jwt.claim.sub', host::text, true);
   perform public.submit_globe_guess(deck_room, 52, 0, 0);
 

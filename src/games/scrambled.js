@@ -28,7 +28,7 @@ export const scrambledRound = {
         state=next;
         if(changedRound){input.value='';input.dispatchEvent(new Event('input',{bubbles:true}));feedback.textContent='';}
         letters.setAttribute('aria-label',`Blandede bogstaver: ${[...next.letters].join(' ')}`);
-        letters.replaceChildren(...[...next.letters].map(letter=>{const tile=document.createElement('span');tile.textContent=letter;tile.setAttribute('aria-hidden','true');return tile;}));
+        if (letters.textContent !== next.letters) letters.replaceChildren(...[...next.letters].map(letter=>{const tile=document.createElement('span');tile.textContent=letter;tile.setAttribute('aria-hidden','true');return tile;}));
         const playing=next.phase==='guessing';form.hidden=!playing;result.hidden=playing;
         if(!playing){feedback.textContent='';result.querySelector('strong').textContent=next.answer ?? '';const winner=next.players.find(p=>p.id===next.round_winner);result.querySelector('p').textContent=winner ? (solo ? 'Du gættede rigtigt!' : `${winner.name} gættede først.`) : 'Ingen gættede landet.';}
         tick();

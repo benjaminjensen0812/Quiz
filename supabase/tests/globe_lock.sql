@@ -78,7 +78,8 @@ begin
   reset role;
   update public.party_games set deadline = clock_timestamp() - interval '1 second' where room_id = room;
   set local role authenticated;
-  perform public.advance_globe_game(room, 1, 'results');
+  perform set_config('request.jwt.claim.sub', host::text, true);
+  perform public.host_next_geography_round(room, 1);
   snapshot := public.get_globe_game(room);
   if snapshot->>'round' <> '2' or snapshot->'players'->0->'locked' <> 'false'::jsonb
     or snapshot->'players'->1->'locked' <> 'false'::jsonb then

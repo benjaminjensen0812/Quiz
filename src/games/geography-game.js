@@ -146,6 +146,10 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         }
       }
     }
+    if (changedPhase || changedRound) {
+      board.dataset.phase = next.phase;
+      board.dataset.format = next.type;
+    }
     state = next;
 
     if (board.hidden && !viewingLobby) {
@@ -449,7 +453,7 @@ function playerRow(player, index, guessing, viewerId, format, state, solo, start
   details.className = 'globe-player-details';
   const name = document.createElement('span');
   name.className = 'globe-player-name';
-  name.textContent = player.id === viewerId ? `${player.name} (dig)` : player.name;
+  name.textContent = solo ? 'Dit svar' : player.id === viewerId ? `${player.name} (dig)` : player.name;
   details.append(name);
 
   if (!player.lives && !player.lost_life) {

@@ -121,3 +121,34 @@
 .top10-answer-field { position: relative; display: grid; gap: .4rem; min-width: 0; }
 .top10-answer-field[hidden] { display: none; }
 .top10-answer-field input { width: 100%; min-width: 0; }
+
+.rare-layout { grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); gap: 1rem; }
+.rare-layout .rare-globe-stage { height: clamp(21rem, 39vw, 35rem); }
+.rare-heading #geography-question { font-size: clamp(1.6rem, 2.65vw, 2.55rem); }
+.rare-heading .globe-game-header { grid-template-columns: minmax(0,1fr); gap: .7rem; }
+.rare-heading .globe-clock { margin: 0; }
+.rare-heading .globe-clock:has(.globe-clock-label[hidden]) .button-outline { justify-self: start; padding-inline: .75rem; border-color: var(--border); }
+.rare-form { gap: .48rem; }
+.rare-form input { min-width: 0; }
+.answer-suggestion { min-height: 2.75rem; }
+.top10-turn { margin: .55rem 0 .85rem; color: var(--accent); }
+.top10-feedback:not(:empty), .top10-reveal { margin-top: .65rem; }
+.top10-list { padding-left: 1.75rem; margin-bottom: 0; font-variant-numeric: tabular-nums; }
+.top10-entry { overflow-wrap: anywhere; }
+.top10-entry::marker { color: var(--sand); font-weight: 750; }
+.route-list { display: flex; flex-wrap: wrap; gap: .35rem 1.75rem; padding-left: 1.6rem; }
+.route-list li { font-weight: 650; }
+.route-list li::marker { color: var(--muted); }
+@media (min-width: 48.01rem) {
+  .rare-layout .rare-globe-stage { position: sticky; top: 1rem; }
+}
+@media (max-width: 48rem) {
+  .rare-layout { grid-template-columns: minmax(0, 1fr); }
+  .rare-layout .rare-globe-stage { height: clamp(15rem, 67vw, 24rem); }
+  .rare-layout:has(.top10-panel) .rare-globe-stage { height: clamp(13rem, 56vw, 17rem); }
+  .rare-panel { padding: 1rem; }
+  .rare-input-row { grid-template-columns: minmax(0, 1fr) auto; gap: .35rem; }
+  .rare-input-row .button { padding-inline: .7rem; }
+  .rare-heading .globe-game-header { gap: .55rem; }
+  .top10-panel .top10-sound { top: .45rem; right: .6rem; }
+}

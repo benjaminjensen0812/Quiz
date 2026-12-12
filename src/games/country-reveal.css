@@ -11,3 +11,11 @@
 @media (max-width:48rem) { .country-reveal-layout .country-outline-stage { grid-row: 1; min-height: 16rem; } .country-reveal-layout .rare-panel { grid-row: 2; } }
 .country-reveal-clues li { padding: .7rem .8rem; overflow-wrap: anywhere; }
 .country-reveal-clues li::marker { color: var(--accent); font-variant-numeric: tabular-nums; }
+
+.country-outline-stage {
+  background-image: linear-gradient(#85c9b212 1px, transparent 1px), linear-gradient(90deg, #85c9b212 1px, transparent 1px);
+  background-size: 2.25rem 2.25rem;
+}
+.country-outline-stage path { fill: #8ccfba; stroke: #e0f6d9; }
+.country-reveal-result strong { color: var(--sand); }
+@media (max-width: 48rem) { .country-outline-stage svg { max-height: 30svh; } }

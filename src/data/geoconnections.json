@@ -1099,6 +1099,2118 @@
           "name": "Grækenland"
         }
       ]
+    },
+    {
+      "id": "a01",
+      "category": "Hovedstaden starter med D",
+      "countries": [
+        {
+          "code": "BGD",
+          "name": "Bangladesh"
+        },
+        {
+          "code": "DJI",
+          "name": "Djibouti"
+        },
+        {
+          "code": "QAT",
+          "name": "Qatar"
+        },
+        {
+          "code": "TJK",
+          "name": "Tadsjikistan"
+        }
+      ]
+    },
+    {
+      "id": "a02",
+      "category": "Grænser til Tyskland",
+      "countries": [
+        {
+          "code": "AUT",
+          "name": "Østrig"
+        },
+        {
+          "code": "DNK",
+          "name": "Danmark"
+        },
+        {
+          "code": "LUX",
+          "name": "Luxembourg"
+        },
+        {
+          "code": "POL",
+          "name": "Polen"
+        }
+      ]
+    },
+    {
+      "id": "a03",
+      "category": "Har været vært for sommer-OL",
+      "countries": [
+        {
+          "code": "GBR",
+          "name": "Storbritannien"
+        },
+        {
+          "code": "ITA",
+          "name": "Italien"
+        },
+        {
+          "code": "KOR",
+          "name": "Sydkorea"
+        },
+        {
+          "code": "USA",
+          "name": "USA"
+        }
+      ]
+    },
+    {
+      "id": "a04",
+      "category": "Officielt sprog: spansk",
+      "countries": [
+        {
+          "code": "CUB",
+          "name": "Cuba"
+        },
+        {
+          "code": "ECU",
+          "name": "Ecuador"
+        },
+        {
+          "code": "PAN",
+          "name": "Panama"
+        },
+        {
+          "code": "PRY",
+          "name": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "a05",
+      "category": "Hovedstaden starter med M",
+      "countries": [
+        {
+          "code": "MDV",
+          "name": "Maldiverne"
+        },
+        {
+          "code": "MHL",
+          "name": "Marshalløerne"
+        },
+        {
+          "code": "SOM",
+          "name": "Somalia"
+        },
+        {
+          "code": "SWZ",
+          "name": "Eswatini"
+        }
+      ]
+    },
+    {
+      "id": "a06",
+      "category": "Kyst til Det Caribiske Hav",
+      "countries": [
+        {
+          "code": "DOM",
+          "name": "Den Dominikanske Republik"
+        },
+        {
+          "code": "FRA",
+          "name": "Frankrig"
+        },
+        {
+          "code": "HND",
+          "name": "Honduras"
+        },
+        {
+          "code": "JAM",
+          "name": "Jamaica"
+        }
+      ]
+    },
+    {
+      "id": "a07",
+      "category": "Ligger i Sydamerika",
+      "countries": [
+        {
+          "code": "BOL",
+          "name": "Bolivia"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile"
+        },
+        {
+          "code": "PER",
+          "name": "Peru"
+        },
+        {
+          "code": "SUR",
+          "name": "Surinam"
+        }
+      ]
+    },
+    {
+      "id": "a08",
+      "category": "Grænser til Guinea",
+      "countries": [
+        {
+          "code": "CIV",
+          "name": "Elfenbenskysten"
+        },
+        {
+          "code": "GNB",
+          "name": "Guinea-Bissau"
+        },
+        {
+          "code": "SEN",
+          "name": "Senegal"
+        },
+        {
+          "code": "SLE",
+          "name": "Sierra Leone"
+        }
+      ]
+    },
+    {
+      "id": "a09",
+      "category": "Hovedstaden starter med H",
+      "countries": [
+        {
+          "code": "FIN",
+          "name": "Finland"
+        },
+        {
+          "code": "SLB",
+          "name": "Salomonøerne"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam"
+        },
+        {
+          "code": "ZWE",
+          "name": "Zimbabwe"
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "category": "Grænser til Myanmar (Burma)",
+      "countries": [
+        {
+          "code": "BGD",
+          "name": "Bangladesh"
+        },
+        {
+          "code": "IND",
+          "name": "Indien"
+        },
+        {
+          "code": "LAO",
+          "name": "Laos"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand"
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "category": "Har en del af Sahara",
+      "countries": [
+        {
+          "code": "EGY",
+          "name": "Egypten"
+        },
+        {
+          "code": "MAR",
+          "name": "Marokko"
+        },
+        {
+          "code": "MLI",
+          "name": "Mali"
+        },
+        {
+          "code": "TUN",
+          "name": "Tunesien"
+        }
+      ]
+    },
+    {
+      "id": "a12",
+      "category": "Har været vært for vinter-OL",
+      "countries": [
+        {
+          "code": "CAN",
+          "name": "Canada"
+        },
+        {
+          "code": "DEU",
+          "name": "Tyskland"
+        },
+        {
+          "code": "NOR",
+          "name": "Norge"
+        },
+        {
+          "code": "RUS",
+          "name": "Rusland"
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "category": "Landenavnet starter med K",
+      "countries": [
+        {
+          "code": "CPV",
+          "name": "Kap Verde"
+        },
+        {
+          "code": "HRV",
+          "name": "Kroatien"
+        },
+        {
+          "code": "KGZ",
+          "name": "Kirgisistan"
+        },
+        {
+          "code": "KWT",
+          "name": "Kuwait"
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "category": "Grænser til Ukraine",
+      "countries": [
+        {
+          "code": "BLR",
+          "name": "Belarus"
+        },
+        {
+          "code": "HUN",
+          "name": "Ungarn"
+        },
+        {
+          "code": "ROU",
+          "name": "Rumænien"
+        },
+        {
+          "code": "SVK",
+          "name": "Slovakiet"
+        }
+      ]
+    },
+    {
+      "id": "a15",
+      "category": "Har en del af Sahara",
+      "countries": [
+        {
+          "code": "EGY",
+          "name": "Egypten"
+        },
+        {
+          "code": "LBY",
+          "name": "Libyen"
+        },
+        {
+          "code": "MRT",
+          "name": "Mauretanien"
+        },
+        {
+          "code": "NER",
+          "name": "Niger"
+        }
+      ]
+    },
+    {
+      "id": "a16",
+      "category": "Officielt sprog: fransk",
+      "countries": [
+        {
+          "code": "COM",
+          "name": "Comorerne"
+        },
+        {
+          "code": "GIN",
+          "name": "Guinea"
+        },
+        {
+          "code": "HTI",
+          "name": "Haiti"
+        },
+        {
+          "code": "TGO",
+          "name": "Togo"
+        }
+      ]
+    },
+    {
+      "id": "a17",
+      "category": "Hovedstaden starter med B",
+      "countries": [
+        {
+          "code": "BLZ",
+          "name": "Belize"
+        },
+        {
+          "code": "BRB",
+          "name": "Barbados"
+        },
+        {
+          "code": "GMB",
+          "name": "Gambia"
+        },
+        {
+          "code": "KNA",
+          "name": "Saint Kitts og Nevis"
+        }
+      ]
+    },
+    {
+      "id": "a18",
+      "category": "Grænser til Den Demokratiske Republik Congo",
+      "countries": [
+        {
+          "code": "BDI",
+          "name": "Burundi"
+        },
+        {
+          "code": "TZA",
+          "name": "Tanzania"
+        },
+        {
+          "code": "UGA",
+          "name": "Uganda"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia"
+        }
+      ]
+    },
+    {
+      "id": "a19",
+      "category": "Landenavnet slutter på EN",
+      "countries": [
+        {
+          "code": "BGR",
+          "name": "Bulgarien"
+        },
+        {
+          "code": "ESP",
+          "name": "Spanien"
+        },
+        {
+          "code": "FSM",
+          "name": "Mikronesien"
+        },
+        {
+          "code": "VAT",
+          "name": "Vatikanstaten"
+        }
+      ]
+    },
+    {
+      "id": "a20",
+      "category": "Kyst til Østersøen",
+      "countries": [
+        {
+          "code": "DNK",
+          "name": "Danmark"
+        },
+        {
+          "code": "EST",
+          "name": "Estland"
+        },
+        {
+          "code": "LVA",
+          "name": "Letland"
+        },
+        {
+          "code": "SWE",
+          "name": "Sverige"
+        }
+      ]
+    },
+    {
+      "id": "a21",
+      "category": "Hovedstaden starter med N",
+      "countries": [
+        {
+          "code": "BHS",
+          "name": "Bahamas"
+        },
+        {
+          "code": "KEN",
+          "name": "Kenya"
+        },
+        {
+          "code": "MMR",
+          "name": "Myanmar (Burma)"
+        },
+        {
+          "code": "PLW",
+          "name": "Palau"
+        }
+      ]
+    },
+    {
+      "id": "a22",
+      "category": "Kyst til Det Caribiske Hav",
+      "countries": [
+        {
+          "code": "ATG",
+          "name": "Antigua og Barbuda"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia"
+        },
+        {
+          "code": "CRI",
+          "name": "Costa Rica"
+        },
+        {
+          "code": "MEX",
+          "name": "Mexico"
+        }
+      ]
+    },
+    {
+      "id": "a23",
+      "category": "Grænser til Zambia",
+      "countries": [
+        {
+          "code": "AGO",
+          "name": "Angola"
+        },
+        {
+          "code": "BWA",
+          "name": "Botswana"
+        },
+        {
+          "code": "MOZ",
+          "name": "Mozambique"
+        },
+        {
+          "code": "NAM",
+          "name": "Namibia"
+        }
+      ]
+    },
+    {
+      "id": "a24",
+      "category": "Har en del af Sahara",
+      "countries": [
+        {
+          "code": "DZA",
+          "name": "Algeriet"
+        },
+        {
+          "code": "LBY",
+          "name": "Libyen"
+        },
+        {
+          "code": "MAR",
+          "name": "Marokko"
+        },
+        {
+          "code": "SDN",
+          "name": "Sudan"
+        }
+      ]
+    },
+    {
+      "id": "a25",
+      "category": "Hovedstaden slutter på N",
+      "countries": [
+        {
+          "code": "BRN",
+          "name": "Brunei"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan"
+        },
+        {
+          "code": "NRU",
+          "name": "Nauru"
+        },
+        {
+          "code": "TTO",
+          "name": "Trinidad og Tobago"
+        }
+      ]
+    },
+    {
+      "id": "a26",
+      "category": "Kyst til Det Kaspiske Hav",
+      "countries": [
+        {
+          "code": "AZE",
+          "name": "Aserbajdsjan"
+        },
+        {
+          "code": "KAZ",
+          "name": "Kasakhstan"
+        },
+        {
+          "code": "RUS",
+          "name": "Rusland"
+        },
+        {
+          "code": "TKM",
+          "name": "Turkmenistan"
+        }
+      ]
+    },
+    {
+      "id": "a27",
+      "category": "Grænser til Brasilien",
+      "countries": [
+        {
+          "code": "ARG",
+          "name": "Argentina"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia"
+        },
+        {
+          "code": "URY",
+          "name": "Uruguay"
+        },
+        {
+          "code": "VEN",
+          "name": "Venezuela"
+        }
+      ]
+    },
+    {
+      "id": "a28",
+      "category": "Krydser den nordlige vendekreds",
+      "countries": [
+        {
+          "code": "CHN",
+          "name": "Kina"
+        },
+        {
+          "code": "MRT",
+          "name": "Mauretanien"
+        },
+        {
+          "code": "OMN",
+          "name": "Oman"
+        },
+        {
+          "code": "TCD",
+          "name": "Tchad"
+        }
+      ]
+    },
+    {
+      "id": "a29",
+      "category": "Landenavnet slutter på AN",
+      "countries": [
+        {
+          "code": "BTN",
+          "name": "Bhutan"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan"
+        },
+        {
+          "code": "KAZ",
+          "name": "Kasakhstan"
+        },
+        {
+          "code": "UZB",
+          "name": "Usbekistan"
+        }
+      ]
+    },
+    {
+      "id": "a30",
+      "category": "Grænser til Uganda",
+      "countries": [
+        {
+          "code": "COD",
+          "name": "Den Demokratiske Republik Congo"
+        },
+        {
+          "code": "KEN",
+          "name": "Kenya"
+        },
+        {
+          "code": "RWA",
+          "name": "Rwanda"
+        },
+        {
+          "code": "TZA",
+          "name": "Tanzania"
+        }
+      ]
+    },
+    {
+      "id": "a31",
+      "category": "Krydser den nordlige polarcirkel",
+      "countries": [
+        {
+          "code": "FIN",
+          "name": "Finland"
+        },
+        {
+          "code": "ISL",
+          "name": "Island"
+        },
+        {
+          "code": "NOR",
+          "name": "Norge"
+        },
+        {
+          "code": "SWE",
+          "name": "Sverige"
+        }
+      ]
+    },
+    {
+      "id": "a32",
+      "category": "Hovedstaden slutter på N",
+      "countries": [
+        {
+          "code": "ARM",
+          "name": "Armenien"
+        },
+        {
+          "code": "CHE",
+          "name": "Schweiz"
+        },
+        {
+          "code": "EST",
+          "name": "Estland"
+        },
+        {
+          "code": "VCT",
+          "name": "Saint Vincent og Grenadinerne"
+        }
+      ]
+    },
+    {
+      "id": "a33",
+      "category": "Landenavnet starter med K",
+      "countries": [
+        {
+          "code": "CHN",
+          "name": "Kina"
+        },
+        {
+          "code": "CPV",
+          "name": "Kap Verde"
+        },
+        {
+          "code": "KGZ",
+          "name": "Kirgisistan"
+        },
+        {
+          "code": "KIR",
+          "name": "Kiribati"
+        }
+      ]
+    },
+    {
+      "id": "a34",
+      "category": "Grænser til Saudi-Arabien",
+      "countries": [
+        {
+          "code": "ARE",
+          "name": "De Forenede Arabiske Emirater"
+        },
+        {
+          "code": "IRQ",
+          "name": "Irak"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan"
+        },
+        {
+          "code": "YEM",
+          "name": "Yemen"
+        }
+      ]
+    },
+    {
+      "id": "a35",
+      "category": "Halvmåne på flaget",
+      "countries": [
+        {
+          "code": "MDA",
+          "name": "Moldova"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan"
+        },
+        {
+          "code": "SGP",
+          "name": "Singapore"
+        },
+        {
+          "code": "TUR",
+          "name": "Tyrkiet"
+        }
+      ]
+    },
+    {
+      "id": "a36",
+      "category": "Ligger i Sydamerika",
+      "countries": [
+        {
+          "code": "BRA",
+          "name": "Brasilien"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile"
+        },
+        {
+          "code": "GUY",
+          "name": "Guyana"
+        },
+        {
+          "code": "PRY",
+          "name": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "a37",
+      "category": "Hovedstaden har en vokal først",
+      "countries": [
+        {
+          "code": "AND",
+          "name": "Andorra"
+        },
+        {
+          "code": "BFA",
+          "name": "Burkina Faso"
+        },
+        {
+          "code": "CMR",
+          "name": "Cameroun"
+        },
+        {
+          "code": "WSM",
+          "name": "Samoa"
+        }
+      ]
+    },
+    {
+      "id": "a38",
+      "category": "Grænser til Colombia",
+      "countries": [
+        {
+          "code": "ECU",
+          "name": "Ecuador"
+        },
+        {
+          "code": "PAN",
+          "name": "Panama"
+        },
+        {
+          "code": "PER",
+          "name": "Peru"
+        },
+        {
+          "code": "VEN",
+          "name": "Venezuela"
+        }
+      ]
+    },
+    {
+      "id": "a39",
+      "category": "Har været vært for vinter-OL",
+      "countries": [
+        {
+          "code": "AUT",
+          "name": "Østrig"
+        },
+        {
+          "code": "BIH",
+          "name": "Bosnien-Hercegovina"
+        },
+        {
+          "code": "FRA",
+          "name": "Frankrig"
+        },
+        {
+          "code": "ITA",
+          "name": "Italien"
+        }
+      ]
+    },
+    {
+      "id": "a40",
+      "category": "Krydser den sydlige vendekreds",
+      "countries": [
+        {
+          "code": "ARG",
+          "name": "Argentina"
+        },
+        {
+          "code": "AUS",
+          "name": "Australien"
+        },
+        {
+          "code": "BWA",
+          "name": "Botswana"
+        },
+        {
+          "code": "ZAF",
+          "name": "Sydafrika"
+        }
+      ]
+    },
+    {
+      "id": "a41",
+      "category": "Landenavnet slutter på AN",
+      "countries": [
+        {
+          "code": "AFG",
+          "name": "Afghanistan"
+        },
+        {
+          "code": "OMN",
+          "name": "Oman"
+        },
+        {
+          "code": "SDN",
+          "name": "Sudan"
+        },
+        {
+          "code": "SSD",
+          "name": "Sydsudan"
+        }
+      ]
+    },
+    {
+      "id": "a42",
+      "category": "Grænser til Brasilien",
+      "countries": [
+        {
+          "code": "BOL",
+          "name": "Bolivia"
+        },
+        {
+          "code": "SUR",
+          "name": "Surinam"
+        },
+        {
+          "code": "URY",
+          "name": "Uruguay"
+        },
+        {
+          "code": "VEN",
+          "name": "Venezuela"
+        }
+      ]
+    },
+    {
+      "id": "a43",
+      "category": "Halvmåne på flaget",
+      "countries": [
+        {
+          "code": "BRN",
+          "name": "Brunei"
+        },
+        {
+          "code": "MDA",
+          "name": "Moldova"
+        },
+        {
+          "code": "MDV",
+          "name": "Maldiverne"
+        },
+        {
+          "code": "MYS",
+          "name": "Malaysia"
+        }
+      ]
+    },
+    {
+      "id": "a44",
+      "category": "Krydser den nordlige polarcirkel",
+      "countries": [
+        {
+          "code": "CAN",
+          "name": "Canada"
+        },
+        {
+          "code": "FIN",
+          "name": "Finland"
+        },
+        {
+          "code": "ISL",
+          "name": "Island"
+        },
+        {
+          "code": "USA",
+          "name": "USA"
+        }
+      ]
+    },
+    {
+      "id": "a45",
+      "category": "Landenavnet slutter på AN",
+      "countries": [
+        {
+          "code": "AFG",
+          "name": "Afghanistan"
+        },
+        {
+          "code": "IRN",
+          "name": "Iran"
+        },
+        {
+          "code": "SSD",
+          "name": "Sydsudan"
+        },
+        {
+          "code": "UZB",
+          "name": "Usbekistan"
+        }
+      ]
+    },
+    {
+      "id": "a46",
+      "category": "Kyst til Middelhavet",
+      "countries": [
+        {
+          "code": "ISR",
+          "name": "Israel"
+        },
+        {
+          "code": "PSE",
+          "name": "Palæstina"
+        },
+        {
+          "code": "SVN",
+          "name": "Slovenien"
+        },
+        {
+          "code": "SYR",
+          "name": "Syrien"
+        }
+      ]
+    },
+    {
+      "id": "a47",
+      "category": "Valuta med dollar i navnet",
+      "countries": [
+        {
+          "code": "FJI",
+          "name": "Fiji"
+        },
+        {
+          "code": "KHM",
+          "name": "Cambodja"
+        },
+        {
+          "code": "TLS",
+          "name": "Østtimor"
+        },
+        {
+          "code": "TUV",
+          "name": "Tuvalu"
+        }
+      ]
+    },
+    {
+      "id": "a48",
+      "category": "Ligger i Sydamerika",
+      "countries": [
+        {
+          "code": "BOL",
+          "name": "Bolivia"
+        },
+        {
+          "code": "BRA",
+          "name": "Brasilien"
+        },
+        {
+          "code": "CHL",
+          "name": "Chile"
+        },
+        {
+          "code": "COL",
+          "name": "Colombia"
+        }
+      ]
+    },
+    {
+      "id": "a49",
+      "category": "Hovedstaden starter med V",
+      "countries": [
+        {
+          "code": "LIE",
+          "name": "Liechtenstein"
+        },
+        {
+          "code": "LTU",
+          "name": "Litauen"
+        },
+        {
+          "code": "SYC",
+          "name": "Seychellerne"
+        },
+        {
+          "code": "VAT",
+          "name": "Vatikanstaten"
+        }
+      ]
+    },
+    {
+      "id": "a50",
+      "category": "Grænser til Burkina Faso",
+      "countries": [
+        {
+          "code": "BEN",
+          "name": "Benin"
+        },
+        {
+          "code": "CIV",
+          "name": "Elfenbenskysten"
+        },
+        {
+          "code": "GHA",
+          "name": "Ghana"
+        },
+        {
+          "code": "MLI",
+          "name": "Mali"
+        }
+      ]
+    },
+    {
+      "id": "a51",
+      "category": "Krydser den nordlige polarcirkel",
+      "countries": [
+        {
+          "code": "CAN",
+          "name": "Canada"
+        },
+        {
+          "code": "RUS",
+          "name": "Rusland"
+        },
+        {
+          "code": "SWE",
+          "name": "Sverige"
+        },
+        {
+          "code": "USA",
+          "name": "USA"
+        }
+      ]
+    },
+    {
+      "id": "a52",
+      "category": "Halvmåne på flaget",
+      "countries": [
+        {
+          "code": "COM",
+          "name": "Comorerne"
+        },
+        {
+          "code": "DZA",
+          "name": "Algeriet"
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan"
+        },
+        {
+          "code": "TUN",
+          "name": "Tunesien"
+        }
+      ]
+    },
+    {
+      "id": "a53",
+      "category": "Hovedstaden starter med P",
+      "countries": [
+        {
+          "code": "HTI",
+          "name": "Haiti"
+        },
+        {
+          "code": "MUS",
+          "name": "Mauritius"
+        },
+        {
+          "code": "PNG",
+          "name": "Papua Ny Guinea"
+        },
+        {
+          "code": "PRK",
+          "name": "Nordkorea"
+        }
+      ]
+    },
+    {
+      "id": "a54",
+      "category": "Grænser til Polen",
+      "countries": [
+        {
+          "code": "BLR",
+          "name": "Belarus"
+        },
+        {
+          "code": "LTU",
+          "name": "Litauen"
+        },
+        {
+          "code": "SVK",
+          "name": "Slovakiet"
+        },
+        {
+          "code": "UKR",
+          "name": "Ukraine"
+        }
+      ]
+    },
+    {
+      "id": "a55",
+      "category": "Har vundet VM i herrefodbold",
+      "countries": [
+        {
+          "code": "ARG",
+          "name": "Argentina"
+        },
+        {
+          "code": "BRA",
+          "name": "Brasilien"
+        },
+        {
+          "code": "GBR",
+          "name": "Storbritannien"
+        },
+        {
+          "code": "URY",
+          "name": "Uruguay"
+        }
+      ]
+    },
+    {
+      "id": "a56",
+      "category": "Kyst til Middelhavet",
+      "countries": [
+        {
+          "code": "CYP",
+          "name": "Cypern"
+        },
+        {
+          "code": "LBN",
+          "name": "Libanon"
+        },
+        {
+          "code": "MCO",
+          "name": "Monaco"
+        },
+        {
+          "code": "MLT",
+          "name": "Malta"
+        }
+      ]
+    },
+    {
+      "id": "a57",
+      "category": "Hovedstaden starter med V",
+      "countries": [
+        {
+          "code": "LAO",
+          "name": "Laos"
+        },
+        {
+          "code": "LIE",
+          "name": "Liechtenstein"
+        },
+        {
+          "code": "MLT",
+          "name": "Malta"
+        },
+        {
+          "code": "VAT",
+          "name": "Vatikanstaten"
+        }
+      ]
+    },
+    {
+      "id": "a58",
+      "category": "Kyst til Østersøen",
+      "countries": [
+        {
+          "code": "DEU",
+          "name": "Tyskland"
+        },
+        {
+          "code": "FIN",
+          "name": "Finland"
+        },
+        {
+          "code": "LVA",
+          "name": "Letland"
+        },
+        {
+          "code": "POL",
+          "name": "Polen"
+        }
+      ]
+    },
+    {
+      "id": "a59",
+      "category": "Ligger i Oceanien",
+      "countries": [
+        {
+          "code": "FSM",
+          "name": "Mikronesien"
+        },
+        {
+          "code": "SLB",
+          "name": "Salomonøerne"
+        },
+        {
+          "code": "TON",
+          "name": "Tonga"
+        },
+        {
+          "code": "WSM",
+          "name": "Samoa"
+        }
+      ]
+    },
+    {
+      "id": "a60",
+      "category": "Officielt sprog: fransk",
+      "countries": [
+        {
+          "code": "BEL",
+          "name": "Belgien"
+        },
+        {
+          "code": "COG",
+          "name": "Republikken Congo"
+        },
+        {
+          "code": "LUX",
+          "name": "Luxembourg"
+        },
+        {
+          "code": "MDG",
+          "name": "Madagaskar"
+        }
+      ]
+    },
+    {
+      "id": "a61",
+      "category": "Hovedstaden starter med S",
+      "countries": [
+        {
+          "code": "LKA",
+          "name": "Sri Lanka"
+        },
+        {
+          "code": "MKD",
+          "name": "Nordmakedonien"
+        },
+        {
+          "code": "SMR",
+          "name": "San Marino"
+        },
+        {
+          "code": "STP",
+          "name": "São Tomé og Príncipe"
+        }
+      ]
+    },
+    {
+      "id": "a62",
+      "category": "Kyst til Sortehavet",
+      "countries": [
+        {
+          "code": "GEO",
+          "name": "Georgien"
+        },
+        {
+          "code": "ROU",
+          "name": "Rumænien"
+        },
+        {
+          "code": "TUR",
+          "name": "Tyrkiet"
+        },
+        {
+          "code": "UKR",
+          "name": "Ukraine"
+        }
+      ]
+    },
+    {
+      "id": "a63",
+      "category": "Har været vært for vinter-OL",
+      "countries": [
+        {
+          "code": "CHN",
+          "name": "Kina"
+        },
+        {
+          "code": "ITA",
+          "name": "Italien"
+        },
+        {
+          "code": "JPN",
+          "name": "Japan"
+        },
+        {
+          "code": "NOR",
+          "name": "Norge"
+        }
+      ]
+    },
+    {
+      "id": "a64",
+      "category": "Officielt sprog: fransk",
+      "countries": [
+        {
+          "code": "CAF",
+          "name": "Den Centralafrikanske Republik"
+        },
+        {
+          "code": "GAB",
+          "name": "Gabon"
+        },
+        {
+          "code": "GNQ",
+          "name": "Ækvatorialguinea"
+        },
+        {
+          "code": "VUT",
+          "name": "Vanuatu"
+        }
+      ]
+    },
+    {
+      "id": "a65",
+      "category": "Dansk landenavn slutter på -land",
+      "countries": [
+        {
+          "code": "IRL",
+          "name": "Irland"
+        },
+        {
+          "code": "ISL",
+          "name": "Island"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand"
+        }
+      ]
+    },
+    {
+      "id": "a66",
+      "category": "Grænser til Irak",
+      "countries": [
+        {
+          "code": "IRN",
+          "name": "Iran"
+        },
+        {
+          "code": "JOR",
+          "name": "Jordan"
+        },
+        {
+          "code": "KWT",
+          "name": "Kuwait"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi-Arabien"
+        }
+      ]
+    },
+    {
+      "id": "a67",
+      "category": "Kyst til Middelhavet",
+      "countries": [
+        {
+          "code": "ALB",
+          "name": "Albanien"
+        },
+        {
+          "code": "BIH",
+          "name": "Bosnien-Hercegovina"
+        },
+        {
+          "code": "HRV",
+          "name": "Kroatien"
+        },
+        {
+          "code": "MNE",
+          "name": "Montenegro"
+        }
+      ]
+    },
+    {
+      "id": "a68",
+      "category": "Hovedstaden starter med M",
+      "countries": [
+        {
+          "code": "BHR",
+          "name": "Bahrain"
+        },
+        {
+          "code": "LBR",
+          "name": "Liberia"
+        },
+        {
+          "code": "LSO",
+          "name": "Lesotho"
+        },
+        {
+          "code": "PHL",
+          "name": "Filippinerne"
+        }
+      ]
+    },
+    {
+      "id": "a69",
+      "category": "Hovedstaden slutter på N",
+      "countries": [
+        {
+          "code": "CHE",
+          "name": "Schweiz"
+        },
+        {
+          "code": "GRC",
+          "name": "Grækenland"
+        },
+        {
+          "code": "IRL",
+          "name": "Irland"
+        },
+        {
+          "code": "PRT",
+          "name": "Portugal"
+        }
+      ]
+    },
+    {
+      "id": "a70",
+      "category": "Kyst til Det Caribiske Hav",
+      "countries": [
+        {
+          "code": "CRI",
+          "name": "Costa Rica"
+        },
+        {
+          "code": "DOM",
+          "name": "Den Dominikanske Republik"
+        },
+        {
+          "code": "GTM",
+          "name": "Guatemala"
+        },
+        {
+          "code": "HND",
+          "name": "Honduras"
+        }
+      ]
+    },
+    {
+      "id": "a71",
+      "category": "Grænser til Irak",
+      "countries": [
+        {
+          "code": "KWT",
+          "name": "Kuwait"
+        },
+        {
+          "code": "SAU",
+          "name": "Saudi-Arabien"
+        },
+        {
+          "code": "SYR",
+          "name": "Syrien"
+        },
+        {
+          "code": "TUR",
+          "name": "Tyrkiet"
+        }
+      ]
+    },
+    {
+      "id": "a72",
+      "category": "Valuta med dollar i navnet",
+      "countries": [
+        {
+          "code": "FJI",
+          "name": "Fiji"
+        },
+        {
+          "code": "NAM",
+          "name": "Namibia"
+        },
+        {
+          "code": "SGP",
+          "name": "Singapore"
+        },
+        {
+          "code": "SLV",
+          "name": "El Salvador"
+        }
+      ]
+    },
+    {
+      "id": "a73",
+      "category": "Landenavnet starter med A",
+      "countries": [
+        {
+          "code": "AGO",
+          "name": "Angola"
+        },
+        {
+          "code": "ALB",
+          "name": "Albanien"
+        },
+        {
+          "code": "ARM",
+          "name": "Armenien"
+        },
+        {
+          "code": "AZE",
+          "name": "Aserbajdsjan"
+        }
+      ]
+    },
+    {
+      "id": "a74",
+      "category": "Grænser til Belarus",
+      "countries": [
+        {
+          "code": "LTU",
+          "name": "Litauen"
+        },
+        {
+          "code": "LVA",
+          "name": "Letland"
+        },
+        {
+          "code": "POL",
+          "name": "Polen"
+        },
+        {
+          "code": "UKR",
+          "name": "Ukraine"
+        }
+      ]
+    },
+    {
+      "id": "a75",
+      "category": "Hovedstaden har to ens bogstaver i træk",
+      "countries": [
+        {
+          "code": "BEL",
+          "name": "Belgien"
+        },
+        {
+          "code": "ETH",
+          "name": "Etiopien"
+        },
+        {
+          "code": "GNB",
+          "name": "Guinea-Bissau"
+        },
+        {
+          "code": "KNA",
+          "name": "Saint Kitts og Nevis"
+        }
+      ]
+    },
+    {
+      "id": "a76",
+      "category": "Ligger i Oceanien",
+      "countries": [
+        {
+          "code": "MHL",
+          "name": "Marshalløerne"
+        },
+        {
+          "code": "PLW",
+          "name": "Palau"
+        },
+        {
+          "code": "TLS",
+          "name": "Østtimor"
+        },
+        {
+          "code": "TUV",
+          "name": "Tuvalu"
+        }
+      ]
+    },
+    {
+      "id": "a77",
+      "category": "Hovedstaden starter med C",
+      "countries": [
+        {
+          "code": "EGY",
+          "name": "Egypten"
+        },
+        {
+          "code": "GIN",
+          "name": "Guinea"
+        },
+        {
+          "code": "GNQ",
+          "name": "Ækvatorialguinea"
+        },
+        {
+          "code": "VEN",
+          "name": "Venezuela"
+        }
+      ]
+    },
+    {
+      "id": "a78",
+      "category": "Ingen havkyst",
+      "countries": [
+        {
+          "code": "CZE",
+          "name": "Tjekkiet"
+        },
+        {
+          "code": "MKD",
+          "name": "Nordmakedonien"
+        },
+        {
+          "code": "MWI",
+          "name": "Malawi"
+        },
+        {
+          "code": "SRB",
+          "name": "Serbien"
+        }
+      ]
+    },
+    {
+      "id": "a79",
+      "category": "Landenavnet starter med K",
+      "countries": [
+        {
+          "code": "CHN",
+          "name": "Kina"
+        },
+        {
+          "code": "HRV",
+          "name": "Kroatien"
+        },
+        {
+          "code": "KEN",
+          "name": "Kenya"
+        },
+        {
+          "code": "KWT",
+          "name": "Kuwait"
+        }
+      ]
+    },
+    {
+      "id": "a80",
+      "category": "Valuta med dollar i navnet",
+      "countries": [
+        {
+          "code": "BLZ",
+          "name": "Belize"
+        },
+        {
+          "code": "GRD",
+          "name": "Grenada"
+        },
+        {
+          "code": "NZL",
+          "name": "New Zealand"
+        },
+        {
+          "code": "SLV",
+          "name": "El Salvador"
+        }
+      ]
+    },
+    {
+      "id": "a81",
+      "category": "Dansk landenavn slutter på -stan",
+      "countries": [
+        {
+          "code": "KAZ",
+          "name": "Kasakhstan"
+        },
+        {
+          "code": "KGZ",
+          "name": "Kirgisistan"
+        },
+        {
+          "code": "TJK",
+          "name": "Tadsjikistan"
+        },
+        {
+          "code": "TKM",
+          "name": "Turkmenistan"
+        }
+      ]
+    },
+    {
+      "id": "a82",
+      "category": "Grænser til Mali",
+      "countries": [
+        {
+          "code": "BFA",
+          "name": "Burkina Faso"
+        },
+        {
+          "code": "GIN",
+          "name": "Guinea"
+        },
+        {
+          "code": "MRT",
+          "name": "Mauretanien"
+        },
+        {
+          "code": "SEN",
+          "name": "Senegal"
+        }
+      ]
+    },
+    {
+      "id": "a83",
+      "category": "Officielt sprog: spansk",
+      "countries": [
+        {
+          "code": "CRI",
+          "name": "Costa Rica"
+        },
+        {
+          "code": "CUB",
+          "name": "Cuba"
+        },
+        {
+          "code": "GTM",
+          "name": "Guatemala"
+        },
+        {
+          "code": "NIC",
+          "name": "Nicaragua"
+        }
+      ]
+    },
+    {
+      "id": "a84",
+      "category": "Euro som officiel valuta",
+      "countries": [
+        {
+          "code": "BGR",
+          "name": "Bulgarien"
+        },
+        {
+          "code": "CYP",
+          "name": "Cypern"
+        },
+        {
+          "code": "MCO",
+          "name": "Monaco"
+        },
+        {
+          "code": "MNE",
+          "name": "Montenegro"
+        }
+      ]
+    },
+    {
+      "id": "a85",
+      "category": "Hovedstaden starter med A",
+      "countries": [
+        {
+          "code": "AND",
+          "name": "Andorra"
+        },
+        {
+          "code": "ARE",
+          "name": "De Forenede Arabiske Emirater"
+        },
+        {
+          "code": "GRC",
+          "name": "Grækenland"
+        },
+        {
+          "code": "NGA",
+          "name": "Nigeria"
+        }
+      ]
+    },
+    {
+      "id": "a86",
+      "category": "Kyst til Østersøen",
+      "countries": [
+        {
+          "code": "DEU",
+          "name": "Tyskland"
+        },
+        {
+          "code": "DNK",
+          "name": "Danmark"
+        },
+        {
+          "code": "EST",
+          "name": "Estland"
+        },
+        {
+          "code": "LTU",
+          "name": "Litauen"
+        }
+      ]
+    },
+    {
+      "id": "a87",
+      "category": "Krydser den sydlige vendekreds",
+      "countries": [
+        {
+          "code": "BWA",
+          "name": "Botswana"
+        },
+        {
+          "code": "MOZ",
+          "name": "Mozambique"
+        },
+        {
+          "code": "NAM",
+          "name": "Namibia"
+        },
+        {
+          "code": "ZAF",
+          "name": "Sydafrika"
+        }
+      ]
+    },
+    {
+      "id": "a88",
+      "category": "Ligger i Oceanien",
+      "countries": [
+        {
+          "code": "KIR",
+          "name": "Kiribati"
+        },
+        {
+          "code": "PLW",
+          "name": "Palau"
+        },
+        {
+          "code": "PNG",
+          "name": "Papua Ny Guinea"
+        },
+        {
+          "code": "TLS",
+          "name": "Østtimor"
+        }
+      ]
+    },
+    {
+      "id": "a89",
+      "category": "Landenavnet slutter på IA",
+      "countries": [
+        {
+          "code": "GMB",
+          "name": "Gambia"
+        },
+        {
+          "code": "LCA",
+          "name": "Saint Lucia"
+        },
+        {
+          "code": "MYS",
+          "name": "Malaysia"
+        },
+        {
+          "code": "ZMB",
+          "name": "Zambia"
+        }
+      ]
+    },
+    {
+      "id": "a90",
+      "category": "Grænser til Laos",
+      "countries": [
+        {
+          "code": "CHN",
+          "name": "Kina"
+        },
+        {
+          "code": "KHM",
+          "name": "Cambodja"
+        },
+        {
+          "code": "THA",
+          "name": "Thailand"
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam"
+        }
+      ]
+    },
+    {
+      "id": "a91",
+      "category": "Hovedstaden starter med N",
+      "countries": [
+        {
+          "code": "BHS",
+          "name": "Bahamas"
+        },
+        {
+          "code": "IND",
+          "name": "Indien"
+        },
+        {
+          "code": "NER",
+          "name": "Niger"
+        },
+        {
+          "code": "TCD",
+          "name": "Tchad"
+        }
+      ]
+    },
+    {
+      "id": "a92",
+      "category": "Har vundet VM i herrefodbold",
+      "countries": [
+        {
+          "code": "ESP",
+          "name": "Spanien"
+        },
+        {
+          "code": "FRA",
+          "name": "Frankrig"
+        },
+        {
+          "code": "GBR",
+          "name": "Storbritannien"
+        },
+        {
+          "code": "ITA",
+          "name": "Italien"
+        }
+      ]
+    },
+    {
+      "id": "a93",
+      "category": "Landenavnet har en vokal først",
+      "countries": [
+        {
+          "code": "ATG",
+          "name": "Antigua og Barbuda"
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesien"
+        },
+        {
+          "code": "IND",
+          "name": "Indien"
+        },
+        {
+          "code": "SLV",
+          "name": "El Salvador"
+        }
+      ]
+    },
+    {
+      "id": "a94",
+      "category": "Ingen havkyst",
+      "countries": [
+        {
+          "code": "CZE",
+          "name": "Tjekkiet"
+        },
+        {
+          "code": "RWA",
+          "name": "Rwanda"
+        },
+        {
+          "code": "SMR",
+          "name": "San Marino"
+        },
+        {
+          "code": "ZWE",
+          "name": "Zimbabwe"
+        }
+      ]
+    },
+    {
+      "id": "a95",
+      "category": "Officielt sprog: arabisk",
+      "countries": [
+        {
+          "code": "DJI",
+          "name": "Djibouti"
+        },
+        {
+          "code": "LBN",
+          "name": "Libanon"
+        },
+        {
+          "code": "QAT",
+          "name": "Qatar"
+        },
+        {
+          "code": "SOM",
+          "name": "Somalia"
+        }
+      ]
+    },
+    {
+      "id": "a96",
+      "category": "Kors på flaget",
+      "countries": [
+        {
+          "code": "DMA",
+          "name": "Dominica"
+        },
+        {
+          "code": "DOM",
+          "name": "Den Dominikanske Republik"
+        },
+        {
+          "code": "GEO",
+          "name": "Georgien"
+        },
+        {
+          "code": "TON",
+          "name": "Tonga"
+        }
+      ]
     }
   ],
   "boards": [
@@ -1125,6 +3237,150 @@
       "27",
       "33",
       "42"
+    ],
+    [
+      "a01",
+      "a02",
+      "a03",
+      "a04"
+    ],
+    [
+      "a05",
+      "a06",
+      "a07",
+      "a08"
+    ],
+    [
+      "a09",
+      "a10",
+      "a11",
+      "a12"
+    ],
+    [
+      "a13",
+      "a14",
+      "a15",
+      "a16"
+    ],
+    [
+      "a17",
+      "a18",
+      "a19",
+      "a20"
+    ],
+    [
+      "a21",
+      "a22",
+      "a23",
+      "a24"
+    ],
+    [
+      "a25",
+      "a26",
+      "a27",
+      "a28"
+    ],
+    [
+      "a29",
+      "a30",
+      "a31",
+      "a32"
+    ],
+    [
+      "a33",
+      "a34",
+      "a35",
+      "a36"
+    ],
+    [
+      "a37",
+      "a38",
+      "a39",
+      "a40"
+    ],
+    [
+      "a41",
+      "a42",
+      "a43",
+      "a44"
+    ],
+    [
+      "a45",
+      "a46",
+      "a47",
+      "a48"
+    ],
+    [
+      "a49",
+      "a50",
+      "a51",
+      "a52"
+    ],
+    [
+      "a53",
+      "a54",
+      "a55",
+      "a56"
+    ],
+    [
+      "a57",
+      "a58",
+      "a59",
+      "a60"
+    ],
+    [
+      "a61",
+      "a62",
+      "a63",
+      "a64"
+    ],
+    [
+      "a65",
+      "a66",
+      "a67",
+      "a68"
+    ],
+    [
+      "a69",
+      "a70",
+      "a71",
+      "a72"
+    ],
+    [
+      "a73",
+      "a74",
+      "a75",
+      "a76"
+    ],
+    [
+      "a77",
+      "a78",
+      "a79",
+      "a80"
+    ],
+    [
+      "a81",
+      "a82",
+      "a83",
+      "a84"
+    ],
+    [
+      "a85",
+      "a86",
+      "a87",
+      "a88"
+    ],
+    [
+      "a89",
+      "a90",
+      "a91",
+      "a92"
+    ],
+    [
+      "a93",
+      "a94",
+      "a95",
+      "a96"
     ]
   ]
 }

@@ -25,7 +25,9 @@ export const connectionsRound = {
       grid.querySelectorAll('button').forEach(button=>{button.disabled=!available;});
     }
     function paint() {
-      if(!state)return;
+      if (!state) return;
+      const previousGroups = solved.childElementCount;
+      const focused = grid.contains(document.activeElement) ? document.activeElement.textContent : null;
       const done=new Set(state.groups.filter(g=>g.player_id).flatMap(g=>g.countries.map(c=>c.code)));
       const active=state.players.find(p=>p.id===state.turn_player);
       if (state.last_attempt) {
@@ -44,8 +46,16 @@ export const connectionsRound = {
       }));
       grid.replaceChildren(...state.cards.filter(card=>!done.has(card.code) && state.phase==='guessing').map(card=>{
         const button=document.createElement('button');button.type='button';button.className='connections-card';button.textContent=card.name;button.setAttribute('aria-pressed',String(selected.has(card.code)));
-        button.addEventListener('click',()=>{if(selected.has(card.code))selected.delete(card.code);else if(selected.size<4)selected.add(card.code);paint();});return button;
+        button.addEventListener('click', () => {
+          if (selected.has(card.code)) selected.delete(card.code);
+          else if (selected.size < 4) selected.add(card.code);
+          button.setAttribute('aria-pressed', String(selected.has(card.code)));
+          tick();
+        });
+        return button;
       }));
+      for (const group of [...solved.children].slice(previousGroups)) group.classList.add('is-new');
+      if (focused) [...grid.children].find(button => button.textContent === focused)?.focus({ preventScroll: true });
       submit.hidden=state.phase!=='guessing';giveUp.hidden=state.phase!=='guessing';tick();
     }
     submit.addEventListener('click',async()=>{

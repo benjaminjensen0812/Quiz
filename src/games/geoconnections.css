@@ -20,3 +20,9 @@
 .connections-card { transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease; }
 .connections-card:not(:disabled):active { transform: scale(.98); }
 @media (prefers-reduced-motion: reduce) { .connections-card { transition: none; } .connections-card:not(:disabled):active { transform: none; } }
+.connections-card[aria-pressed="true"]:hover { background: var(--accent-hover); }
+.connections-group h3 { color: #fff3d4; }
+.connections-group span { color: #cfdfd8; }
+@media (prefers-reduced-motion: no-preference) {
+  .connections-group.is-new { animation: show-answer .23s var(--ease); }
+}
