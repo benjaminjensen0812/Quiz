@@ -162,18 +162,24 @@ export const geographyBingoRound = {
 
     function renderResults() {
       const own = state.boards.find(board => board.player_id === playerId);
-      const other = state.boards.find(board => board.player_id !== (own?.player_id ?? state.boards[0].player_id));
       const first = own ?? state.boards[0];
+      const other = state.boards.find(board => board.player_id !== first.player_id);
       ownHeading.querySelector('h3').textContent = own ? 'Dit bræt' : state.players.find(player => player.id === first.player_id).name;
-      opponentName.textContent = state.players.find(player => player.id === other.player_id).name;
       ownScore.textContent = `${first.score}/16`;
-      opponentScore.textContent = `${other.score}/16`;
       ownScore.setAttribute('aria-label', `${first.score} rigtige af 16`);
-      opponentScore.setAttribute('aria-label', `${other.score} rigtige af 16`);
       ownSection.dataset.winner = String(first.player_id === state.round_winner);
-      opponentSection.dataset.winner = String(other.player_id === state.round_winner);
       ownBoard.paint(state.categories, first.cells, true);
       ownBoard.setPlayable(false);
+      opponentSection.hidden = !other;
+      if (!other) {
+        result.textContent = `Du fik ${first.score} af 16 rigtige.`;
+        return;
+      }
+
+      opponentName.textContent = state.players.find(player => player.id === other.player_id).name;
+      opponentScore.textContent = `${other.score}/16`;
+      opponentScore.setAttribute('aria-label', `${other.score} rigtige af 16`);
+      opponentSection.dataset.winner = String(other.player_id === state.round_winner);
       opponentBoard.paint(state.categories, other.cells, true);
 
       const winner = state.players.find(player => player.id === state.round_winner);
@@ -191,7 +197,8 @@ export const geographyBingoRound = {
         if (newRound || previous.phase !== state.phase) {
           bingo.classList.toggle('is-revealing', reveal && !newRound && previous.phase === 'guessing');
           draw.hidden = reveal;
-          ownHeading.hidden = opponentSection.hidden = result.hidden = !reveal;
+          ownHeading.hidden = result.hidden = !reveal;
+          if (!reveal) opponentSection.hidden = true;
           feedback.textContent = '';
           if (reveal) renderResults();
         }

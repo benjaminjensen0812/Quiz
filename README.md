@@ -176,4 +176,6 @@ Kør [Geografi-bingo-migrationen](supabase/migrations/20261207011000_geography_b
 
 Begge får de samme 16 kategorier og 32 lande. Hver spiller har sin egen timer og kan trykke på en ledig kategori eller vælge **Spring over**. Pladen viser facit, når begge er færdige. Hvert rigtigt felt giver ét rundepoint. Taberen mister ét liv, og ved uafgjort beholder begge deres liv.
 
+Kør også [singleplayer-migrationen](supabase/migrations/20261207012000_solo_geography_bingo.sql), og vælg **Geografi-bingo** under **Spil selv**. Du får 10 sekunder pr. land og ser din egen score, når brættet er fyldt, eller alle 32 lande er behandlet. Du kan fortsætte med nye runder uden liv eller et fast antal runder.
+
 Kategorierne og de danske landenavne genbruges fra projektets eksisterende data. Ved rundestart udvælger serveren 16 forskellige lande, der passer til hver deres felt, tilføjer 16 andre lande og blander rækkefølgen. Begge spilleres tidsfrister og fremskridt gemmes separat. [SQL-testen](supabase/tests/geography_bingo.sql) dækker, at pladen kan løses, at landene behandles én gang, og at facit først bliver delt til sidst.

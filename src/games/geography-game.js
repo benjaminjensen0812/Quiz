@@ -196,7 +196,9 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       nextRound.hidden = next.phase !== 'results' || !isHost;
       soloSkip.hidden = !solo || next.phase !== 'guessing';
       hostSkip.hidden = solo || !isHost || !['guessing','results'].includes(next.phase);
-      setText(hostSkip, bingo ? 'Spring hele runden over' : 'Spring spørgsmål over');
+      const skipLabel = bingo ? 'Spring hele runden over' : 'Spring spørgsmål over';
+      setText(hostSkip, skipLabel);
+      setText(soloSkip, skipLabel);
       soloSkip.disabled = false;
       waitHost.hidden = next.phase !== 'results' || isHost;
       nextRound.disabled = false;
