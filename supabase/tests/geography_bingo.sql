@@ -75,14 +75,18 @@ begin
   if snap->'placements'->15->>'name' is distinct from first_land
      or snap->'placements'->15 ? 'correct' or snap->>'country_index' <> '2'
      or (snap->>'bingo_deadline')::timestamptz - (snap->>'server_now')::timestamptz
-        not between interval '9 seconds' and interval '10 seconds' then
+        not between interval '14 seconds' and interval '15 seconds' then
     raise exception 'A wrong placement must lock without exposing correctness';
   end if;
   if public.play_geography_bingo(room, 1, 1, 1) is not null
      or public.play_geography_bingo(room, 1, 2, 16) is not null then
     raise exception 'Duplicate action or locked field was accepted';
   end if;
-  perform public.play_geography_bingo(room, 1, 2, null);
+  snap := public.play_geography_bingo(room, 1, 2, null);
+  if (snap->>'bingo_deadline')::timestamptz - (snap->>'server_now')::timestamptz
+       not between interval '14 seconds' and interval '15 seconds' then
+    raise exception 'Skipping an item must start a 15-second window';
+  end if;
   perform public.play_geography_bingo(room, 1, 3, null);
 
   perform set_config('request.jwt.claim.sub', guest::text, true);
@@ -97,6 +101,8 @@ begin
   where room_id = room and round_number = 1 and player_id = guest;
   snap := public.play_geography_bingo(room, 1, 1, 1);
   if snap->>'country_index' <> '2' or jsonb_typeof(snap->'placements'->0) <> 'null'
+     or (snap->>'bingo_deadline')::timestamptz - (snap->>'server_now')::timestamptz
+        not between interval '14 seconds' and interval '15 seconds'
      or public.advance_geography_game(room, 1, 'guessing') then
     raise exception 'The expired item was played or processed twice';
   end if;
@@ -110,7 +116,7 @@ begin
     raise exception 'The first finisher did not wait for the other player';
   end if;
 
-  update private.geography_bingo_players set deadline = clock_timestamp() - interval '291 seconds'
+  update private.geography_bingo_players set deadline = clock_timestamp() - interval '436 seconds'
   where room_id = room and round_number = 1 and player_id = guest;
   perform public.advance_geography_game(room, 1, 'guessing');
   perform set_config('request.jwt.claim.sub', guest::text, true);
@@ -134,7 +140,7 @@ begin
 
   perform set_config('request.jwt.claim.sub', host::text, true);
   if not public.host_next_geography_round(room, 1) then raise exception 'The host could not open the next round'; end if;
-  update private.geography_bingo_players set deadline = clock_timestamp() - interval '321 seconds'
+  update private.geography_bingo_players set deadline = clock_timestamp() - interval '481 seconds'
   where room_id = room and round_number = 2;
   perform public.advance_geography_game(room, 2, 'guessing');
   snap := public.get_geography_game(room);
@@ -154,7 +160,7 @@ begin
   update private.geography_bingo_players set country_index = match_position
   where room_id = room and round_number = 3 and player_id = host;
   perform public.play_geography_bingo(room, 3, match_position, match_tile);
-  update private.geography_bingo_players set deadline = clock_timestamp() - interval '321 seconds'
+  update private.geography_bingo_players set deadline = clock_timestamp() - interval '481 seconds'
   where room_id = room and round_number = 3 and deadline is not null;
   perform public.advance_geography_game(room, 3, 'guessing');
   snap := public.get_geography_game(room);

@@ -1,6 +1,8 @@
 import { partyError, partyRpc } from '../supabase.js';
 import './geography-bingo.css';
 
+const countrySeconds = 15;
+
 function createBoard(onSelect) {
   const tileList = document.createElement('ol');
   tileList.className = 'bingo-board';
@@ -71,7 +73,7 @@ export const geographyBingoRound = {
           <div class="bingo-draw">
             <p class="bingo-country" role="status" aria-atomic="true"></p>
             <div class="bingo-countdown">
-              <progress max="10" value="10" aria-label="Tid tilbage til at placere landet"></progress>
+              <progress max="${countrySeconds}" value="${countrySeconds}" aria-label="Tid tilbage til at placere landet"></progress>
               <span class="bingo-seconds" aria-hidden="true"></span>
             </div>
             <div class="bingo-draw-actions">
@@ -121,7 +123,7 @@ export const geographyBingoRound = {
 
     function tick() {
       if (!state || state.phase !== 'guessing') return;
-      const left = Math.min(10, remainingTime(state.bingo_deadline) / 1000);
+      const left = Math.min(countrySeconds, remainingTime(state.bingo_deadline) / 1000);
       if (state.bingo_deadline) {
         progress.value = left;
         seconds.textContent = `${Math.ceil(left)} sek.`;

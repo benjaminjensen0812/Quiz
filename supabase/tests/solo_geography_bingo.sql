@@ -20,7 +20,7 @@ begin
      or (snap->>'country_total')::integer is distinct from 32
      or jsonb_typeof(snap->'boards') is distinct from 'null'
      or (snap->>'bingo_deadline')::timestamptz - (snap->>'server_now')::timestamptz
-        not between interval '9 seconds' and interval '10 seconds' then
+        not between interval '14 seconds' and interval '15 seconds' then
     raise exception 'Solo Bingo did not start with one private board and a timed 32-country deck';
   end if;
 
@@ -37,7 +37,7 @@ begin
   if snap->>'phase' is distinct from 'guessing' or snap->'placements'->(match_tile - 1) ? 'correct' then
     raise exception 'Solo Bingo revealed correctness before the round ended';
   end if;
-  update private.geography_bingo_players set deadline = clock_timestamp() - interval '321 seconds'
+  update private.geography_bingo_players set deadline = clock_timestamp() - interval '481 seconds'
   where room_id = room and round_number = 1;
   perform public.advance_geography_game(room, 1, 'guessing');
 
