@@ -169,3 +169,11 @@ Facit ligger i `private.geography_grid_categories` som lister med ISO alpha-3-ko
 - Kultur og sport bygger bl.a. på [UNESCO](https://whc.unesco.org/en/list/), [FIFA](https://www.fifa.com/en/tournaments/mens/worldcup), [IOC](https://www.olympics.com/en/olympic-games/olympic-results) og [Eurovision](https://eurovision.tv/events).
 
 Tilføj en kategori med en ny migration, der gemmer `id`, `label`, `countries` og `description`. Giv den en kort dansk titel og angiv datakilden i beskrivelsen. Kør [testen af kategoripuljen](supabase/tests/geography_grid_categories.sql), som prøver hver kategori på både 3×3- og 4×4-brætter.
+
+### Geografi-bingo
+
+Kør [Geografi-bingo-migrationen](supabase/migrations/20261207011000_geography_bingo.sql) i Supabase SQL Editor efter [Kryds og Bolle-kategoripuljen](supabase/migrations/20261207010000_geography_grid_categories.sql). Invitér en anden spiller, og vælg **Geografi-bingo (1v1)** i lobbyen. Vælg kun Bingo for at starte med det, eller lad det indgå i puljen sammen med andre spil. Bingo kan trækkes, når der er to aktive spillere.
+
+Begge får de samme 16 kategorier og 32 lande. Hver spiller har sin egen timer og kan trykke på en ledig kategori eller vælge **Spring over**. Pladen viser facit, når begge er færdige. Hvert rigtigt felt giver ét rundepoint. Taberen mister ét liv, og ved uafgjort beholder begge deres liv.
+
+Kategorierne og de danske landenavne genbruges fra projektets eksisterende data. Ved rundestart udvælger serveren 16 forskellige lande, der passer til hver deres felt, tilføjer 16 andre lande og blander rækkefølgen. Begge spilleres tidsfrister og fremskridt gemmes separat. [SQL-testen](supabase/tests/geography_bingo.sql) dækker, at pladen kan løses, at landene behandles én gang, og at facit først bliver delt til sidst.

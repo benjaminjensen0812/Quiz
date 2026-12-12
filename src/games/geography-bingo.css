@@ -1,0 +1,261 @@
+.geography-bingo {
+  --bingo-sea: #102125;
+  --bingo-tile: #183036;
+  --bingo-line: #3e5b5e;
+  --bingo-ease: cubic-bezier(.16, 1, .3, 1);
+  max-width: 62rem;
+  margin-inline: auto;
+}
+
+.bingo-atlas {
+  padding: clamp(.85rem, 3.8vw, 2rem);
+  border: 1px solid var(--bingo-line);
+  border-radius: 1rem;
+  background:
+    linear-gradient(135deg, #102125 12%, #10212570 68%, #102125aa),
+    url('/atlas.jpg') right center / cover no-repeat,
+    var(--bingo-sea);
+}
+
+.bingo-atlas .globe-game-header {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: .55rem;
+  margin: 0;
+}
+
+.bingo-atlas #geography-question {
+  font-size: clamp(1.05rem, 2.5vw, 1.5rem);
+  letter-spacing: -.025em;
+}
+
+.bingo-atlas .globe-clock {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.bingo-atlas .globe-clock .button { font-size: .79rem; }
+.bingo-atlas .globe-clock .button-outline { background: var(--bingo-sea); }
+.bingo-atlas .globe-clock:not(:has(> :not([hidden]))) { display: none; }
+.bingo-atlas .globe-wait-host { color: #d3e2df; font-size: .84rem; }
+
+.bingo-draw { max-width: 52rem; margin-inline: auto; margin-top: .65rem; }
+
+.bingo-country {
+  display: grid;
+  align-content: center;
+  min-height: 2.16em;
+  color: var(--text);
+  font-size: clamp(1.65rem, 4.7vw, 3.85rem);
+  font-weight: 780;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.bingo-countdown {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  color: #d3e2df;
+  font-size: .84rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.bingo-countdown progress {
+  appearance: none;
+  flex: 1;
+  width: 100%;
+  height: .3rem;
+  border: 0;
+  border-radius: 1rem;
+  background: #355759;
+  accent-color: var(--accent);
+}
+
+.bingo-countdown progress::-webkit-progress-bar { border-radius: 1rem; background: #355759; }
+.bingo-countdown progress::-webkit-progress-value { border-radius: 1rem; background: var(--accent); }
+.bingo-countdown progress::-moz-progress-bar { border-radius: 1rem; background: var(--accent); }
+.bingo-seconds { min-width: 3.2rem; text-align: right; }
+.bingo-countdown[data-urgent="true"] { color: #ffccb2; }
+.bingo-countdown[data-urgent="true"] progress::-webkit-progress-value { background: #ffccb2; }
+.bingo-countdown[data-urgent="true"] progress::-moz-progress-bar { background: #ffccb2; }
+
+.bingo-draw-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .7rem;
+  margin: .45rem 0 0;
+}
+
+.bingo-position { color: #d3e2df; font-size: .88rem; font-variant-numeric: tabular-nums; }
+.bingo-skip { min-height: 2.75rem; background: var(--bingo-sea); }
+.bingo-skip[aria-disabled="true"] { opacity: .52; cursor: default; }
+
+.bingo-boards { display: grid; gap: 1.1rem; margin: .85rem auto 0; }
+.bingo-boards:not(:has(.bingo-opponent:not([hidden]))) { max-width: 52rem; }
+
+.bingo-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(.24rem, .85vw, .65rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bingo-board > li { display: flex; min-width: 0; }
+
+.bingo-tile {
+  --tile-fill: var(--bingo-tile);
+  --tile-line: var(--bingo-line);
+  position: relative;
+  display: grid;
+  align-content: space-between;
+  justify-items: start;
+  gap: .32rem;
+  width: 100%;
+  min-width: 0;
+  min-height: clamp(4.4rem, 10vw, 6.1rem);
+  padding: clamp(.3rem, 1.1vw, .68rem);
+  border: 1px solid var(--tile-line);
+  border-radius: .55rem;
+  background: var(--tile-fill);
+  color: var(--text);
+  text-align: start;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+button.bingo-tile[aria-disabled="false"] { cursor: pointer; }
+button.bingo-tile[aria-disabled="false"]:hover,
+button.bingo-tile:focus-visible { --tile-fill: #284945; --tile-line: var(--accent); }
+button.bingo-tile:focus-visible { outline-offset: 1px; z-index: 1; }
+.bingo-category { color: #d3e2df; font-size: clamp(.69rem, 1.3vw, .92rem); line-height: 1.18; font-weight: 640; }
+.bingo-placement { min-block-size: 2lh; font-size: clamp(.7rem, 1.42vw, 1.01rem); line-height: 1.15; font-weight: 750; }
+.bingo-tile[data-state="locked"] { --tile-fill: #213b42; --tile-line: #5a7a80; }
+.bingo-tile[data-state="correct"] { --tile-fill: #1d3b31; --tile-line: #6ca88c; --verdict: #b2ebce; }
+.bingo-tile[data-state="incorrect"] { --tile-fill: #46292e; --tile-line: #b77c80; --verdict: #ffc2c4; }
+
+.bingo-verdict {
+  display: grid;
+  place-items: center;
+  width: 1rem;
+  height: 1rem;
+  color: var(--verdict);
+}
+
+.bingo-tile[data-state="correct"] .bingo-verdict::before {
+  content: '';
+  width: .38rem;
+  height: .68rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-.1rem) rotate(45deg);
+}
+
+.bingo-tile[data-state="incorrect"] .bingo-verdict {
+  background:
+    linear-gradient(45deg, transparent 44%, currentColor 45% 55%, transparent 56%) center / .66rem .66rem no-repeat,
+    linear-gradient(-45deg, transparent 44%, currentColor 45% 55%, transparent 56%) center / .66rem .66rem no-repeat;
+}
+
+.bingo-board-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .65rem;
+  margin-bottom: .45rem;
+  overflow-wrap: anywhere;
+}
+
+.bingo-board-heading h3 { font-size: 1rem; }
+.bingo-score { flex-shrink: 0; color: #d3e2df; font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+[data-winner="true"] .bingo-score { color: var(--accent-hover); }
+
+.bingo-result {
+  margin-top: .9rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--bingo-line);
+  color: var(--accent-hover);
+  font-size: clamp(1.15rem, 2.8vw, 1.8rem);
+  font-weight: 740;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.bingo-feedback:empty { display: none; }
+.bingo-feedback { color: var(--error); margin: .6rem 0; font-size: .88rem; }
+
+@media (min-width: 55rem) {
+  .bingo-boards:has(.bingo-opponent:not([hidden])) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.35rem; }
+
+  @supports (grid-template-rows: subgrid) {
+    .bingo-boards:has(.bingo-opponent:not([hidden])) {
+      grid-template-rows: auto repeat(4, auto);
+      row-gap: .55rem;
+    }
+    .bingo-boards:has(.bingo-opponent:not([hidden])) > section {
+      display: grid;
+      grid-row: 1 / span 5;
+      grid-template-rows: subgrid;
+    }
+    .bingo-boards:has(.bingo-opponent:not([hidden])) .bingo-board {
+      grid-row: span 4;
+      grid-template-rows: subgrid;
+      row-gap: normal;
+    }
+    .bingo-board-heading { margin-bottom: 0; }
+  }
+}
+
+@media (max-width: 34rem) {
+  .bingo-atlas .globe-game-header { grid-template-columns: minmax(0, 1fr) minmax(0, 9rem); }
+  .bingo-atlas .globe-clock .button { min-height: 2.75rem; padding-inline: .5rem; }
+  .bingo-tile { align-content: start; }
+  .bingo-placement { min-block-size: 3lh; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bingo-tile { transition: background-color .12s, border-color .12s; }
+  .bingo-tile.is-stamped .bingo-placement { animation: bingo-stamp .15s var(--bingo-ease); }
+  .bingo-country.is-new-country { animation: bingo-country-in .16s var(--bingo-ease); }
+  .is-revealing .bingo-tile[data-state="correct"],
+  .is-revealing .bingo-tile[data-state="incorrect"] {
+    animation: bingo-reveal-tile .21s ease-out calc(var(--reveal-row) * .12s) both;
+  }
+  .is-revealing .bingo-verdict {
+    animation: bingo-verdict-in .21s var(--bingo-ease) calc(var(--reveal-row) * .12s) both;
+  }
+  .is-revealing :is(.bingo-score, .bingo-result) { animation: bingo-score-in .22s ease-out .59s both; }
+}
+
+@keyframes bingo-stamp {
+  from { opacity: .36; transform: scale(1.12); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes bingo-country-in {
+  from { opacity: .65; transform: translateY(.16rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bingo-reveal-tile {
+  from { background-color: #213b42; border-color: #5a7a80; }
+  to { background-color: var(--tile-fill); border-color: var(--tile-line); }
+}
+
+@keyframes bingo-verdict-in {
+  from { opacity: 0; transform: scale(.65); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes bingo-score-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

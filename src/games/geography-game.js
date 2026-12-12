@@ -10,9 +10,10 @@ import { geographyDartRound } from './geography-dart.js';
 import { scrambledRound } from './scrambled.js';
 import { countryContextRound } from './country-context.js';
 import { geographyGridRound } from './geography-grid.js';
+import { geographyBingoRound } from './geography-bingo.js';
 import './globe-game.css';
 
-const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound, 'geography-dart': geographyDartRound, scrambled: scrambledRound, 'country-context': countryContextRound, 'geography-grid': geographyGridRound };
+const formats = { globe: globeRound, 'rare-answer': rareRound, 'shortest-route': routeRound, top10: top10Round, geoconnections: connectionsRound, 'flag-reveal': flagRevealRound, 'country-reveal': countryRevealRound, 'geography-dart': geographyDartRound, scrambled: scrambledRound, 'country-context': countryContextRound, 'geography-grid': geographyGridRound, 'geography-bingo': geographyBingoRound };
 
 export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable, onPlaying, onLobby, onReset = () => {}, solo = false }) {
   const isHost = playerId === hostId;
@@ -109,9 +110,12 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
       : isHost ? 'Klar til at starte.' : 'Værten starter spillet.');
   }
 
+  function remainingTime(deadline) {
+    return deadline ? Math.max(0, Date.parse(deadline) - performance.now() - clockOffset) : 0;
+  }
+
   function remainingSeconds() {
-    if (!state?.deadline) return 0;
-    return Math.max(0, Math.ceil((Date.parse(state.deadline) - performance.now() - clockOffset) / 1000));
+    return Math.ceil(remainingTime(state?.deadline) / 1000);
   }
 
   function viewer() {
@@ -119,7 +123,8 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   }
 
   function canAnswer() {
-    return state?.phase === 'guessing' && remainingSeconds() > 0 && viewer()?.lives > 0;
+    const deadline = state?.type === 'geography-bingo' ? state.bingo_deadline : state?.deadline;
+    return state?.phase === 'guessing' && remainingTime(deadline) > 0 && viewer()?.lives > 0;
   }
 
   function render(next) {
@@ -160,6 +165,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         const el = document.createElement('div');
         roundContent.append(el);
         const view = format.mount(el, { roomId, playerId, canAnswer, viewer, refresh, gameHeader, solo,
+          remainingTime, receiveBingoMove,
           onAnimationChange: (animating) => {
             if (state?.type === 'top10') {
               nextRound.hidden = animating || state.phase !== 'results' || !isHost;
@@ -176,20 +182,21 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
 
     returnLobby.hidden = solo || (isHost && next.phase === 'finished') || (next.phase !== 'finished' && viewer()?.lives > 0);
     returnAll.hidden = solo || !isHost || next.phase !== 'finished';
-    if (next.type !== 'top10') result.hidden = false;
+    if (next.type !== 'top10') result.hidden = next.type === 'geography-bingo';
 
     if (changed) {
       const guessing = next.phase === 'guessing';
-      setText(roundText, next.type === 'geography-grid' ? `Runde ${next.round}` : `Runde ${next.round} · ${format.title}`);
-      clock.querySelector('.globe-clock-label').hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
-      clockValue.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
-      clockProgress.hidden = next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
+      const bingo = next.type === 'geography-bingo';
+      setText(roundText, bingo || next.type === 'geography-grid' ? `Runde ${next.round}` : `Runde ${next.round} · ${format.title}`);
+      const hideClock = bingo || next.type === 'shortest-route' || (solo && ['top10','geoconnections','country-context'].includes(next.type));
+      clock.querySelector('.globe-clock-label').hidden = clockValue.hidden = clockProgress.hidden = hideClock;
       setText(question, format.prompt(next, guessing));
       clockProgress.max = next.type === 'geography-dart' ? 60 : ['flag-reveal','country-context'].includes(next.type) ? 15 : 30;
       clock.querySelector('.globe-clock-label').textContent = next.type === 'country-context' ? 'Tid på turen' : next.type === 'flag-reveal' && next.stage === 'countdown' ? 'Klar om' : 'Tid tilbage';
       nextRound.hidden = next.phase !== 'results' || !isHost;
       soloSkip.hidden = !solo || next.phase !== 'guessing';
       hostSkip.hidden = solo || !isHost || !['guessing','results'].includes(next.phase);
+      setText(hostSkip, bingo ? 'Spring hele runden over' : 'Spring spørgsmål over');
       soloSkip.disabled = false;
       waitHost.hidden = next.phase !== 'results' || isHost;
       nextRound.disabled = false;
@@ -197,7 +204,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
         const pending = pendingHealing.find(item => item.playerId === player.id);
         return playerRow(pending ? { ...player, lives: pending.lives } : player, index, guessing, playerId, format, next, solo, startingLives);
       }));
-      setText(result, guessing || solo ? '' : resultText(next, format));
+      setText(result, guessing || solo || bingo ? '' : resultText(next, format));
     }
 
     active.view.render(next, { changed, changedRound, changedPhase });
@@ -229,18 +236,31 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
     return next && { ...next, type: 'globe' };
   }
 
+  function applySnapshot(next, began) {
+    const now = performance.now();
+    clockOffset = Date.parse(next.server_now) + Math.min((now - began) / 2, 1000) - now;
+    render(next);
+  }
+
+  function receiveBingoMove(next, began) {
+    if (state?.type !== 'geography-bingo' || next.round !== state.round || next.revision < state.revision) return;
+    setText(connection, '');
+    applySnapshot(next, began);
+  }
+
   async function read() {
     try {
       const began = performance.now();
+      const previous = state;
       const next = await getSnapshot();
-      const now = performance.now();
+      // A Bingo move can return while an earlier Realtime-triggered read is in flight.
+      if (next && previous !== state && state && next.revision < state.revision) return;
       const wasReady = ready;
       ready = true;
       setText(connection, '');
       if (!wasReady && !state) onAvailable();
       if (next) {
-        clockOffset = Date.parse(next.server_now) + Math.min((now - began) / 2, 1000) - now;
-        render(next);
+        applySnapshot(next, began);
       } else {
         if (state) {
           state = undefined;
@@ -287,7 +307,7 @@ export function mountGeographyGame({ slot, roomId, playerId, hostId, onAvailable
   async function advance() {
     const { round, phase } = state;
     advancing = true;
-    nextAdvanceAttempt = performance.now() + 1200;
+    nextAdvanceAttempt = performance.now() + (state.type === 'geography-bingo' ? 250 : 1200);
     try {
       const rpc = legacy ? 'advance_globe_game' : 'advance_geography_game';
       await partyRpc(rpc, { p_room_id: roomId, p_round: round, p_phase: phase });

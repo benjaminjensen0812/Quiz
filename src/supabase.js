@@ -35,6 +35,7 @@ const messages = {
   globe_country_required: 'Markér et land på globussen først.',
   globe_country_changed: 'Dit gemte land har ændret sig. Tjek det, og prøv igen.',
   geography_invalid_lives: 'Vælg mellem 1 og 5 liv.',
+  bingo_requires_two_players: 'Geografi-bingo kræver to aktive spillere. Vælg også en spiltype til tre spillere.',
   geography_host_required: 'Det er værten, der kan starte geografiquizzen.',
   geoconnections_invalid_selection: 'Vælg fire forskellige lande på brættet.',
   geoconnections_cannot_give_up: 'Du kan give op, når en anden spiller har givet op først.',

@@ -12,6 +12,7 @@ const geographyFormats = [
   ['scrambled', 'Scrambled'],
   ['country-context', 'Land i kontekst'],
   ['geography-grid', 'Geografi Kryds og Bolle'],
+  ['geography-bingo', 'Geografi-bingo (1v1)'],
 ];
 
 export async function showRoom({ content, category, roomId, setupMessage }) {
@@ -140,11 +141,17 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
     catch(error) { livesStatus.textContent=partyError(error); livesSelect.value=String(room.starting_lives ?? 5); }
     finally { livesPending=false; livesSelect.disabled=!isHost || Boolean(game?.started); game?.setConfigurationPending(false); }
   });
-  formatsHelp.textContent = isHost ? 'Vælg hvilke spil der kan komme i dette party' : 'Værten vælger spil til dette party';
   function renderFormats(nextRoom) {
     if (formatsPending) return;
     const chosen = nextRoom.selected_formats ?? geographyFormats.map(([id])=>id);
-    formatsOptions.querySelectorAll('input').forEach(input=>{input.checked=chosen.includes(input.value);input.disabled=!isHost || Boolean(game?.started);});
+    const hasThreePlayers = nextRoom.players.length > 2;
+    formatsHelp.textContent = hasThreePlayers
+      ? 'Geografi-bingo kan spilles, når der er to aktive spillere.'
+      : isHost ? 'Vælg hvilke spil der kan komme i dette party' : 'Værten vælger spil til dette party';
+    formatsOptions.querySelectorAll('input').forEach(input => {
+      input.checked = chosen.includes(input.value);
+      input.disabled = !isHost || Boolean(game?.started) || (input.value === 'geography-bingo' && hasThreePlayers);
+    });
     formatsCount.textContent = `${chosen.length} af ${geographyFormats.length} valgt`;
   }
   formatsOptions.addEventListener('change', async (event) => {
