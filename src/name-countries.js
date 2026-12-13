@@ -113,6 +113,6 @@ $('#zoom-out').addEventListener('click',()=>{scale=Math.max(1,scale/1.35);transl
 $('#zoom-reset').addEventListener('click',resetView);
 fetch('/world-countries.geojson').then(response=>{if(!response.ok)throw Error();return response.json();}).then(data=>{
   projection=geoNaturalEarth1().fitExtent([[12,12],[948,488]],data); const path=geoPath(projection); const ns='http://www.w3.org/2000/svg'; mapLayer=document.createElementNS(ns,'g');
-  for (const feature of data.features) {const node=document.createElementNS(ns,'path'); let code=feature.id==='SDS'?'SSD':feature.id==='GRL'?'DNK':feature.id; node.setAttribute('d',path(feature)); node.classList.add('country-shape'); node.dataset.code=code; mapLayer.append(node); if (!paths.has(code)||feature.id!=='GRL') paths.set(code,node);}
+  for (const feature of data.features) {const node=document.createElementNS(ns,'path'); let code=feature.id==='SDS'?'SSD':feature.id==='PSX'?'PSE':feature.id==='GRL'?'DNK':feature.id; node.setAttribute('d',path(feature)); node.classList.add('country-shape'); node.dataset.code=code; mapLayer.append(node); if (!paths.has(code)||feature.id!=='GRL') paths.set(code,node);}
   map.append(mapLayer); updateMap();
 }).catch(()=>{message.textContent='Kortet kunne ikke indlæses. Du kan stadig spille.';message.classList.add('show');});

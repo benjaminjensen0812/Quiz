@@ -12,13 +12,17 @@ export const connectionsRound = {
   },
   penalty: () => 'Rundens liv er opdateret.',
   mount(slot,{roomId,playerId,refresh,gameHeader,solo}) {
-    slot.innerHTML=`<div class="connections"><div class="rare-heading"></div><p class="connections-intro">Find fire grupper af fire lande, der hører sammen.</p><p class="connections-turn" role="status"></p><div class="connections-solved"></div><div class="connections-grid" role="group" aria-label="Vælg fire lande"></div><p class="connections-feedback" role="status" aria-live="polite"></p><div class="connections-actions"><button class="button button-primary connections-submit" type="button">Tjek gruppe</button><button class="button button-outline connections-give-up" type="button">Giv op</button></div><p class="connections-hint"></p></div>`;
+    slot.innerHTML=`<div class="connections"><div class="rare-heading"></div><p class="connections-intro">Find fire grupper af fire lande, der hører sammen.</p><div class="connections-progress"><p class="connections-turn" role="status"></p><output class="connections-selection"></output></div><div class="connections-solved"></div><div class="connections-grid" role="group" aria-label="Vælg fire lande"></div><p class="connections-feedback" role="status" aria-live="polite"></p><div class="connections-actions"><button class="button button-primary connections-submit" type="button">Tjek gruppe</button><button class="button button-outline connections-give-up" type="button">Giv op</button></div><p class="connections-hint"></p></div>`;
     slot.querySelector('.rare-heading').append(gameHeader);
     const turn=slot.querySelector('.connections-turn'),solved=slot.querySelector('.connections-solved'),grid=slot.querySelector('.connections-grid'),feedback=slot.querySelector('.connections-feedback'),submit=slot.querySelector('.connections-submit'),giveUp=slot.querySelector('.connections-give-up'),hint=slot.querySelector('.connections-hint');
+    const selection = slot.querySelector('.connections-selection');
     let state, selected=new Set(), pending=false;
     function tick() {
       const available=state?.phase==='guessing' && (solo || state.turn_player===playerId) && !pending;
       const me=state?.players.find(p=>p.id===playerId);
+      const count = selected.size + ' af 4 valgt';
+      selection.hidden = state?.phase !== 'guessing' || (!solo && state.turn_player !== playerId);
+      if (selection.textContent !== count) selection.textContent = count;
       submit.disabled=!available || selected.size!==4;
       giveUp.disabled=!available || (!solo && me?.score>0 && state.votes.length===0);
       hint.textContent=!solo && me?.score>0 && state.votes.length===0 && state.phase==='guessing' ? 'Du kan give op, hvis en anden spiller giver op først.' : '';

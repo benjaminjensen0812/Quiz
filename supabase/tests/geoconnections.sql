@@ -84,11 +84,14 @@ begin
  if (select lives from private.globe_players where room_id=room and player_id=b)<>4 or (select lives from private.globe_players where room_id=room and player_id=c)<>3 then raise exception '2-1-0 penalties wrong';end if;
 end $$;
 
--- Semantic membership checks for all four starter boards, including their other cards.
+-- Semantic membership checks for the starter boards and the atlas boards, including their other cards.
 do $$
 declare board record; grp record; eligible text[]; actual text[]; expected text[];
 begin
  for board in select * from private.geoconnection_boards loop
+  if (select count(distinct card->>'code')
+      from private.geoconnection_groups g cross join lateral jsonb_array_elements(g.countries) card
+      where g.id=any(board.group_ids)) <> 16 then raise exception 'Missing or repeated card on board %',board.id; end if;
   for grp in select * from private.geoconnection_groups where id=any(board.group_ids) loop
    eligible:=case grp.id
     when '01' then array['DNK','POL','JPN','CAN','AUT','BHR','IDN','MCO','SGP','CHE','TUN','TUR','TON','LVA','PER','GEO']
@@ -107,6 +110,13 @@ begin
     when '27' then array['CHN','PAK','IRN','TKM','TJK','UZB']
     when '33' then array['ALB','DZA','BIH','HRV','CYP','EGY','FRA','GRC','ISR','ITA','LBN','LBY','MLT','MCO','MNE','MAR','PSE','SVN','ESP','SYR','TUN','TUR']
     when '42' then array['BDI','COD','TZA','ZMB']
+    else case
+     when grp.title like 'Landenavnet starter med _' then
+      (select array_agg(code) from private.rare_countries where left(name_da,1)=right(grp.title,1))
+     when grp.title='Landenavnet slutter på IA' then
+      (select array_agg(code) from private.rare_countries where lower(right(name_da,2))='ia')
+     else (select countries from private.geography_grid_categories where label=grp.title)
+    end
    end;
    select array_agg(v.code order by v.code) into actual from private.geoconnection_groups other cross join lateral jsonb_to_recordset(other.countries) v(code text,name text) where other.id=any(board.group_ids) and v.code=any(eligible);
    select array_agg(v.code order by v.code) into expected from jsonb_to_recordset(grp.countries) v(code text,name text);

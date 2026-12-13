@@ -3,7 +3,7 @@ do $$
 declare host uuid:=gen_random_uuid(); room uuid:=gen_random_uuid(); q record; i integer; seen text[]:='{}'; order_now integer[]; snap jsonb; last_clue text;
 begin
  perform set_config('request.jwt.claim.sub',host::text,true);perform public.start_solo_geography_selected(room,array['country-reveal']);
- if (select count(*) from private.country_reveal_questions)<>120 then raise exception 'Expected 120 countries';end if;
+ if (select count(*) from private.country_reveal_questions)<>195 then raise exception 'Expected 195 countries';end if;
  for q in select * from private.country_reveal_questions loop
   if not exists(select 1 from private.rare_countries where code=q.code) then raise exception 'Missing answer %',q.code;end if;
   update private.country_reveal_rounds set country=q.code,step=0 where room_id=room and round_number=1;

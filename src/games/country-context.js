@@ -1,3 +1,4 @@
+import { showCountryFact } from './country-fact.js';
 import { partyError, partyRpc } from '../supabase.js';
 import answerNames from '../data/answer-names.json';
 import { setupAnswerSuggestions } from './answer-suggestions.js';
@@ -19,7 +20,7 @@ function explain(signals) {
 
 export const countryContextRound = {
   title: 'Land i kontekst',
-  prompt: () => 'Hvilket land leder vi efter?',
+  prompt: (_, guessing) => guessing ? 'Hvilket land leder vi efter?' : 'Rundens resultat',
   showPlayer(details, player, guessing, state) {
     const status = document.createElement('span'); status.className = 'globe-player-status';
     const guesses = state.history.filter(item => item.player_id === player.id);
@@ -29,7 +30,7 @@ export const countryContextRound = {
   },
   penalty: player => `${player.name} mistede ét liv.`,
   mount(slot, { roomId, playerId, canAnswer, refresh, gameHeader, solo }) {
-    slot.innerHTML = `<section class="card context-panel"><div class="rare-heading"></div><p class="context-intro">Gæt et land. Jo lavere placering, jo flere geografiske fællestræk med facit.</p><div class="context-meta"><p class="context-turn" role="status"></p><p class="context-round-clock" aria-live="off"></p></div><form class="rare-form context-form"><label for="context-answer">Gæt et land</label><div class="rare-input-row"><input id="context-answer" list="context-options" maxlength="64" autocomplete="off" placeholder="Skriv et land" required><datalist id="context-options"></datalist><button class="button button-primary" type="submit">Gæt</button></div></form><p class="context-feedback" role="status" aria-live="polite"></p><button class="button button-outline context-reveal" type="button" hidden>Vis facit</button><div class="context-result" hidden><span>Landet var</span><strong></strong><p></p></div><section class="context-history-section"><div class="context-history-heading"><h3>Gættede lande</h3><span>Nr. 1 er facit</span></div><p class="context-empty">Ingen gæt endnu.</p><ol class="context-history"></ol></section></section>`;
+    slot.innerHTML = `<section class="card context-panel"><div class="rare-heading"></div><p class="context-intro">Gæt et land. Jo lavere placering, jo flere geografiske fællestræk med facit.</p><div class="context-meta"><p class="context-turn" role="status"></p><p class="context-round-clock" aria-live="off"></p></div><form class="rare-form context-form"><label for="context-answer">Gæt et land</label><div class="rare-input-row"><input id="context-answer" list="context-options" maxlength="64" autocomplete="off" placeholder="Skriv et land" required><datalist id="context-options"></datalist><button class="button button-primary" type="submit">Gæt</button></div></form><p class="context-feedback" role="status" aria-live="polite"></p><button class="button button-outline context-reveal" type="button" hidden>Vis facit</button><div class="context-result" hidden><span>Landet var</span><strong></strong><div class="country-fact" hidden></div><p></p></div><section class="context-history-section"><div class="context-history-heading"><h3>Gættede lande</h3><span>Nr. 1 er facit</span></div><p class="context-empty">Ingen gæt endnu.</p><ol class="context-history"></ol></section></section>`;
     slot.querySelector('.rare-heading').append(gameHeader);
     const form=slot.querySelector('form'),input=slot.querySelector('input'),submit=form.querySelector('button'),feedback=slot.querySelector('.context-feedback'),turn=slot.querySelector('.context-turn'),clock=slot.querySelector('.context-round-clock'),history=slot.querySelector('.context-history'),empty=slot.querySelector('.context-empty'),reveal=slot.querySelector('.context-reveal'),result=slot.querySelector('.context-result');
     setupAnswerSuggestions(input,answerNames.countries);
@@ -59,7 +60,21 @@ export const countryContextRound = {
           const playing=next.phase==='guessing',active=next.players.find(p=>p.id===next.turn_player);
           turn.textContent=playing?(solo?'Gæt i dit eget tempo.':next.turn_player===playerId?'Din tur til at gætte':`${active?.name ?? 'En spiller'} gætter`):'';
           clock.hidden=solo || !playing;form.hidden=!playing;reveal.hidden=!solo || !playing;result.hidden=playing;
-          if(!playing){feedback.textContent='';result.querySelector('strong').textContent=next.answer ?? '';const winner=next.players.find(p=>p.id===next.round_winner);result.querySelector('p').textContent=winner?(solo?'Du fandt landet.':`${winner.name} vandt runden.`):(solo?'Facit er afsløret.':'Runden sluttede uden en vinder.');}
+          if (entering || changedRound || previous.phase !== next.phase) {
+            showCountryFact(result.querySelector('.country-fact'), playing ? null : next.answer);
+          }
+          slot.querySelector('.context-intro').hidden = !playing;
+          slot.querySelector('.context-meta').hidden = !playing;
+          slot.querySelector('.context-history-section').hidden = !playing && !next.history.length;
+          feedback.hidden = !playing;
+          if (!playing) {
+            feedback.textContent = '';
+            result.querySelector('strong').textContent = next.answer ?? '';
+            const winner = next.players.find(p => p.id === next.round_winner);
+            result.querySelector('p').textContent = winner
+              ? (solo ? 'Du fandt landet.' : `${winner.name} vandt runden.`)
+              : (solo ? '' : 'Runden sluttede uden en vinder.');
+          }
           const best=next.history.length?Math.min(...next.history.map(item=>item.rank)):null;
           empty.hidden=next.history.length>0;
           history.replaceChildren(...next.history.map(item=>{

@@ -56,5 +56,6 @@ export function setupAnswerSuggestions(input, names) {
       event.preventDefault(); choose(selected);
     } else if (event.key === 'Escape') close();
   });
+  input.form?.addEventListener('submit', close);
   input.addEventListener('blur', () => { window.setTimeout(close, 150); });
 }

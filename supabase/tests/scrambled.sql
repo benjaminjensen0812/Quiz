@@ -5,7 +5,7 @@ begin
  if (select count(*) from private.scrambled_countries)<100 then raise exception 'Too few unambiguous countries';end if;
  if private.scrambled_letters(' Ærø-Å ')<>'ÆRØÅ' then raise exception 'Danish letters not preserved';end if;
  if exists(select 1 from private.scrambled_countries sc join private.rare_countries other on other.code<>sc.code cross join lateral unnest(array_prepend(other.name_da,other.aliases)) n(name) where private.scrambled_signature(n.name)=private.scrambled_signature(sc.letters)) then raise exception 'Ambiguous answer';end if;
- if exists(select 1 from private.scrambled_countries sc join private.globe_map_countries other on other.code<>sc.code where private.scrambled_signature(other.name_da)=private.scrambled_signature(sc.letters)) then raise exception 'Ambiguous map answer';end if;
+ if exists(select 1 from private.scrambled_countries sc join private.globe_map_countries other on (case other.code when 'SDS' then 'SSD' else other.code end)<>sc.code where private.scrambled_signature(other.name_da)=private.scrambled_signature(sc.letters)) then raise exception 'Ambiguous map answer';end if;
  for c in select * from private.scrambled_countries loop
   if private.match_flag_answer((select name_da from private.rare_countries where code=c.code)) is distinct from c.code then raise exception 'Canonical answer not accepted for %',c.code;end if;
   for i in 1..3 loop

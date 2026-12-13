@@ -1,5 +1,5 @@
+import { countryOutline } from './country-outline.js';
 import { partyError, partyRpc } from '../supabase.js';
-import { geoMercator, geoPath } from 'd3-geo';
 import answerNames from '../data/answer-names.json';
 import { setupAnswerSuggestions } from './answer-suggestions.js';
 import './rare-answer.css';
@@ -27,10 +27,34 @@ export const countryRevealRound={
     return {render(next,{changedRound}){
       const previous=state;state=next;
       if(changedRound || previous?.step!==next.step){input.value='';feedback.textContent='';}
-      if(renderedCode!==next.outline_code){renderedCode=next.outline_code;const expected=next.outline_code;loading.hidden=false;loadFeatures().then(features=>{if(state?.outline_code!==expected)return;const feature=features.find(f=>f.id===expected);if(!feature)throw Error('map');const projection=geoMercator().fitExtent([[32,32],[608,448]],feature);path.setAttribute('d',geoPath(projection)(feature));loading.hidden=true;}).catch(()=>{loading.textContent='Omridset kunne ikke indlæses.';});}
+      if (renderedCode !== next.outline_code) {
+        const expected = next.outline_code;
+        renderedCode = expected;
+        path.removeAttribute('d');
+        loading.textContent = 'Indlæser omridset …';
+        loading.hidden = false;
+        loadFeatures().then(features => {
+          if (state?.outline_code !== expected) return;
+          const outline = countryOutline(features, expected);
+          path.classList.toggle('is-archipelago', outline.sparse);
+          path.setAttribute('d', outline.d);
+          loading.hidden = true;
+        }).catch(() => {
+          if (state?.outline_code === expected) loading.textContent = 'Omridset kunne ikke indlæses.';
+        });
+      }
       step.textContent=next.phase==='guessing' ? (next.step===0?'Kun omridset · 30 sekunder':`Spor ${next.step} af 4 · 30 sekunder`) : 'Runden er slut';
-      clues.replaceChildren(...next.clues.map((text,index)=>{const li=document.createElement('li');li.textContent=text;li.setAttribute('aria-label',`Spor ${index+1}: ${text}`);return li;}));
-      if(next.phase==='guessing' && next.step===0)feedback.textContent='Se på omridset, før det første spor afsløres.';
+      if (changedRound) clues.replaceChildren();
+      for (const [index, text] of next.clues.entries()) {
+        const item = clues.children[index] ?? document.createElement('li');
+        if (item.textContent !== text) {
+          item.textContent = text;
+          item.setAttribute('aria-label', `Spor ${index + 1}: ${text}`);
+        }
+        if (!item.parentElement) clues.append(item);
+      }
+      if (next.phase !== 'guessing') feedback.textContent = '';
+      else if(next.step===0)feedback.textContent='Se på omridset, før det første spor afsløres.';
       else if(next.phase==='guessing' && next.players.find(p=>p.id===playerId)?.locked)feedback.textContent='Dit svar er låst. Venter på de øvrige spillere.';
       else if(next.phase==='guessing')feedback.textContent='';
       form.hidden=next.phase!=='guessing';result.hidden=next.phase==='guessing';

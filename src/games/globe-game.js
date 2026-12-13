@@ -1,3 +1,4 @@
+import { showCountryFact } from './country-fact.js';
 import { partyError, partyRpc } from '../supabase.js';
 
 const distanceFormat = new Intl.NumberFormat('da-DK', { maximumFractionDigits: 3 });
@@ -43,6 +44,7 @@ function mountGlobeRound(slot, { roomId, playerId, canAnswer, viewer, refresh })
         <div class="globe-surface" tabindex="0" role="region" aria-label="Interaktiv globus" aria-describedby="globe-controls"></div>
         <p class="globe-loading" role="status">Indlæser globussen …</p>
       </div>
+      <div class="country-fact" hidden></div>
       <div class="globe-tools">
         <p id="globe-controls"></p>
         <div class="globe-actions">
@@ -116,6 +118,7 @@ function mountGlobeRound(slot, { roomId, playerId, canAnswer, viewer, refresh })
       queuedGuess = undefined;
       lockRequest = undefined;
       pinStatus.textContent = '';
+      showCountryFact(slot.querySelector('.country-fact'), next.phase === 'guessing' ? null : next.country.name, next.country.code);
     } else if (savedPin) {
       optimisticGuess = undefined;
     }

@@ -1,6 +1,6 @@
 {
-  "source": "De oprindelige 20: https://www.worldometers.info/geography/largest-countries-in-the-world/; øvrige lande: projektets landedata og land-borders.json",
-  "scope": "120 selvstændige lande",
+  "source": "De oprindelige 20: https://www.worldometers.info/geography/largest-countries-in-the-world/; øvrige lande: projektets landedata og land-borders.json | Atlas: CIA World Factbook (Geography, Government), public/flags, name-all-capitals.json. Se README.",
+  "scope": "195 lande fra Name alle",
   "countries": [
     {
       "code": "RUS",
@@ -1200,6 +1200,756 @@
         "Har landegrænse til 5 andre lande",
         "Har landegrænse til Guinea",
         "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "AND",
+      "iso": "ad",
+      "clues": [
+        "Ligger i Sydeuropa",
+        "Landet ligger i Pyrenæerne",
+        "Har grænse til både Frankrig og Spanien",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "ATG",
+      "iso": "ag",
+      "clues": [
+        "Ligger i Caribien",
+        "To hovedøer har givet landet navn",
+        "En halv sol ses over et blåt felt på flaget",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "BHS",
+      "iso": "bs",
+      "clues": [
+        "Ligger i Nordamerika",
+        "Øgruppen ligger sydøst for Florida",
+        "Flaget har en sort trekant ved stangen",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "BHR",
+      "iso": "bh",
+      "clues": [
+        "Ligger i Vestasien",
+        "Er et ørige i Den Persiske Golf",
+        "En broforbindelse fører til Saudi-Arabien",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "BRB",
+      "iso": "bb",
+      "clues": [
+        "Ligger i Caribien",
+        "Den østligste af De Små Antillers øer",
+        "En sort trefork ses på flaget",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "CPV",
+      "iso": "cv",
+      "clues": [
+        "Ligger i Afrika",
+        "Øgruppen ligger vest for Senegal",
+        "Portugisisk er officielt sprog",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "COM",
+      "iso": "km",
+      "clues": [
+        "Ligger i Afrika",
+        "Er en østat i Det Indiske Ocean",
+        "Ligger mellem Mozambique og Madagaskar",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "CUB",
+      "iso": "cu",
+      "clues": [
+        "Ligger i Caribien",
+        "Her ligger bjergkæden Sierra Maestra",
+        "Landets største ø er den største i Caribien",
+        "Hovedstaden begynder med H"
+      ]
+    },
+    {
+      "code": "CYP",
+      "iso": "cy",
+      "clues": [
+        "Ligger i det østlige Middelhav",
+        "Her ligger Troodosbjergene",
+        "Flaget viser et kort over øen",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "DMA",
+      "iso": "dm",
+      "clues": [
+        "Ligger i Caribien",
+        "Øen ligger mellem Guadeloupe og Martinique",
+        "På flaget ses en papegøje",
+        "Hovedstaden begynder med R"
+      ]
+    },
+    {
+      "code": "FJI",
+      "iso": "fj",
+      "clues": [
+        "Ligger i Oceanien",
+        "Viti Levu er landets største ø",
+        "Flaget er lyseblåt med et britisk flag i hjørnet",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "GRD",
+      "iso": "gd",
+      "clues": [
+        "Ligger i Caribien",
+        "Muskatnødder dyrkes på øerne",
+        "På flaget ses en muskatnød ved stangen",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "VAT",
+      "iso": "va",
+      "clues": [
+        "Ligger i Europa",
+        "Er helt omgivet af ét land",
+        "Ligger inde i Rom",
+        "Hovedstaden begynder med V"
+      ]
+    },
+    {
+      "code": "ISL",
+      "iso": "is",
+      "clues": [
+        "Ligger i Nordatlanten",
+        "Her findes både vulkaner og gletsjere",
+        "Et rødt kors med hvid kant ses på flaget",
+        "Hovedstaden begynder med R"
+      ]
+    },
+    {
+      "code": "JAM",
+      "iso": "jm",
+      "clues": [
+        "Ligger i Caribien",
+        "Øen ligger syd for Cuba",
+        "Flaget har et gult diagonalkors",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "JPN",
+      "iso": "jp",
+      "clues": [
+        "Ligger i Østasien",
+        "Hokkaido er en af de største øer",
+        "Landets højeste bjerg er Fuji",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "KIR",
+      "iso": "ki",
+      "clues": [
+        "Ligger i Oceanien",
+        "Landets øer ligger på begge sider af ækvator",
+        "En fregatfugl flyver over solen på flaget",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "LIE",
+      "iso": "li",
+      "clues": [
+        "Ligger i Europa",
+        "Har ingen kyst og kun naboer uden havkyst",
+        "Grænser til både Schweiz og Østrig",
+        "Hovedstaden begynder med V"
+      ]
+    },
+    {
+      "code": "MDG",
+      "iso": "mg",
+      "clues": [
+        "Ligger i Afrika",
+        "Er en østat i Det Indiske Ocean",
+        "Mozambiquekanalen adskiller øen fra Afrikas fastland",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "MDV",
+      "iso": "mv",
+      "clues": [
+        "Ligger i Sydasien",
+        "Består af atoller i Det Indiske Ocean",
+        "Ligger sydvest for Sri Lanka",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "MLT",
+      "iso": "mt",
+      "clues": [
+        "Ligger i Europa",
+        "Øgruppen ligger syd for Sicilien",
+        "Gozo er en af landets øer",
+        "Hovedstaden begynder med V"
+      ]
+    },
+    {
+      "code": "MHL",
+      "iso": "mh",
+      "clues": [
+        "Ligger i Oceanien",
+        "Atollerne danner to lange kæder",
+        "Bikiniatollen hører til landet",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "MUS",
+      "iso": "mu",
+      "clues": [
+        "Ligger i Afrika",
+        "Er en østat øst for Madagaskar",
+        "Den uddøde dronte levede her",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "FSM",
+      "iso": "fm",
+      "clues": [
+        "Ligger i Oceanien",
+        "Østaten er en føderation af fire delstater",
+        "Fire hvide stjerner danner en diamant på flaget",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "MCO",
+      "iso": "mc",
+      "clues": [
+        "Ligger i Sydeuropa",
+        "Har kyst ved Middelhavet",
+        "Frankrig er landets eneste landnabo",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "NRU",
+      "iso": "nr",
+      "clues": [
+        "Ligger i Oceanien",
+        "Er en lille koralø syd for ækvator",
+        "En hvid stjerne ses under en gul stribe på flaget",
+        "Regeringsdistriktet begynder med Y"
+      ]
+    },
+    {
+      "code": "NZL",
+      "iso": "nz",
+      "clues": [
+        "Ligger i Oceanien",
+        "Cookstrædet adskiller de to største øer",
+        "Fuglen kiwi lever vildt her",
+        "Hovedstaden begynder med W"
+      ]
+    },
+    {
+      "code": "PLW",
+      "iso": "pw",
+      "clues": [
+        "Ligger i det vestlige Stillehav",
+        "Øgruppen ligger øst for Filippinerne",
+        "Flaget har en gul skive på blå bund",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "PHL",
+      "iso": "ph",
+      "clues": [
+        "Ligger i Sydøstasien",
+        "Er en østat i Stillehavet",
+        "Luzon er landets største ø",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "KNA",
+      "iso": "kn",
+      "clues": [
+        "Ligger i Caribien",
+        "De to hovedøer er af vulkansk oprindelse",
+        "Flaget har to hvide stjerner i en sort diagonal",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "LCA",
+      "iso": "lc",
+      "clues": [
+        "Ligger i Caribien",
+        "Her ligger de to vulkanske toppe Pitons",
+        "Flaget har en gul og en sort trekant på blå bund",
+        "Hovedstaden begynder med C"
+      ]
+    },
+    {
+      "code": "VCT",
+      "iso": "vc",
+      "clues": [
+        "Ligger i Caribien",
+        "Øgruppen ligger syd for Saint Lucia",
+        "Tre grønne romber danner et V på flaget",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "WSM",
+      "iso": "ws",
+      "clues": [
+        "Ligger i Oceanien",
+        "Savaiʻi og Upolu er landets største øer",
+        "Fem hvide stjerner ses i flagets blå hjørne",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "SMR",
+      "iso": "sm",
+      "clues": [
+        "Ligger i Sydeuropa",
+        "Har ingen kyst",
+        "Er helt omgivet af Italien og ligger ved Monte Titano",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "STP",
+      "iso": "st",
+      "clues": [
+        "Ligger i Afrika",
+        "Øerne ligger i Guineabugten",
+        "Ækvator krydser den lille ø Ilhéu das Rolas",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "SRB",
+      "iso": "rs",
+      "clues": [
+        "Ligger i Sydøsteuropa",
+        "Donau løber gennem hovedstaden",
+        "Har grænse til både Ungarn og Bulgarien",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "SYC",
+      "iso": "sc",
+      "clues": [
+        "Ligger i Afrika",
+        "Øgruppen ligger nordøst for Madagaskar",
+        "Mahé er den største ø",
+        "Hovedstaden begynder med V"
+      ]
+    },
+    {
+      "code": "SLE",
+      "iso": "sl",
+      "clues": [
+        "Ligger i Vestafrika",
+        "Har kyst ved Atlanterhavet",
+        "Har kun landegrænser til Guinea og Liberia",
+        "Hovedstaden begynder med F"
+      ]
+    },
+    {
+      "code": "SGP",
+      "iso": "sg",
+      "clues": [
+        "Ligger i Sydøstasien",
+        "Ligger ved sydspidsen af Malaccahalvøen",
+        "Er en bystat med fire officielle sprog",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "SVK",
+      "iso": "sk",
+      "clues": [
+        "Ligger i Centraleuropa",
+        "Høje Tatra ligger delvist her",
+        "Grænser til både Tjekkiet og Ukraine",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "SVN",
+      "iso": "si",
+      "clues": [
+        "Ligger i Europa",
+        "Har en kort kyst ved Adriaterhavet",
+        "Grænser til både Østrig og Kroatien",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "SLB",
+      "iso": "sb",
+      "clues": [
+        "Ligger i Oceanien",
+        "Øgruppen ligger øst for Papua Ny Guinea",
+        "Hovedstaden ligger på øen Guadalcanal",
+        "Hovedstaden begynder med H"
+      ]
+    },
+    {
+      "code": "SOM",
+      "iso": "so",
+      "clues": [
+        "Ligger i Østafrika",
+        "Har kyst ved Adenbugten",
+        "Afrikas østligste fastlandspunkt ligger her",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "ZAF",
+      "iso": "za",
+      "clues": [
+        "Ligger i Afrika",
+        "Har kyst ved både Atlanterhavet og Det Indiske Ocean",
+        "Omgiver Lesotho på alle sider",
+        "Den administrative hovedstad begynder med P"
+      ]
+    },
+    {
+      "code": "SSD",
+      "iso": "ss",
+      "clues": [
+        "Ligger i Afrika",
+        "Den Hvide Nil løber gennem landet",
+        "Grænser til både Sudan og Uganda",
+        "Hovedstaden begynder med J"
+      ]
+    },
+    {
+      "code": "ESP",
+      "iso": "es",
+      "clues": [
+        "Ligger i Sydeuropa",
+        "Har kyst ved både Atlanterhavet og Middelhavet",
+        "Deler Den Iberiske Halvø med Portugal",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "LKA",
+      "iso": "lk",
+      "clues": [
+        "Ligger i Sydasien",
+        "Er en østat i Det Indiske Ocean",
+        "Palkstrædet adskiller landet fra Indien",
+        "Den lovgivende hovedstad begynder med S"
+      ]
+    },
+    {
+      "code": "PSE",
+      "iso": "ps",
+      "clues": [
+        "Ligger i Vestasien",
+        "En del af territoriet har kyst ved Middelhavet",
+        "Omfatter Vestbredden og Gazastriben",
+        "Den erklærede hovedstad begynder med Ø"
+      ]
+    },
+    {
+      "code": "SUR",
+      "iso": "sr",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har kyst ved Atlanterhavet",
+        "Nederlandsk er officielt sprog",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "SWE",
+      "iso": "se",
+      "clues": [
+        "Ligger i Nordeuropa",
+        "Her ligger søen Vänern",
+        "Har landegrænse til Norge og Finland",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "CHE",
+      "iso": "ch",
+      "clues": [
+        "Ligger i Centraleuropa",
+        "Her udspringer Rhinen og Rhône",
+        "Flaget er kvadratisk med et hvidt kors",
+        "Forbundsbyen begynder med B"
+      ]
+    },
+    {
+      "code": "SYR",
+      "iso": "sy",
+      "clues": [
+        "Ligger i Vestasien",
+        "Eufrat løber gennem landet",
+        "Grænser til både Libanon og Irak",
+        "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "TJK",
+      "iso": "tj",
+      "clues": [
+        "Ligger i Centralasien",
+        "Pamirbjergene dækker en del af landet",
+        "Grænser til både Kina og Afghanistan",
+        "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "THA",
+      "iso": "th",
+      "clues": [
+        "Ligger i Sydøstasien",
+        "Har kyst ved Andamanhavet",
+        "Grænser til både Laos og Malaysia",
+        "Hovedstaden begynder med B"
+      ]
+    },
+    {
+      "code": "TLS",
+      "iso": "tl",
+      "clues": [
+        "Ligger i Sydøstasien",
+        "Portugisisk er officielt sprog",
+        "Deler en ø med Indonesien",
+        "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "TGO",
+      "iso": "tg",
+      "clues": [
+        "Ligger i Vestafrika",
+        "Har kyst ved Guineabugten",
+        "Ligger mellem Ghana og Benin",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "TON",
+      "iso": "to",
+      "clues": [
+        "Ligger i Oceanien",
+        "Er et kongerige i Stillehavet",
+        "Flaget har et rødt kors i et hvidt hjørne",
+        "Hovedstaden begynder med N"
+      ]
+    },
+    {
+      "code": "TTO",
+      "iso": "tt",
+      "clues": [
+        "Ligger i Caribien",
+        "De to vigtigste øer indgår i landets navn",
+        "Den største ø ligger ud for Venezuelas kyst",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "TUN",
+      "iso": "tn",
+      "clues": [
+        "Ligger i Nordafrika",
+        "Har kyst ved Middelhavet",
+        "Landets to landnaboer er Algeriet og Libyen",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "TUR",
+      "iso": "tr",
+      "clues": [
+        "Ligger i Europa og Asien",
+        "Har kyst ved Sortehavet",
+        "Bosporusstrædet løber gennem landets største by",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "TKM",
+      "iso": "tm",
+      "clues": [
+        "Ligger i Centralasien",
+        "Har kyst ved Det Kaspiske Hav",
+        "Karakumørkenen dækker en stor del af landet",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "TUV",
+      "iso": "tv",
+      "clues": [
+        "Ligger i Oceanien",
+        "Er en lavtliggende østat i Stillehavet",
+        "Ni gule stjerner ses på flaget",
+        "Hovedstaden begynder med F"
+      ]
+    },
+    {
+      "code": "UGA",
+      "iso": "ug",
+      "clues": [
+        "Ligger i Østafrika",
+        "Ækvator krydser landet",
+        "Deler Victoriasøen med Kenya og Tanzania",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "UKR",
+      "iso": "ua",
+      "clues": [
+        "Ligger i Østeuropa",
+        "Floden Dnipro løber gennem landet",
+        "Har kyst ved både Sortehavet og Det Azovske Hav",
+        "Hovedstaden begynder med K"
+      ]
+    },
+    {
+      "code": "ARE",
+      "iso": "ae",
+      "clues": [
+        "Ligger i Vestasien",
+        "Har kyst ved Omanbugten",
+        "Består af syv emirater",
+        "Hovedstaden begynder med A"
+      ]
+    },
+    {
+      "code": "GBR",
+      "iso": "gb",
+      "clues": [
+        "Ligger i Nordvesteuropa",
+        "Her ligger bjerget Ben Nevis",
+        "Deler en landegrænse med Irland",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "TZA",
+      "iso": "tz",
+      "clues": [
+        "Ligger i Østafrika",
+        "Har kyst ved Det Indiske Ocean",
+        "Afrikas højeste bjerg ligger her",
+        "Hovedstaden begynder med D"
+      ]
+    },
+    {
+      "code": "URY",
+      "iso": "uy",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har kyst ved Atlanterhavet",
+        "Har kun landegrænser til Brasilien og Argentina",
+        "Hovedstaden begynder med M"
+      ]
+    },
+    {
+      "code": "UZB",
+      "iso": "uz",
+      "clues": [
+        "Ligger i Centralasien",
+        "Alle nabolandene er uden havkyst",
+        "Samarkand ligger her",
+        "Hovedstaden begynder med T"
+      ]
+    },
+    {
+      "code": "VUT",
+      "iso": "vu",
+      "clues": [
+        "Ligger i Oceanien",
+        "Er en vulkansk øgruppe i Stillehavet",
+        "Øgruppen ligger vest for Fiji",
+        "Hovedstaden begynder med P"
+      ]
+    },
+    {
+      "code": "VEN",
+      "iso": "ve",
+      "clues": [
+        "Ligger i Sydamerika",
+        "Har kyst ved Det Caribiske Hav",
+        "Her ligger vandfaldet Angel Falls",
+        "Hovedstaden begynder med C"
+      ]
+    },
+    {
+      "code": "VNM",
+      "iso": "vn",
+      "clues": [
+        "Ligger i Sydøstasien",
+        "Mekongfloden danner et stort delta her",
+        "Har landegrænser til Kina, Laos og Cambodja",
+        "Hovedstaden begynder med H"
+      ]
+    },
+    {
+      "code": "YEM",
+      "iso": "ye",
+      "clues": [
+        "Ligger i Vestasien",
+        "Har kyst ved Det Røde Hav",
+        "Øen Socotra hører til landet",
+        "Hovedstaden begynder med S"
+      ]
+    },
+    {
+      "code": "ZMB",
+      "iso": "zm",
+      "clues": [
+        "Ligger i Afrika",
+        "Har ingen havkyst",
+        "Deler Victoriafaldene med Zimbabwe",
+        "Hovedstaden begynder med L"
+      ]
+    },
+    {
+      "code": "ZWE",
+      "iso": "zw",
+      "clues": [
+        "Ligger i Afrika",
+        "Har ingen havkyst",
+        "Deler Victoriafaldene med Zambia",
+        "Hovedstaden begynder med H"
       ]
     }
   ]

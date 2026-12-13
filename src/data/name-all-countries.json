@@ -39,8 +39,8 @@
     "aliases": [
       "Andorra"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 42.54131526617202,
+    "lng": 1.560736954539731
   },
   {
     "code": "AGO",
@@ -61,8 +61,8 @@
       "Antigua & Barbuda",
       "Antigua and Barbuda"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 17.074792878034057,
+    "lng": -61.789598094125715
   },
   {
     "code": "ARG",
@@ -103,7 +103,8 @@
     "aliases": [
       "Østrig",
       "Austria",
-      "Wien"
+      "Wien",
+      "Österreich"
     ],
     "lat": 47.5189,
     "lng": 14.1305
@@ -137,8 +138,8 @@
     "aliases": [
       "Bahrain"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 26.035340787981873,
+    "lng": 50.56360951589301
   },
   {
     "code": "BGD",
@@ -157,8 +158,8 @@
     "aliases": [
       "Barbados"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 13.18104123500366,
+    "lng": -59.561201750702224
   },
   {
     "code": "BLR",
@@ -311,8 +312,8 @@
       "Cape Verde",
       "Cabo Verde"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 14.854185849173827,
+    "lng": -24.717710651277315
   },
   {
     "code": "KHM",
@@ -409,8 +410,8 @@
       "Comoros (the)",
       "Comoros"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -12.314739975986996,
+    "lng": 43.72839160560239
   },
   {
     "code": "COG",
@@ -442,7 +443,8 @@
     "aliases": [
       "Kroatien",
       "Croatia",
-      "Zagreb"
+      "Zagreb",
+      "Hrvatska"
     ],
     "lat": 45.8058,
     "lng": 16.3724
@@ -477,7 +479,8 @@
       "Czechia",
       "Czech Republic",
       "Den Tjekkiske Republik",
-      "Prag"
+      "Prag",
+      "Česko"
     ],
     "lat": 49.8824,
     "lng": 15.3776
@@ -540,8 +543,8 @@
     "aliases": [
       "Dominica"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 15.436395973549626,
+    "lng": -61.35689050089027
   },
   {
     "code": "DOM",
@@ -615,7 +618,8 @@
     "aliases": [
       "Estland",
       "Estonia",
-      "Tallinn"
+      "Tallinn",
+      "Eesti"
     ],
     "lat": 58.7249,
     "lng": 25.8671
@@ -658,7 +662,8 @@
     "region": "EU",
     "aliases": [
       "Finland",
-      "Helsinki"
+      "Helsinki",
+      "Suomi"
     ],
     "lat": 63.2524,
     "lng": 27.2764
@@ -715,7 +720,8 @@
     "aliases": [
       "Tyskland",
       "Germany",
-      "Berlin"
+      "Berlin",
+      "Deutschland"
     ],
     "lat": 50.9617,
     "lng": 9.6783
@@ -749,8 +755,8 @@
     "aliases": [
       "Grenada"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 12.153327099254161,
+    "lng": -61.656746175048816
   },
   {
     "code": "GTM",
@@ -813,8 +819,8 @@
       "Vatikanet",
       "Holy See (the) *"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 41.90331134251304,
+    "lng": 12.453419354646451
   },
   {
     "code": "HND",
@@ -833,7 +839,8 @@
     "aliases": [
       "Ungarn",
       "Hungary",
-      "Budapest"
+      "Budapest",
+      "Magyarország"
     ],
     "lat": 47.0868,
     "lng": 19.4479
@@ -923,7 +930,8 @@
     "aliases": [
       "Italien",
       "Italy",
-      "Rom"
+      "Rom",
+      "Italia"
     ],
     "lat": 44.7325,
     "lng": 11.0769
@@ -999,8 +1007,8 @@
     "aliases": [
       "Kiribati"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 1.362889751129218,
+    "lng": 173.11518473718823
   },
   {
     "code": "KWT",
@@ -1042,7 +1050,8 @@
     "aliases": [
       "Letland",
       "Latvia",
-      "Riga"
+      "Riga",
+      "Latvija"
     ],
     "lat": 57.0669,
     "lng": 25.4587
@@ -1096,8 +1105,8 @@
     "aliases": [
       "Liechtenstein"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 47.13815799878563,
+    "lng": 9.540921650548562
   },
   {
     "code": "LTU",
@@ -1106,7 +1115,8 @@
     "aliases": [
       "Litauen",
       "Lithuania",
-      "Vilnius"
+      "Vilnius",
+      "Lietuva"
     ],
     "lat": 55.1037,
     "lng": 24.0899
@@ -1128,8 +1138,8 @@
     "aliases": [
       "Madagascar"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -18.6283,
+    "lng": 46.7042
   },
   {
     "code": "MWI",
@@ -1160,8 +1170,8 @@
       "Maldives",
       "Malediverne"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -0.6861437096332916,
+    "lng": 73.16660540488081
   },
   {
     "code": "MLI",
@@ -1180,8 +1190,8 @@
     "aliases": [
       "Malta"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 35.92099876724839,
+    "lng": 14.403898432967697
   },
   {
     "code": "MHL",
@@ -1192,8 +1202,8 @@
       "Marshall Islands (the)",
       "Marshall Islands"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 5.614244,
+    "lng": 168.127615
   },
   {
     "code": "MRT",
@@ -1213,8 +1223,8 @@
     "aliases": [
       "Mauritius"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -20.2792463394969,
+    "lng": 57.56962491017517
   },
   {
     "code": "MEX",
@@ -1234,8 +1244,8 @@
       "Mikronesien",
       "Micronesia (Federated States of)"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 5.3188610385440835,
+    "lng": 162.98453854061114
   },
   {
     "code": "MCO",
@@ -1244,8 +1254,8 @@
     "aliases": [
       "Monaco"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 43.73984587512598,
+    "lng": 7.398972064454213
   },
   {
     "code": "MNG",
@@ -1319,8 +1329,8 @@
     "aliases": [
       "Nauru"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -0.5207827911648647,
+    "lng": 166.9331320748649
   },
   {
     "code": "NPL",
@@ -1342,7 +1352,8 @@
       "Holland",
       "The Netherlands",
       "Amsterdam",
-      "Netherlands (the)"
+      "Netherlands (the)",
+      "Nederland"
     ],
     "lat": 52.4222,
     "lng": 5.6114
@@ -1352,7 +1363,8 @@
     "iso": "NZ",
     "region": "OC",
     "aliases": [
-      "New Zealand"
+      "New Zealand",
+      "Aotearoa"
     ],
     "lat": -41.5516,
     "lng": 172.9508
@@ -1407,7 +1419,8 @@
     "aliases": [
       "Norge",
       "Norway",
-      "Oslo"
+      "Oslo",
+      "Noreg"
     ],
     "lat": 61.3571,
     "lng": 9.68
@@ -1439,8 +1452,8 @@
     "aliases": [
       "Palau"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 7.031386783675112,
+    "lng": 134.26018526917935
   },
   {
     "code": "PAN",
@@ -1502,7 +1515,8 @@
     "aliases": [
       "Polen",
       "Poland",
-      "Warszawa"
+      "Warszawa",
+      "Polska"
     ],
     "lat": 51.9903,
     "lng": 19.4905
@@ -1604,8 +1618,8 @@
       "Saint Kitts and Nevis",
       "St Kitts and Nevis"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 17.149642653805074,
+    "lng": -62.58068026040942
   },
   {
     "code": "LCA",
@@ -1617,8 +1631,8 @@
       "St Lucia",
       "Sankt Lucia"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 13.90264000475256,
+    "lng": -60.97032792376147
   },
   {
     "code": "VCT",
@@ -1631,8 +1645,8 @@
       "St Vincent and the Grenadines",
       "Saint Vincent and the Grenadines"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 13.216140531794437,
+    "lng": -61.20339476109219
   },
   {
     "code": "WSM",
@@ -1641,8 +1655,8 @@
     "aliases": [
       "Samoa"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -13.630557239721304,
+    "lng": -172.4382658803025
   },
   {
     "code": "SMR",
@@ -1651,8 +1665,8 @@
     "aliases": [
       "San Marino"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 43.93646180900458,
+    "lng": 12.442216243181779
   },
   {
     "code": "STP",
@@ -1662,8 +1676,8 @@
       "São Tomé og Príncipe",
       "Sao Tome and Principe"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 0.23556432771848848,
+    "lng": 6.607635018087994
   },
   {
     "code": "SAU",
@@ -1706,8 +1720,8 @@
       "Seychellerne",
       "Seychelles"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -9.73814378182313,
+    "lng": 46.493732239858325
   },
   {
     "code": "SLE",
@@ -1726,8 +1740,8 @@
     "aliases": [
       "Singapore"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 1.3589218429557801,
+    "lng": 103.81346754321596
   },
   {
     "code": "SVK",
@@ -1736,7 +1750,8 @@
     "aliases": [
       "Slovakiet",
       "Slovakia",
-      "Bratislava"
+      "Bratislava",
+      "Slovensko"
     ],
     "lat": 48.734,
     "lng": 19.0499
@@ -1748,7 +1763,8 @@
     "aliases": [
       "Slovenien",
       "Slovenia",
-      "Ljubljana"
+      "Ljubljana",
+      "Slovenija"
     ],
     "lat": 46.0608,
     "lng": 14.9153
@@ -1793,8 +1809,8 @@
       "Sydsudan",
       "South Sudan"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 7.2305,
+    "lng": 30.3902
   },
   {
     "code": "ESP",
@@ -1803,7 +1819,8 @@
     "aliases": [
       "Spanien",
       "Spain",
-      "Madrid"
+      "Madrid",
+      "España"
     ],
     "lat": 40.091,
     "lng": -3.4647
@@ -1832,8 +1849,8 @@
       "State of Palestine",
       "State of Palestine (the) *"
     ],
-    "lat": null,
-    "lng": null
+    "lat": 32.0474,
+    "lng": 35.2913
   },
   {
     "code": "SDN",
@@ -1945,8 +1962,8 @@
     "aliases": [
       "Tonga"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -18.62170491751205,
+    "lng": -173.9890108682603
   },
   {
     "code": "TTO",
@@ -2000,8 +2017,8 @@
     "aliases": [
       "Tuvalu"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -8.504067158780813,
+    "lng": 179.2050070814144
   },
   {
     "code": "UGA",
@@ -2063,8 +2080,8 @@
       "United Republic of Tanzania (the)",
       "United Republic of Tanzania"
     ],
-    "lat": null,
-    "lng": null
+    "lat": -6.0519,
+    "lng": 34.9592
   },
   {
     "code": "USA",
@@ -2076,7 +2093,8 @@
       "Amerikas Forenede Stater",
       "United States of America",
       "US",
-      "United States of America (the)"
+      "United States of America (the)",
+      "De Forenede Stater"
     ],
     "lat": 39.5385,
     "lng": -97.4826

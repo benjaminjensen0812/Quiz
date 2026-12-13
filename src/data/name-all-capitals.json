@@ -54,7 +54,8 @@
     "code": "ARM",
     "name": "Yerevan",
     "aliases": [
-      "Yerevan"
+      "Yerevan",
+      "Erevan"
     ]
   },
   {
@@ -245,7 +246,8 @@
     "code": "CHL",
     "name": "Santiago",
     "aliases": [
-      "Santiago"
+      "Santiago",
+      "Santiago de Chile"
     ]
   },
   {
@@ -295,7 +297,8 @@
     "code": "CUB",
     "name": "Havana",
     "aliases": [
-      "Havana"
+      "Havana",
+      "La Habana"
     ]
   },
   {
@@ -369,7 +372,8 @@
     "name": "Cairo",
     "aliases": [
       "Kairo",
-      "Cairo"
+      "Cairo",
+      "Al-Qahirah"
     ]
   },
   {
@@ -571,14 +575,16 @@
     "code": "IRN",
     "name": "Tehran",
     "aliases": [
-      "Tehran"
+      "Tehran",
+      "Teheran"
     ]
   },
   {
     "code": "IRQ",
     "name": "Baghdad",
     "aliases": [
-      "Baghdad"
+      "Baghdad",
+      "Bagdad"
     ]
   },
   {
@@ -803,7 +809,8 @@
     "name": "Mexico City",
     "aliases": [
       "Mexico by",
-      "Mexico City"
+      "Mexico City",
+      "Ciudad de México"
     ]
   },
   {
@@ -1230,21 +1237,24 @@
     "code": "SYR",
     "name": "Damascus",
     "aliases": [
-      "Damascus"
+      "Damascus",
+      "Damaskus"
     ]
   },
   {
     "code": "TJK",
     "name": "Dushanbe",
     "aliases": [
-      "Dushanbe"
+      "Dushanbe",
+      "Dusjanbe"
     ]
   },
   {
     "code": "THA",
     "name": "Bangkok",
     "aliases": [
-      "Bangkok"
+      "Bangkok",
+      "Krung Thep"
     ]
   },
   {
@@ -1293,7 +1303,8 @@
     "code": "TKM",
     "name": "Ashgabat",
     "aliases": [
-      "Ashgabat"
+      "Ashgabat",
+      "Asjkhabad"
     ]
   },
   {
@@ -1359,7 +1370,8 @@
     "code": "UZB",
     "name": "Tashkent",
     "aliases": [
-      "Tashkent"
+      "Tashkent",
+      "Tasjkent"
     ]
   },
   {

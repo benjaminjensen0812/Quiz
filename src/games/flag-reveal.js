@@ -14,7 +14,16 @@ export const flagRevealRound = {
   },
   penalty:player=>`${player.name} mistede ét liv.`,
   mount(slot,{roomId,playerId,refresh,gameHeader,solo}) {
-    slot.innerHTML=`<div class="flag-game"><div class="rare-heading"></div><p class="flag-instruction" role="status"></p><button class="flag-board" type="button" aria-label="Afslør et område af flaget. Tryk Enter for at afsløre midten."><svg viewBox="0 0 1000 600" role="img" aria-label="Skjult flag"><defs><mask id="flag-cover-mask"><rect width="1000" height="600" fill="white"/><g class="flag-holes"></g></mask></defs><image class="flag-image" width="1000" height="600" preserveAspectRatio="none"/><rect class="flag-cover" width="1000" height="600" mask="url(#flag-cover-mask)"/></svg></button><form class="flag-answer"><label for="flag-answer-input">Hvilket land?</label><div><input id="flag-answer-input" maxlength="64" autocomplete="off" list="flag-answer-options" placeholder="Skriv et land"><datalist id="flag-answer-options"></datalist><button class="button button-primary">Gæt</button></div></form><p class="flag-feedback" role="status" aria-live="polite"></p><button class="button button-outline flag-give-up" type="button">Giv op</button></div>`;
+    slot.innerHTML=`<div class="flag-game"><div class="rare-heading"></div><p class="flag-instruction" role="status"></p><button class="flag-board" type="button" aria-label="Afslør et område af flaget. Tryk Enter for at afsløre midten."><svg viewBox="0 0 1000 600" role="img" aria-label="Skjult flag"><defs>
+          <pattern id="flag-atlas-grid" width="100" height="100" patternUnits="userSpaceOnUse">
+            <rect width="100" height="100" fill="#203637"/>
+            <path d="M0 0H100V100" stroke="#92cfbf" stroke-opacity=".18" stroke-width="2" fill="none"/>
+            <path d="M43 50H57M50 43V57" stroke="#a9dcce" stroke-opacity=".38" stroke-width="2"/>
+          </pattern>
+          <mask id="flag-cover-mask"><rect width="1000" height="600" fill="white"/><g class="flag-holes"></g></mask></defs><image class="flag-image" width="1000" height="600" preserveAspectRatio="none"/><g class="flag-cover" mask="url(#flag-cover-mask)">
+          <rect width="1000" height="600" fill="#203637"/>
+          <rect width="1000" height="600" fill="url(#flag-atlas-grid)"/>
+        </g></svg></button><form class="flag-answer"><label for="flag-answer-input">Hvilket land?</label><div><input id="flag-answer-input" maxlength="64" autocomplete="off" list="flag-answer-options" placeholder="Skriv et land"><datalist id="flag-answer-options"></datalist><button class="button button-primary">Gæt</button></div></form><p class="flag-feedback" role="status" aria-live="polite"></p><button class="button button-outline flag-give-up" type="button">Giv op</button></div>`;
     slot.querySelector('.rare-heading').append(gameHeader);
     const board=slot.querySelector('.flag-board'),svg=slot.querySelector('svg'),image=slot.querySelector('.flag-image'),holes=slot.querySelector('.flag-holes'),cover=slot.querySelector('.flag-cover'),instruction=slot.querySelector('.flag-instruction'),form=slot.querySelector('form'),input=slot.querySelector('input'),submit=form.querySelector('button'),feedback=slot.querySelector('.flag-feedback'),giveUp=slot.querySelector('.flag-give-up');
     setupAnswerSuggestions(input, answerNames.countries);

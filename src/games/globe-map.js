@@ -1,3 +1,4 @@
+import { mapCountryCode } from './map-country-code.js';
 import Globe from 'globe.gl';
 import { geoContains, geoDistance, geoInterpolate } from 'd3-geo';
 
@@ -117,7 +118,7 @@ export function createGlobeMap(container, countries, onGuess) {
     placeAtCenter,
     focusAnswer(target) {
       globe.polygonCapColor((country) =>
-        country.id === target.code || (target.code === 'DNK' && country.id === 'GRL')
+        country.id === mapCountryCode(target.code) || (target.code === 'DNK' && country.id === 'GRL')
           ? '#f2ca74' : countryColor(country));
       globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, reducedMotion.matches ? 0 : 900);
     },
@@ -128,9 +129,8 @@ export function createGlobeMap(container, countries, onGuess) {
       globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: 1.6 }, reducedMotion.matches ? 0 : 900);
     },
     showTop10(entries) {
-      const colors = new Map(entries.map(entry => [entry.code, entry.color]));
+      const colors = new Map(entries.map(entry => [mapCountryCode(entry.code), entry.color]));
       if (colors.has('DNK')) colors.set('GRL', colors.get('DNK'));
-      if (colors.has('SSD')) colors.set('SDS', colors.get('SSD'));
       globe.polygonCapColor(country => colors.get(country.id) ?? countryColor(country));
     },
     focusRoute(start, destination) {
