@@ -1,14 +1,15 @@
 import './styles.css';
+import './visuals/home.css';
 import { categories } from './categories.js';
 
 document.querySelector('#category-grid').innerHTML = categories.map((category) => {
   const titleId = `title-${category.id}`;
   const content = `
     <div class="card-top">
-      <span class="category-mark ${category.id}" aria-hidden="true"></span>
+      <svg class="category-mark" aria-hidden="true"><use href="/quiz-symbols.svg#${category.id}"/></svg>
       ${category.path ? '' : '<span class="badge">Kommer snart</span>'}
     </div>
-    <h3 id="${titleId}">${category.title}</h3>
+    <strong class="category-name" id="${titleId}">${category.title}</strong>
     <p>${category.description}</p>
   `;
 

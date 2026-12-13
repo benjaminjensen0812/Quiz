@@ -41,11 +41,13 @@ function showCategory() {
       <h2 id="play-title">Vælg hvordan du vil spille</h2>
       <div class="mode-grid">
         <a class="card card-active mode-card" href="#spil-selv" id="start-solo">
+          <svg class="mode-icon" aria-hidden="true"><use href="/quiz-symbols.svg#solo"/></svg>
           <h3>Spil selv</h3>
           <p>Vælg dine spil, og øv dig i dit eget tempo.</p>
           <span class="card-action">Start spil <span aria-hidden="true">→</span></span>
         </a>
         <a class="card card-active mode-card" href="?party=1">
+          <svg class="mode-icon" aria-hidden="true"><use href="/quiz-symbols.svg#party"/></svg>
           <h3>Opret party</h3>
           <p>Invitér venner, vælg spil og dyst om sejren.</p>
           <span class="card-action">Opret et rum <span aria-hidden="true">→</span></span>
@@ -56,17 +58,17 @@ function showCategory() {
         <form id="solo-setup-form">
           <fieldset class="solo-formats">
             <legend class="visually-hidden">Vælg én eller flere spørgsmålstyper</legend>
-            <label class="party-format"><input type="checkbox" name="format" value="globe" checked><span>Find landet</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="rare-answer" checked><span>Rare Answer</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="shortest-route" checked><span>Korteste rute</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="top10" checked><span>Geografi Top 10</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="geoconnections" checked><span>Geoforbindelser</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="flag-reveal" checked><span>Gæt flaget</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="country-reveal" checked><span>Landet afsløres</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="geography-dart" checked><span>Geografidart</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="scrambled" checked><span>Scrambled</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="country-context" checked><span>Land i kontekst</span></label>
-            <label class="party-format"><input type="checkbox" name="format" value="geography-bingo" checked><span>Geografi-bingo</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="globe" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#globe"/></svg><span>Find landet</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="rare-answer" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#rare-answer"/></svg><span>Rare Answer</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="shortest-route" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#shortest-route"/></svg><span>Korteste rute</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="top10" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#top10"/></svg><span>Geografi Top 10</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="geoconnections" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#geoconnections"/></svg><span>Geoforbindelser</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="flag-reveal" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#flag-reveal"/></svg><span>Gæt flaget</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="country-reveal" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#country-reveal"/></svg><span>Landet afsløres</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="geography-dart" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#geography-dart"/></svg><span>Geografidart</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="scrambled" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#scrambled"/></svg><span>Scrambled</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="country-context" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#country-context"/></svg><span>Land i kontekst</span></label>
+            <label class="party-format"><input type="checkbox" name="format" value="geography-bingo" checked><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#geography-bingo"/></svg><span>Geografi-bingo</span></label>
           </fieldset>
           <button type="submit" class="button button-primary">Start singleplayer</button>
           <p id="solo-start-status" role="status"></p>

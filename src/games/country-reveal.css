@@ -1,10 +1,10 @@
-.country-outline-stage { display: grid; place-items: center; position: relative; min-height: 22rem; border: 1px solid #354a45; border-radius: .85rem; background: #101e21; overflow: hidden; }
+.country-outline-stage { display: grid; place-items: center; position: relative; min-height: 22rem; border: 1px solid #39546e; border-radius: .85rem; background: #0c1a2a; overflow: hidden; }
 .country-outline-stage svg { width: 100%; max-height: 32rem; }
 .country-outline-stage path { fill: #a7d2be; stroke: #d7eee3; stroke-width: 1.5; stroke-linejoin: round; }
 .country-outline-loading { position: absolute; color: var(--muted); }
 .country-reveal-step { margin: 1rem 0; color: var(--accent); font-weight: 650; }
 .country-reveal-clues { display: grid; gap: .5rem; padding-left: 1.5rem; margin: 0 0 1.2rem; }
-.country-reveal-clues li { padding: .7rem .8rem; overflow-wrap: anywhere; background: #23322f; border-radius: .4rem; line-height: 1.4; }
+.country-reveal-clues li { padding: .7rem .8rem; overflow-wrap: anywhere; background: var(--surface); border-radius: .4rem; line-height: 1.4; }
 .country-reveal-feedback { margin-top: .75rem; min-height: 1.5rem; color: var(--muted); }
 .country-reveal-result { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; font-size: 1.25rem; }
 .country-reveal-result img { width: 6rem; height: auto; border: 1px solid var(--border); }
@@ -12,10 +12,10 @@
 .country-reveal-clues li::marker { color: var(--accent); font-variant-numeric: tabular-nums; }
 
 .country-outline-stage {
-  background-image: linear-gradient(#85c9b212 1px, transparent 1px), linear-gradient(90deg, #85c9b212 1px, transparent 1px);
+  background-image: linear-gradient(#81cdea12 1px, transparent 1px), linear-gradient(90deg, #81cdea12 1px, transparent 1px);
   background-size: 2.25rem 2.25rem;
 }
-.country-outline-stage path { fill: #8ccfba; stroke: #e0f6d9; }
+.country-outline-stage path { fill: #83d9ed; stroke: #d6fcff; }
 .country-reveal-result strong { color: var(--sand); }
 @media (max-width: 48rem) { .country-outline-stage svg { max-height: 30svh; } }
 @media (prefers-reduced-motion: no-preference) {
@@ -26,6 +26,6 @@
   stroke: #95dcc7;
   stroke-width: 4px;
   vector-effect: non-scaling-stroke;
-  filter: drop-shadow(0 0 3px #8ccfba66);
+  filter: drop-shadow(0 0 3px #83d9ed66);
 }
 .country-reveal-feedback:empty { display: none; }

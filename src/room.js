@@ -25,7 +25,7 @@ export async function showRoom({ content, category, roomId, setupMessage }) {
     <div class="card room-grid" hidden>
       <section class="party-formats" aria-labelledby="party-formats-title">
         <div class="party-formats-heading"><div><h2 id="party-formats-title">Vælg spil</h2><p id="party-formats-help"></p></div><span id="party-formats-count"></span></div>
-        <fieldset id="party-formats-options" aria-describedby="party-formats-help"><legend class="visually-hidden">Spiltyper i dette party</legend>${geographyFormats.map(([id,name])=>`<label class="party-format"><input type="checkbox" value="${id}"><span>${name}</span></label>`).join('')}</fieldset>
+        <fieldset id="party-formats-options" aria-describedby="party-formats-help"><legend class="visually-hidden">Spiltyper i dette party</legend>${geographyFormats.map(([id,name])=>`<label class="party-format"><input type="checkbox" value="${id}"><svg class="format-icon" aria-hidden="true"><use href="/quiz-symbols.svg#${id}"/></svg><span>${name}</span></label>`).join('')}</fieldset>
         <p id="party-formats-status" class="room-status" role="status"></p>
         <div class="room-lives"><label for="starting-lives">Liv pr. spiller</label><select id="starting-lives" aria-describedby="starting-lives-status">${[1,2,3,4,5].map(n=>`<option value="${n}">${n} liv</option>`).join('')}</select><p id="starting-lives-status" class="room-status" role="status"></p></div>
       </section>

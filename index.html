@@ -1,33 +1,81 @@
 <!doctype html>
-<html lang="da">
+<html lang="da" data-type="software" data-radius="soft" data-motion>
 <head>
   <meta charset="UTF-8">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="gaming">
+  <link rel="preload" href="/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/png" href="/quiz-ikon.png">
-  <meta name="theme-color" content="#101416">
+  <link rel="icon" type="image/png" href="/quiz-ikon-64.png">
+  <meta name="theme-color" content="#070e18">
   <meta name="description" content="Vælg en quizkategori, eller saml vennerne i et Quiz-party.">
+  <meta property="og:title" content="Quiz">
+  <meta property="og:description" content="Udforsk 195 lande. Spil alene, eller udfordr vennerne.">
+  <meta property="og:image" content="https://quizzonen.dk/atlas.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://quizzonen.dk/">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Quiz</title>
+  <script>
+    document.documentElement.classList.add('m-enter');
+    setTimeout(() => document.documentElement.classList.add('m-enter-done'), 700);
+  </script>
+  <link rel="stylesheet" href="/assets/motion/motion.css">
+  <script type="module" src="/assets/motion/motion.js"></script>
+  <script type="module" src="/assets/moments/moments.js"></script>
   <script type="module" src="/src/home.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="wordmark" href="/" aria-label="Quiz, forsiden"><img src="/quiz-logo.png" alt="Quiz" width="176" height="59"></a>
+<body class="home">
+  <!-- Gaming · candy-on-black · Sora, Figtree, Martian Mono · photo / liquid-type -->
+  <header class="site-header nav">
+    <a class="skip-main" href="#main">Gå til indhold</a>
+    <div class="shell wrap header-inner">
+      <a class="wordmark" href="/" aria-label="Quiz, forsiden"><img src="/quiz-logo-320.png" alt="Quiz" width="176" height="59"></a>
       <a class="button button-outline" href="/geografi/?party=1#deltag">Deltag i party <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-  <main class="shell">
-    <section class="hero" aria-labelledby="welcome">
-      <div class="hero-copy">
-        <h1 id="welcome">Hvad ved du<br> <span>om verden?</span></h1>
-        <p>Spil alene, eller saml vennerne til en quiz.</p>
-        <a class="button button-primary" href="#kategorier">Se kategorier <span aria-hidden="true">↓</span></a>
+  <main id="main">
+    <section class="hero hero--photo" data-enter aria-labelledby="welcome">
+      <div class="shell wrap">
+        <div class="hero-inner hero-text">
+          <div class="orbit hero__art" aria-hidden="true">
+            <div class="earth"></div>
+            <svg class="flight-map" viewBox="0 0 600 600" fill="none">
+              <defs>
+                <g id="beacon">
+                  <circle r="13" fill="currentColor" fill-opacity=".12"/>
+                  <circle r="9" stroke="currentColor" stroke-opacity=".65"/>
+                  <circle r="4" fill="currentColor"/>
+                </g>
+              </defs>
+              <circle cx="300" cy="300" r="262" stroke="currentColor" stroke-opacity=".26"/>
+              <circle cx="300" cy="300" r="270" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="1 9.6" stroke-width="4"/>
+              <g class="flight-lines" stroke="currentColor" stroke-width="1.25">
+                <path pathLength="1" d="M56 272Q99 79 269 153"/>
+                <path pathLength="1" d="M269 153Q407 19 472 264"/>
+                <path pathLength="1" d="M269 153Q416 254 310 463"/>
+                <path pathLength="1" d="M310 463Q196 413 156 291"/>
+              </g>
+              <use href="#beacon" x="56" y="272"/>
+              <use href="#beacon" x="269" y="153" class="home-pin"/>
+              <use href="#beacon" x="472" y="264"/>
+              <use href="#beacon" x="310" y="463"/>
+              <use href="#beacon" x="156" y="291"/>
+            </svg>
+          </div>
+          <div class="hero-copy">
+            <h1 id="welcome" data-moment="liquid-type" data-moment-opts='{"strength":0.32}'>
+              <small>Geografiquiz</small> Hvad ved du<br> <span>om verden?</span>
+            </h1>
+            <p>Udforsk 195 lande. Spil alene, eller udfordr vennerne.</p>
+            <a class="button button-primary" href="#kategorier">Se kategorier <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <nav class="categories" id="kategorier" aria-label="Kategorier">
+          <div class="card-grid" id="category-grid"></div>
+          <noscript>Slå JavaScript til for at åbne kategorierne.</noscript>
+        </nav>
       </div>
-    </section>
-    <section class="categories" id="kategorier" aria-labelledby="category-title">
-      <h2 id="category-title">Vælg en kategori</h2>
-      <div class="card-grid" id="category-grid"></div>
-      <noscript>Slå JavaScript til for at åbne kategorierne.</noscript>
     </section>
   </main>
 </body>

@@ -13,7 +13,7 @@
 .scrambled-letters span { transition: background-color 180ms ease, border-color 180ms ease; }
 @media (prefers-reduced-motion: reduce) { .scrambled-letters span { transition: none; } }
 
-.scrambled-letters span { color: #142525; background: #f5e9c9; border-color: #f7e4ba; }
+.scrambled-letters span { font-family: var(--display); font-weight: 600; box-shadow: 0 3px #739caf; color: #0b2233; background: #d8f6ff; border-color: #a1e4ff; }
 @media (prefers-reduced-motion: no-preference) {
   .scrambled-letters span { animation: letter-in .21s var(--ease); }
   @keyframes letter-in { from { transform: translateY(.4rem) rotate(-4deg); } }

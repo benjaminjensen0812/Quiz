@@ -1,21 +1,21 @@
 .geography-grid {
-  --grid-ocean: #102125;
-  --grid-rule: #3a5557;
+  --grid-ocean: #0c1929;
+  --grid-rule: #34506c;
   --grid-mark: var(--accent);
   --grid-ease: cubic-bezier(.16, 1, .3, 1);
   max-width: 53rem;
   margin-inline: auto;
 }
 
-.geography-grid [data-mark="O"] { --grid-mark: #9ed5f6; }
-.geography-grid [data-mark="△"] { --grid-mark: #f5d894; }
+.geography-grid [data-mark="O"] { --grid-mark: #ffb58f; }
+.geography-grid [data-mark="△"] { --grid-mark: #bde890; }
 
 .grid-atlas {
   padding: clamp(.55rem, 3.2vw, 2rem);
   border: 1px solid var(--grid-rule);
   border-radius: 1rem;
   background:
-    linear-gradient(160deg, #10212548, var(--grid-ocean) 72%),
+    linear-gradient(160deg, #0c192948, var(--grid-ocean) 72%),
     url('/atlas.jpg') right top / max(100%, 28rem) auto no-repeat,
     var(--grid-ocean);
 }
@@ -36,7 +36,7 @@
 
 .grid-atlas .globe-clock {
   margin: 0;
-  background: #102125ed;
+  background: #0c1929ed;
   border-color: var(--grid-rule);
 }
 
@@ -54,7 +54,7 @@
   margin-bottom: .6rem;
   border: 1px solid var(--grid-rule);
   border-radius: .65rem;
-  background: #102125e8;
+  background: #0c1929e8;
 }
 
 .grid-player-mark {
@@ -95,10 +95,10 @@
 
 .grid-board th {
   padding: .42rem .25rem;
-  border: 1px solid #3a555799;
+  border: 1px solid #34506c99;
   border-radius: .45rem;
-  background: #1d383ceb;
-  color: #dbebe6;
+  background: #1a354eeb;
+  color: #dfedfb;
   font-size: clamp(.69rem, 1.4vw, .86rem);
   font-weight: 675;
   line-height: 1.2;
@@ -107,7 +107,7 @@
 }
 
 .grid-board th[scope="row"] { text-align: left; }
-.grid-board th.is-axis-active { background: #294842; border-color: #6a9488; color: var(--text); }
+.grid-board th.is-axis-active { background: #1e4859; border-color: var(--selected-edge); color: var(--text); }
 .grid-board td { padding: 0; height: 1px; }
 .grid-corner { width: clamp(4.05rem, 22%, 9rem); }
 .grid-cell {
@@ -119,9 +119,9 @@
   height: 100%;
   min-height: clamp(3.55rem, 10vw, 5.6rem);
   padding: .35rem .18rem;
-  border: 1px solid #476469;
+  border: 1px solid #43607e;
   border-radius: .55rem;
-  background: #15292de0;
+  background: #122538ea;
   color: var(--text);
   font-size: clamp(.68rem, 1.7vw, .9rem);
   line-height: 1.15;
@@ -130,7 +130,7 @@
 }
 
 .grid-cell:not(:disabled):hover,
-.grid-cell[aria-pressed="true"] { border-color: var(--accent); background: #26443f; }
+.grid-cell[aria-pressed="true"] { border-color: var(--accent); background: var(--selected); }
 .grid-cell[aria-pressed="true"] { box-shadow: inset 0 0 0 1px var(--accent); }
 .grid-cell:focus-visible { z-index: 3; outline-offset: 2px; }
 .grid-cell:disabled { opacity: 1; cursor: default; }
@@ -141,7 +141,7 @@
   background:
     linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat,
     linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat;
-  color: #a4c6bf;
+  color: #afc4db;
 }
 .grid-cell:disabled .grid-crosshair { opacity: .46; }
 
@@ -199,7 +199,7 @@
   border-top: 1px solid var(--grid-rule);
 }
 
-.grid-form label { color: #dbebe6; overflow-wrap: anywhere; }
+.grid-form label { color: #dfedfb; overflow-wrap: anywhere; }
 .grid-actions { display: flex; align-items: center; gap: .65rem; margin-top: .55rem; }
 .grid-give-up { flex-shrink: 0; margin-left: auto; }
 .grid-feedback { font-size: .88rem; color: #c1d5d3; overflow-wrap: anywhere; }

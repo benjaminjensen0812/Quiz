@@ -58,9 +58,10 @@
 .globe-next-round, #solo-skip { grid-column: 1 / -1; }
 .globe-clock-value {
   color: #edf9ff;
-  font-size: 1.4rem;
+  font-family: var(--mono);
+  font-size: 1.15rem;
   font-variant-numeric: tabular-nums;
-  font-weight: 750;
+  font-weight: 500;
   text-align: right;
 }
 .globe-clock.is-urgent .globe-clock-value { color: #ffb6ad; }
@@ -80,13 +81,13 @@
   border: 1px solid #304658;
   border-radius: 1rem;
   background:
-    radial-gradient(circle at 8% 13%, #88a6bf 0 .7px, transparent 1.7px),
+    url('../visuals/stars.svg') center / 600px,
     radial-gradient(circle at 91% 19%, #aebaca 0 .8px, transparent 1.8px),
     radial-gradient(circle at 14% 71%, #779ac1 0 .7px, transparent 1.7px),
     radial-gradient(circle at 76% 10%, #8195a9 0 .7px, transparent 1.7px),
     radial-gradient(circle at 86% 76%, #a0b1c6 0 .8px, transparent 1.8px),
     radial-gradient(circle at 20% 93%, #5f7c9a 0 .8px, transparent 1.8px),
-    radial-gradient(ellipse at center, #172f49, #091522 76%);
+    radial-gradient(ellipse at center, #173e61, #081422 76%);
 }
 .globe-surface {
   position: absolute;
@@ -215,8 +216,8 @@
   padding: .7rem;
   margin-top: .5rem;
   border-radius: .5rem;
-  background: #263a36;
-  color: #c7e6d7;
+  background: var(--selected);
+  color: var(--accent-hover);
 }
 
 @media (max-width: 54rem) {
@@ -250,11 +251,11 @@
 #category-content:has(.globe-game:not([hidden])) .room-header h1 { font-size: 1.15rem; }
 .globe-game { margin-top: .6rem; }
 .globe-game-header > div { min-width: 0; }
-.globe-round { font-weight: 650; color: var(--accent); margin-bottom: .35rem; }
+.globe-round { font: 500 .77rem/1.6 var(--mono); color: var(--accent); margin-bottom: .5rem; }
 #geography-question { overflow-wrap: anywhere; letter-spacing: -.035em; }
 .globe-clock {
-  background: #102125;
-  border-color: #375555;
+  background: #0b1725;
+  border-color: var(--border);
   align-items: center;
   font-variant-numeric: tabular-nums;
 }
@@ -262,7 +263,7 @@
 .globe-clock.is-urgent progress { accent-color: var(--error); }
 .globe-clock :is(#host-skip, .globe-wait-host) { grid-column: 1 / -1; }
 .globe-clock .button { font-size: .86rem; }
-.globe-clock .button-outline { border-color: transparent; color: #c6d6d3; }
+.globe-clock .button-outline { border-color: transparent; color: #d6e5f6; }
 .globe-clock:not(:has(> :not([hidden]))) { display: none; }
 .globe-clock:has(.globe-clock-label[hidden]),
 .globe-game:not([data-phase="guessing"]) .globe-clock {
