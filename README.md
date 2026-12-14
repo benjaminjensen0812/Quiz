@@ -111,6 +111,12 @@ Kør [Geoforbindelser-migrationen](supabase/migrations/20261205170000_geoconnect
 
 De 210 grupper og 44 startbrætter ligger i [geoconnections.json](src/data/geoconnections.json). De aktive data ligger også i Supabase-tabellerne `private.geoconnection_groups` og `private.geoconnection_boards`, som oprettes af migrationen. For at tilføje flere grupper eller brætter skal du tilføje dem i JSON-filen og lave en ny SQL-migration, der indsætter tilsvarende rækker. Et bræt skal bestå af fire grupper med 16 forskellige landekoder; kontrollér også, at ingen andre lande på brættet opfylder hver gruppes kategori. Der udtrækkes kun blandt de brætter, der findes i databasen. Testene i [geoconnections.sql](supabase/tests/geoconnections.sql) kontrollerer blandt andet de fire startbrætter, turskifte og livsfradrag.
 
+### Lær flagene
+
+Vælg Lær flagene på forsiden (`/geografi/?flag=1`). Træningen kører lokalt uden login, timer eller liv. Vælg mellem fire svar eller skriv selv. Efter tre bogstaver kan du vælge et forslag med piletaster og Tab. Enter sender svaret. Du kan skifte træningsform på samme flag.
+
+Hvert gennemløb blander `src/data/flag-countries.json` og viser hvert flag én gang. Landekoden forbinder filen i `public/flags` med aliaserne i `src/data/name-all-countries.json`. Kør `node --test` for at kontrollere puljen.
+
 ### Gæt flaget
 
 Kør [flagspillets migration](supabase/migrations/20261206100000_flag_reveal.sql) efter de øvrige migrationer i Supabase SQL Editor. Vælg “Gæt flaget” i singleplayer; i party blandes typen med de øvrige. Flagpuljen i [flag-countries.json](src/data/flag-countries.json) følger de 195 lande i Name alle. Flagene i `public/flags/` kommer fra Flagcdn/Flagpedia og [flag-icons 7.3.2](https://github.com/lipis/flag-icons/tree/v7.3.2) med [MIT-licens](public/flags/LICENSE-flag-icons.txt). Spillet validerer gæt på serveren. Flagfilens landekode findes i browserens netværkstrafik, så løsningen beskytter ikke mod deltagere, der bevidst undersøger browserens udviklerværktøjer.

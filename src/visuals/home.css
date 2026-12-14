@@ -80,7 +80,17 @@
 .flight-lines { filter: drop-shadow(0 0 4px #72eeff); }
 .home .categories { margin-block: 0 2.5rem; position: relative; }
 @media (min-width: 42.01rem) {
-  .home .card-grid { gap: 1.5rem; }
+  .home .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  #category-grid .card-active { padding-inline: 1.1rem; column-gap: .85rem; }
+}
+@media (min-width: 42.01rem) and (max-width: 64rem) {
+  #category-grid .card-active { grid-template-columns: 1fr auto; row-gap: .4rem; }
+  #category-grid .card-top, #category-grid p { grid-area: auto / 1 / auto / 3; }
+  #category-grid .card-action { grid-area: 1 / 2; justify-self: end; }
+  #category-grid .category-name { grid-column: 1 / -1; }
+  #category-grid .category-mark { width: 2rem; height: 2rem; }
+}
+@media (min-width: 42.01rem) {
   #category-grid .card-active { padding-block: 1rem; }
 }
 @media (max-width: 46rem) {

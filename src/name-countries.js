@@ -1,3 +1,4 @@
+import { countryLabel, matchName } from './games/name-match.js';
 import './styles.css';
 import './name-countries.css';
 import { geoNaturalEarth1, geoPath } from 'd3-geo';
@@ -5,11 +6,10 @@ import countries from './data/name-all-countries.json';
 import capitals from './data/name-all-capitals.json';
 
 const regions = { EU: 'Europa', AF: 'Afrika', AS: 'Asien', NA: 'Nordamerika', SA: 'Sydamerika', OC: 'Oceanien' };
-const displayNames = new Intl.DisplayNames(['da'], { type: 'region' });
 const isCapitals = document.body.dataset.game === 'capitals';
 const capitalByCountry = new Map(capitals.map(capital => [capital.code, capital]));
 const entries = countries.map(country => {
-  const countryName = ['COG', 'COD'].includes(country.code) ? country.aliases[0] : displayNames.of(country.iso) || country.aliases[0];
+  const countryName = countryLabel(country);
   const capital = capitalByCountry.get(country.code);
   return isCapitals ? { ...country, countryName, name: capital.name, aliases: capital.aliases } : { ...country, name: countryName };
 });
@@ -21,27 +21,6 @@ for (const [code, name] of Object.entries(regions)) {
   const label = document.createElement('label');
   const checkbox = document.createElement('input'); checkbox.type = 'checkbox'; checkbox.value = code; checkbox.checked = true;
   label.append(checkbox, document.createTextNode(name)); options.append(label);
-}
-function normalize(value) {
-  return value.toLocaleLowerCase('da').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae').replace(/ø/g, 'oe').replace(/å/g, 'aa').replace(/[^a-z0-9]/g, '');
-}
-function distance(a, b) {
-  const rows = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
-  for (let i=0;i<=a.length;i++) rows[i][0]=i;
-  for (let j=0;j<=b.length;j++) rows[0][j]=j;
-  for (let i=1;i<=a.length;i++) for (let j=1;j<=b.length;j++) {
-    rows[i][j]=Math.min(rows[i-1][j]+1,rows[i][j-1]+1,rows[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
-    if (i>1 && j>1 && a[i-1]===b[j-2] && a[i-2]===b[j-1]) rows[i][j]=Math.min(rows[i][j],rows[i-2][j-2]+1);
-  }
-  return rows[a.length][b.length];
-}
-function match(value) {
-  const input = normalize(value); if (!input) return null;
-  const exact = entries.filter(c => [c.name, ...c.aliases].some(name => normalize(name)===input));
-  if (exact.length===1) return exact[0];
-  if (exact.length || input.length<5) return null;
-  const similar = entries.filter(c => [c.name,...c.aliases].some(name => distance(normalize(name),input)===1));
-  return similar.length===1 ? similar[0] : null;
 }
 function timeText(seconds) { return `${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(seconds%60).padStart(2,'0')}`; }
 function drawTime() { if (active) elapsed.textContent=timeText(Math.floor((Date.now()-startedAt)/1000)); }
@@ -102,7 +81,7 @@ start.addEventListener('click',()=>{
 giveUp.addEventListener('click',()=>finish());
 form.addEventListener('submit',event=>{
   event.preventDefault(); if (!active) return; const text=guess.value.trim(); if (!text) return;
-  const country=match(text);
+  const country=matchName(entries, text);
   if (!country) {status.textContent=isCapitals ? 'Hovedstaden blev ikke genkendt. Prøv igen.' : 'Landet blev ikke genkendt. Prøv igen.';return;}
   if (!selected.some(c=>c.code===country.code)) {status.textContent=`${country.name} er ikke i de valgte verdensdele.`;return;}
   if (found.has(country.code)) {status.textContent=`${country.name} har du allerede fundet.`;return;}

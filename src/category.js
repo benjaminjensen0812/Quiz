@@ -23,6 +23,11 @@ if (soloId) {
   showRoom({ content, category, roomId, setupMessage });
 } else if (params.has('party') || params.has('kode') || location.hash === '#deltag' || location.hash === '#opret') {
   showPartyPage();
+} else if (params.has('flag')) {
+  crumb.textContent = 'Lær flagene';
+  document.title = 'Lær flagene · Quiz';
+  const { showFlagPractice } = await import('./games/flag-practice.js');
+  showFlagPractice(content);
 } else {
   showCategory();
 }

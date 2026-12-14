@@ -12,4 +12,10 @@ export const categories = [
     description: 'Udfordr dig selv til at nævne lande og hovedstæder.',
     path: '/name-alle/',
   },
+  {
+    id: 'flag-reveal',
+    title: 'Lær flagene',
+    description: 'Gæt 195 flag med eller uden svarmuligheder.',
+    path: '/geografi/?flag=1',
+  },
 ];

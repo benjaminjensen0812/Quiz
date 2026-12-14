@@ -1,0 +1,77 @@
+.flag-practice {
+  max-width: 40rem;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+.practice-heading, .practice-modes, .practice-choices, .flag-practice form {
+  display: grid;
+  align-items: center;
+  gap: .65rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.practice-heading, .flag-practice form { grid-template-columns: minmax(0, 1fr) auto; }
+.practice-heading h1 { font: 600 clamp(1.45rem, 5vw, 2.2rem)/1.2 var(--display); letter-spacing: -.04em; text-align: left; }
+#flag-count { font: 500 .78rem var(--mono); color: var(--accent); }
+.practice-modes {
+  background: var(--panel);
+  border-radius: .8rem;
+  padding: .25rem;
+  margin: 1rem 0;
+  gap: .25rem;
+  align-items: stretch;
+}
+.practice-modes button {
+  min-height: 2.8rem;
+  padding: .35rem;
+  color: var(--muted);
+  font-size: clamp(.85rem, 3vw, 1rem);
+  font-weight: 650;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: .6rem;
+  cursor: pointer;
+}
+.practice-modes button:hover { color: var(--text); }
+.practice-modes button[aria-pressed=true] {
+  background: var(--selected);
+  border-color: var(--selected-edge);
+  color: var(--accent);
+}
+.practice-stage {
+  padding: clamp(1rem, 3svh, 2rem);
+  background: url('../visuals/terrain.svg') center / cover, var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+.practice-stage img {
+  display: block;
+  width: 100%;
+  height: clamp(8rem, min(32svh, 49vw), 20rem);
+  object-fit: contain;
+  filter: drop-shadow(0 .55rem .65rem #0005);
+}
+.practice-question, .practice-message:not(:empty) {
+  font: 600 clamp(1rem, 4vw, 1.25rem)/1.4 var(--display);
+  margin: 1rem 0;
+}
+.practice-choices { align-items: stretch; }
+.practice-choices .button { min-height: 2.75rem; padding: .6rem; overflow-wrap: anywhere; }
+.flag-practice form > div { position: relative; text-align: left; }
+.flag-practice input { width: 100%; }
+.flag-practice .input-suggestions { max-height: min(13rem, 30svh); }
+.practice-message { color: var(--accent); }
+.practice-message.wrong { color: var(--error); }
+#show-answer { margin-top: 1rem; }
+#next-flag { min-width: 11rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .practice-stage img, .practice-message:not(:empty) { animation: flag-in .2s var(--ease); }
+  .practice-modes button { transition: background-color .16s, color .16s; }
+  @keyframes flag-in { from { transform: translateY(4px); opacity: .6; } }
+}
+.category-page:has(.flag-practice) .breadcrumbs [aria-hidden] { color: var(--muted); }
+@media (max-height: 740px) {
+  .practice-modes, .practice-question { margin-block: .6rem; }
+  .practice-stage { padding: .6rem; }
+  .practice-stage img { height: 23svh; }
+  #show-answer { margin-top: .6rem; }
+}
